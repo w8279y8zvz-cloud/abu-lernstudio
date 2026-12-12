@@ -1,0 +1,102 @@
+<!doctype html><html lang="de-CH"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'"><title>Preisbildung · ABU</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fb;color:#172441;font:17px/1.5 system-ui,sans-serif;--blue:#2457df;overflow-wrap:anywhere}header,article{background:white;border-bottom:1px solid #dfe4ee}nav,main{width:min(740px,92%);margin:auto}nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}nav{height:72px}button,input,select,textarea{font:inherit;color:inherit;border:1px solid #cbd4e4;border-radius:13px;padding:13px;background:white;max-width:100%;min-height:50px}button,select{cursor:pointer}button{font-weight:650}button:hover,.chosen{background:#eff4ff;border-color:var(--blue)}:focus-visible{outline:3px solid #81a6ff}nav button,.link{border:none;color:var(--blue);background:none;padding:6px}.logo{background:var(--blue);color:white;padding:7px 10px;border-radius:10px;margin-right:10px}main{padding:clamp(24px,6vw,60px) 0}article{padding:clamp(18px,4vw,36px);border:1px solid #dce2ee;border-radius:24px;box-shadow:0 6px 22px #253c6b08;margin:24px 0 15px}h1,h2,p{margin:0 0 14px}h1,h2{letter-spacing:-.035em;line-height:1.22}h1{font-size:clamp(30px,5vw,40px)}h2{font-size:clamp(22px,4vw,29px)}small,.sub,footer{color:#53627c;font-size:15px}strong{color:var(--blue);font-size:14px;letter-spacing:.05em}svg{width:88px;flex:none}.bar{display:flex;gap:6px;margin:14px 0 24px}.bar span{flex:1;height:9px;background:#e7ecf5;border-radius:8px}.bar .on,.primary{background:var(--blue);color:white}.primary{width:100%;border:none;margin-top:18px}.primary:hover{background:#1843b9}input,textarea,select,.opt{display:block;width:100%;margin:7px 0 12px}.opt{text-align:left;display:flex;align-items:center;gap:14px;font-weight:500}.opt b{padding:5px 11px;background:#edf2ff;color:var(--blue);border-radius:9px}.chosen{box-shadow:inset 0 0 0 1px var(--blue)}label{font-weight:600}select{font-weight:400}.box{background:#eff4ff;padding:16px;border-radius:14px;margin-top:15px;white-space:pre-wrap}.good{background:#e9f8f0;color:#146542}footer{text-align:center}table{width:100%;border-collapse:collapse;margin:14px 0;font-size:16px}td,th{text-align:center;padding:8px 2px;border-bottom:1px solid #dae2ef}textarea{min-height:150px}#msg{color:#254ab3} @media(max-width:520px){nav{font-size:14px}svg{width:56px}.logo{margin-right:5px}article{margin-top:16px}.row{gap:6px}small,.sub,footer{font-size:14px}table{font-size:14px}}
+</style>
+<header><nav><div><b class="logo">ABU</b> Geld und Wirtschaft</div><button onclick="home()">Übersicht</button></nav></header>
+<main id="app"></main>
+<script>
+const levels=['Verstehen','Anwenden','Transfer','Vertiefung'],A='Angebot',N='Nachfrage',P='Preisbildung',G='Marktgleichgewicht',B='Bedürfnis',M='Marktwirtschaft'
+const tasks=[
+[B,'Was ist ein Bedürfnis?',['Der Wunsch, einen Mangel zu beheben oder etwas zu erleben oder zu besitzen.','Die Menge, die ein Betrieb verkaufen kann und will.','Der Betrag, den eine Ware kostet.'],'Denken Sie an Hunger oder den Wunsch nach einer Reise.','Ein Bedürfnis kann auch bestehen, wenn das Geld für den Kauf fehlt.'],
+[M,'Wer beeinflusst in einer Marktwirtschaft die Preise vieler Waren?',['Unternehmen und Kundschaft gemeinsam.','Ausschliesslich die Unternehmen.','Der Staat legt jeden Preis fest.'],'Denken Sie an beide Seiten eines Kaufs.','Angebot und Nachfrage wirken zusammen. Der Staat setzt Regeln und kann in bestimmten Bereichen eingreifen.'],
+[A+' und '+N,'Ordnen Sie die Aussagen den Begriffen zu.',{'Betriebe wollen und können zu diesem Preis Waren verkaufen.':A,'Die Kundschaft will und kann zu diesem Preis Waren kaufen.':N},'Wer verkauft und wer kauft?','Beide Mengen beziehen sich auf einen bestimmten Preis.'],
+[N,'Der Preis für Erdbeeren steigt. Alles andere bleibt gleich. Was passiert meist mit der nachgefragten Menge?',['Sie sinkt.','Sie steigt.','Sie bleibt immer gleich.'],'Wie viel können Sie mit dem gleichen Geld kaufen?','Bei höheren Preisen möchten oder können manche Menschen weniger kaufen.'],
+[P,'Die Erdbeerernte fällt besonders gut aus. Die Nachfrage bleibt gleich. Wie entwickelt sich der Preis tendenziell?',['Er sinkt.','Er steigt.','Er bleibt zwingend gleich.'],'Überlegen Sie, wie viele Beeren die Betriebe anbieten können.','Ein grösseres Angebot trifft auf unveränderte Nachfrage. Das begünstigt tiefere Preise.'],
+[A+' und '+N,'Was verändert sich jeweils direkt beim bisherigen Preis?',{'Eine schlechte Ernte verringert die verfügbare Menge.':'Angebot sinkt','Mehr Personen wollen und können Beeren kaufen.':'Nachfrage steigt','Weitere Höfe bieten Beeren an.':'Angebot steigt'},'Achten Sie darauf, ob es um Höfe oder um die Kundschaft geht.','Die Ernte und die Zahl der Höfe betreffen die Verkaufsseite. Mehr Kaufinteresse mit genügend Geld betrifft die Nachfrage.'],
+[G,'Bei welchem Preis stimmen die beiden Mengen überein?',5,'Vergleichen Sie die Mengen in jeder Zeile.','Bei 5 Franken werden 80 kg angeboten und 80 kg nachgefragt.','Franken',[[4,50,100],[5,80,80],[6,95,60]]],
+[N,'Ein Kino bietet 180 Plätze an. Zum aktuellen Preis möchten und können 215 Personen je ein Ticket kaufen. Wie viele Plätze fehlen?',35,'Ziehen Sie die verfügbaren Plätze von der gewünschten Anzahl ab.','215 − 180 = 35. Die nachgefragte Menge übersteigt das Angebot.','Plätze'],
+[P,'Eine Band wird bekannt. Viel mehr Fans möchten und können Tickets kaufen. Die Zahl der Plätze bleibt gleich. Was ist bei frei veränderlichen Preisen zu erwarten?',['Die Preise steigen tendenziell.','Die Preise sinken wegen der höheren Nachfrage.','Die Preise bleiben gleich, weil die Halle gleich gross ist.'],'Vergleichen Sie die Zahl der Kaufinteressierten mit der Zahl der Plätze.','Bei gleichem Angebot konkurrieren mehr Fans um die Tickets.'],
+[A,'Ein Händler bietet 3’000 Hefte an. Zum aktuellen Preis werden 1’750 Hefte nachgefragt. Wie viele Hefte bleiben nach dem Verkauf übrig?',1250,'Berechnen Sie die Differenz zwischen Angebot und Nachfrage.','3’000 − 1’750 = 1’250. Das grössere Angebot kann zu tieferen Preisen führen.','Hefte'],
+[P,'Bei Hitze wollen mehr Menschen Glace kaufen. Gleichzeitig fällt eine Produktionsanlage aus. Welche Aussage passt?',['Beide Veränderungen sprechen für steigende Preise.','Die Veränderungen heben sich sicher auf.','Der Ausfall führt zu einem grösseren Angebot.'],'Betrachten Sie zuerst die Nachfrage und dann das Angebot.','Die Nachfrage steigt und das Angebot sinkt. Beides erhöht den Preisdruck nach oben.'],
+[G,'Ein Marktstand prüft drei Preise. Ordnen Sie jede Situation zu.',{'4 Franken je kg · Angebot 30 kg, Nachfrage 50 kg':'Nachfrage grösser','5 Franken je kg · Angebot 40 kg, Nachfrage 40 kg':'Marktgleichgewicht','6 Franken je kg · Angebot 55 kg, Nachfrage 25 kg':'Angebot grösser'},'Vergleichen Sie jeweils die beiden Mengen.','Nur bei 5 Franken stimmen die Mengen überein. Das ist hier der Gleichgewichtspreis.'],
+[P,'Eine Kollegin meint, Erdbeeren seien im Sommer günstiger, weil die Produktion weniger koste. Erklären Sie ihr, wie die Ernte den Preis auch bei gleichen Produktionskosten beeinflussen kann.',null,'','Im Sommer können viele Höfe gleichzeitig Erdbeeren anbieten. Bleibt die Nachfrage gleich, gibt es zum bisherigen Preis womöglich mehr Beeren als Käuferinnen und Käufer dafür. Die Betriebe können den Preis senken, um mehr Beeren zu verkaufen.'],
+[N,'Viele Jugendliche wünschen sich neue Kopfhörer. Nur wenige können sich das Modell leisten. Erklären Sie den Unterschied zwischen Bedürfnis und Nachfrage. Was könnte bei einem tieferen Preis passieren?',null,'','Der Wunsch nach Kopfhörern ist ein Bedürfnis. Zur Nachfrage zählen die Stücke, die Menschen zu einem bestimmten Preis kaufen wollen und können. Bei einem tieferen Preis können sich mehr Jugendliche das Modell leisten. Die nachgefragte Menge dürfte steigen.']
+]
+const key='abu-g04-v1',app=document.querySelector('main'),esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+let s,local=true
+try{s=JSON.parse(localStorage.getItem(key))}catch{local=false}
+function save(){try{localStorage.setItem(key,JSON.stringify(s))}catch{local=false}}
+function show(html){app.innerHTML=html+'<footer>'+(local?'Ihr Fortschritt bleibt in diesem Browser.':'Speichern blockiert. Ihr Fortschritt gilt nur bis zum Neuladen.')+'<br>Die App versendet keine Eingaben.</footer>';scrollTo(0,0)}
+function bar(){return '<div class="bar" aria-hidden="true">'+levels.map((_,i)=>'<span class="'+(i<(s?.high||0)?'on':'')+'"></span>').join('')+'</div>'}
+function home(){show(`<h1>${s?'Hallo, '+esc(s.name)+'!':'Willkommen!'}</h1><p class="sub">EFZ · 1. Lehrjahr &nbsp; / &nbsp; Geld und Wirtschaft</p>
+<article><div class="row"><div><strong>G04 &nbsp; / &nbsp; LERNZIEL</strong><h2 style="margin:6px 0">Preisbildung</h2></div>
+<svg viewBox="0 0 90 80" aria-hidden="true"><rect width="90" height="80" rx="20" fill="#edf3ff"/><path d="M17 17V64H75" fill="none" stroke="#98b7ff" stroke-width="3"/><path d="M25 22L70 56M25 56L70 22" stroke="#2457df" stroke-width="4" stroke-linecap="round"/><circle cx="47.5" cy="39" r="6" fill="white" stroke="#2457df" stroke-width="3"/></svg></div>
+<p>Wie bestimmen Angebot und Nachfrage den Preis? Üben Sie mit Beispielen aus dem Alltag.</p>
+<div class="row"><small>${s?s.done.length+' von ':''}14 Aufgaben${s?' bearbeitet':''}</small><small>${s?'Höchste Stufe '+s.high+' von 4':'4 Stufen'}</small></div>${bar()}
+${s?'':'<label for="nick">Ihr Pseudonym</label><input id="nick" maxlength="24" autocomplete="off" placeholder="z. B. Bergfuchs"><small>Verwenden Sie einen Fantasienamen. Schreiben Sie keine Namen oder persönlichen Angaben in Freitexte.</small>'}
+<div id="msg" role="alert"></div><button class="primary" onclick="start()">${!s?'Übung starten':s.end?'Auswertung ansehen':'Weiterüben'} &nbsp; →</button>
+${s?'<button class="link" onclick="reset()">Fortschritt löschen</button>':''}</article>`)}
+function reset(){if(confirm('Pseudonym, Antworten und Fortschritt auf diesem Gerät löschen?')){s=null;save();home()}}
+function start(){if(s)return render()
+let name=document.querySelector('#nick').value.trim()
+if(!name)return error('Geben Sie ein Pseudonym ein.')
+s={name,done:[],ok:[],miss:[],repeat:[],open:0,level:1,high:1,run:0};next()}
+function shuffle(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function level(i){return 1+Math.floor(i/4)}
+function next(){
+let pool=tasks.map((_,i)=>i).filter(i=>!s.done.includes(i))
+s.redo=!pool.length
+if(s.redo)pool=s.miss.filter(i=>!s.repeat.includes(i))
+if(!pool.length){s.end=true;save();return render()}
+let id=pool.sort((a,b)=>Math.abs(level(a)-s.level)-Math.abs(level(b)-s.level))[0]
+s.extra=s.level>level(id)
+if(s.extra)s.cover=true
+if(s.level!==level(id))s.run=0
+s.id=id;s.level=level(id);s.high=Math.max(s.high,s.level)
+let a=tasks[id][2]
+s.options=shuffle(Array.isArray(a)?[...a]:Object.values(a||{}))
+s.val='';s.map=[];s.hint=false;s.result='';save();render()}
+function error(t){document.querySelector('#msg').textContent=t}
+function render(){
+if(s.end)return summary()
+let [topic,q,a,h,e,u,rows]=tasks[s.id],l=level(s.id),finished=s.result
+let html=`<div class="row"><strong>G04 · PREISBILDUNG</strong><small>${s.redo?'Wiederholung':('Aufgabe '+(s.done.length+(finished?0:1))+' von 14')}</small></div>
+<article>${s.cover?"<p class=sub>Sie festigen jetzt frühere Inhalte. Ihre höchste Stufe bleibt erhalten.</p>":""}<strong>Stufe ${l} · ${levels[l-1]}</strong><h2 style="margin-top:12px">${q}</h2><p class="sub">Alle Beispielzahlen sind fiktiv.</p>`
+if(rows)html+='<table><tr><th>Fr./kg</th><th>Angebot</th><th>Nachfrage</th></tr>'+rows.map(([p,x,y])=>`<tr><td>${p}</td><td>${x} kg</td><td>${y} kg</td></tr>`).join('')+'</table>'
+if(finished){
+html+='<div class="box">Ihre Antwort<br>'+esc(s.map.length?Object.keys(a).map((x,i)=>x+' → '+s.map[i]).join('\n'):s.val)+'</div>'
+let answer=Array.isArray(a)?a[0]:typeof a==='number'?a+' '+u:a?Object.values(a).join(' · '):''
+html+=`<div class="box ${finished==='ok'?'good':''}"><b>${!a?'Musterantwort zum Vergleichen':finished==='ok'?'Richtig!':'Lösung'}</b>\n${finished==='bad'?answer+'\n':''}${e}</div><button class="primary" onclick="next()">Weiter →</button>`
+}else{
+if(s.hint)html+='<p class="box"><b>Noch nicht richtig · Zweiter Versuch</b><br>'+h+'</p>'
+if(Array.isArray(a))html+=s.options.map((v,i)=>`<button class="opt ${s.val===v?'chosen':''}" aria-pressed="${s.val===v}" onclick="choose(${i})"><b>${'ABC'[i]}</b>${v}</button>`).join('')
+else if(!a)html+='<small>Mindestens 40 Zeichen. Schreiben Sie keine Namen oder persönlichen Angaben. Ihre Antwort wird nicht bewertet.</small><textarea aria-label="Ihre Antwort" oninput="draft(this.value)" spellcheck="false">'+esc(s.val)+'</textarea><small id="count">'+s.val.trim().length+' Zeichen</small>'
+else if(typeof a==='number')html+=`<label>Ihre Antwort in ${u}<input inputmode="decimal" placeholder="Zahl eingeben" value="${esc(s.val)}" oninput="draft(this.value)"></label>`
+else html+=Object.keys(a).map((x,i)=>`<label>${x}<select onchange="s.map[${i}]=this.value;save()"><option value="">Bitte wählen</option>${s.options.map(v=>'<option '+(s.map[i]===v?'selected':'')+'>'+v+'</option>').join('')}</select></label>`).join('')
+html+='<div id="msg" role="alert"></div><button class="primary" onclick="check()">'+(a?'Antwort prüfen':'Mit Musterantwort vergleichen')+'</button>'
+}
+show(html+'</article>')}
+function choose(i){s.val=s.options[i];save();document.querySelectorAll('.opt').forEach((b,j)=>{b.classList.toggle('chosen',i===j);b.setAttribute('aria-pressed',i===j)});error('')}
+function draft(v){s.val=v;save();let c=document.querySelector('#count');if(c)c.textContent=v.trim().length+' Zeichen'}
+function number(v){v=v.trim();return /^(?:\d+|\d{1,3}(?:['’ʼ \u00a0\u202f]\d{3})+)(?:[.,]\d+)?$/.test(v)?Number(v.replace(/['’ʼ \u00a0\u202f]/g,'').replace(',','.')):NaN}
+function check(){
+if(s.result)return
+let i=s.id,a=tasks[i][2],ok=false
+if(!a){if(s.val.trim().length<40)return error('Schreiben Sie mindestens 40 Zeichen.');s.open++;s.result='open'}
+else{
+if(Array.isArray(a)){if(!s.val)return error('Wählen Sie eine Antwort.');ok=s.val===a[0]}
+else if(typeof a==='number'){let n=number(s.val);if(!Number.isFinite(n))return error('Geben Sie eine gültige Zahl ein.');ok=n===a}
+else{if(Object.keys(a).some((_,j)=>!s.map[j]))return error('Ordnen Sie alle Aussagen zu.');ok=Object.values(a).every((v,j)=>s.map[j]===v)}
+if(!ok&&!s.hint){s.hint=true;s.run=0;save();return render()}
+s.result=ok?'ok':'bad'
+if(ok){s.ok.push(i);if(!s.hint&&++s.run===2){s.level=Math.min(4,s.level+1);s.run=0}}
+else{if(!s.redo)s.miss.push(i);s.level=Math.max(1,s.level-1);s.run=0}
+}
+;(s.redo?s.repeat:s.done).push(i);save();render()}
+function summary(){
+let weak=[...new Set(s.done.filter(i=>i<12&&!s.ok.includes(i)).map(i=>tasks[i][0]))]
+show(`<h1>Übung abgeschlossen</h1><article><strong>IHRE EINSCHÄTZUNG · KEINE NOTE</strong><h2 style="margin-top:16px">Stufe ${s.high} · ${levels[s.high-1]}</h2>Höchste erreichte Stufe${bar()}
+<p><b>${s.ok.length} von 12</b> Aufgaben richtig gelöst, einschliesslich Wiederholungen.</p><p>${s.open} offene Antworten zum Selbstvergleich. Diese zählen separat.</p>
+<div class="box">${weak.length?'Üben Sie diese Themen nochmals: '+weak.join(', ')+'.':s.miss.length?'Sie haben alle zuerst falsch gelösten Aufgaben in der Wiederholung geschafft. Zur Festigung: '+[...new Set(s.miss.map(i=>tasks[i][0]))].join(', ')+'.':'Alle geschlossenen Aufgaben sind gelöst. Erklären Sie zur Festigung die Preisbildung an einem eigenen Beispiel.'}</div><button class="primary" onclick="reset()">Löschen und neu starten</button><button class="link" onclick="home()">Zur Übersicht</button></article>`)}
+home()
+</script></html>
