@@ -19,18 +19,8 @@
   "use strict";
 
   ABU.MODULES = [
-    {
-      id: "lernstudio",
-      title: "Lernstudio",
-      icon: "book-open",
-      aspects: ["Wirtschaft"],
-      summary: "Üben Sie die Lernziele Ihres Lehrjahrs, nach Themen geordnet, mit Aufgaben, die sich Ihrem Niveau anpassen.",
-      skills: ["Lohnabrechnung prüfen", "Budget beurteilen", "Preisbildung erklären"],
-      status: "live",
-      href: "lernstudio/",
-      resumeHref: "lernstudio/lehrjahr-1/geld-und-wirtschaft/", // bestehender Lernstand (Schlüssel abu-lernstudio:)
-      meta: "3 Lehrjahre · nach Themen geordnet"
-    },
+    /* Das Lernstudio hat keine eigene Karte mehr: Zugang über «Lernstudio öffnen» im Kopfbereich
+       (index.html) → lernstudio/ mit allen Lehrjahren. */
     {
       id: "rechtslabor",
       title: "Rechtslabor",

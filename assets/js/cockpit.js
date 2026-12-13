@@ -94,7 +94,7 @@
 
     var live = ABU.MODULES.filter(function (m) { return m.status === "live"; }).length;
     var count = document.getElementById("module-count");
-    if (count) count.textContent = live + " von " + ABU.MODULES.length + " Modulen verfügbar";
+    if (count) count.textContent = live ? live + " von " + ABU.MODULES.length + " Modulen verfügbar" : "Weitere Module";
 
     Array.prototype.forEach.call(document.querySelectorAll("[data-icon]"), function (el) {
       el.insertAdjacentHTML("afterbegin", ABU.icon(el.getAttribute("data-icon"), el.getAttribute("data-icon-class")));

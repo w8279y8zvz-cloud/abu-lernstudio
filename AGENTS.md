@@ -222,8 +222,8 @@ lernstudio/                         Lehrjahre wählen
 - Lehrpersonen-Einstellungen: `THEMA`, `LEHRERBEREICH`, `FREIGEGEBEN`, `KATALOG`.
 - Aufgabentypen: `mc`, `match`, `num`, `sim`, `open`.
 - Speicher: Präfix `abu-lernstudio:` (**nie ändern** – bestehende Lernstände).
-  Die Startseite liest `abu-lernstudio:_last` für «Weiterüben als …» und verlinkt
-  dann direkt auf dieses Thema (`resumeHref` in `modules.js`).
+  Die Startseite hat keine eigene Lernstudio-Karte mehr (sie führte nur ins 1. Lehrjahr);
+  Zugang über den Knopf «Lernstudio öffnen» → `lernstudio/`.
 - Alte Links auf `/#lehrperson` leitet die Startseite hierher weiter.
 - Die App hat noch eigene CSS-Variablen und eine eingebettete Schrift.
   Geplant: Umstellung auf `tokens.css` (gleiche Werte, kein optischer Bruch).
