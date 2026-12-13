@@ -100,6 +100,21 @@ Abgleich der Rechtsaussagen mit dem amtlichen Text auf Fedlex. **Geprüft am:** 
 | Provisorische und definitive Rechnung, Raten, Verzugszins | Kantonales Recht, Lerntext | gemäss Lerntext, nicht auf Fedlex prüfbar |
 | Betreibung bei Nichtbezahlen | SchKG (allgemein) | ✓ (Grundsatz, siehe Prüfliste Kaufen und Finanzieren) |
 
+## Zusatzaufgaben (A13 ff.) · zusätzlich geprüft am 13.12.2026
+
+| Aussage in der App | Quelle | Ergebnis |
+|---|---|---|
+| G1-A19: Wer belastete Einkünfte nicht deklariert, verliert den Anspruch auf Rückerstattung der Verrechnungssteuer | VStG Art. 23 Abs. 1 | ✓ |
+| G2-A18: Bei ausserordentlichem Zahlungsbedarf kann der Höchstbetrag der Ausgaben erhöht werden | BV Art. 126 Abs. 3 (Stand 8.3.2026) | ✓ |
+| G3-A14, A16, A20: Heilbehandlungen (Ärztinnen, Physiotherapie) und Bildung sind ausgenommen | MWSTG Art. 21 Abs. 2 Ziff. 3 und 11 | ✓ |
+| G3-A16: Lebensmittel im Restaurant (gastgewerbliche Leistung) zum Normalsatz | MWSTG Art. 25 Abs. 3 | ✓ |
+| G5-A15: Lastenausgleich auch für soziodemografische Lasten | BV Art. 135 Abs. 2 Bst. c | ✓ |
+| G7-A15: Kinderabzug bei gleicher Einkommenshöhe | DBG Art. 35 Abs. 1 Bst. a | ✓ |
+| G8-A16: Versicherungsprämien bis zu einem Höchstbetrag abziehbar | DBG Art. 33 Abs. 1 Bst. g | ✓ |
+| G8-A18: Fahrkosten bei der direkten Bundessteuer höchstens CHF 3’300 | DBG Art. 26 Abs. 1 Bst. a | ✓ |
+| G6-A18: Interkantonale Doppelbesteuerung untersagt | BV Art. 127 Abs. 3 | ✓ |
+| G4, G10, G11: Steuerfüsse, Raten, Mahnung | Kantonales Recht, Lerntext | gemäss Lerntext |
+
 ## Bewusste Vereinfachungen
 
 - Grenzgängerinnen und Grenzgänger kommen in den Aufgaben nicht vor: Ihre Besteuerung hängt von
