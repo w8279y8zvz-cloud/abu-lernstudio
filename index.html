@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="light dark">
 <meta name="description" content="ABU Cockpit – digitale Lernplattform für den allgemeinbildenden Unterricht an Schweizer Berufsfachschulen. Ohne Konto, ohne Datenübertragung.">
-<meta name="theme-color" content="#f7f8fb">
+<meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1020" media="(prefers-color-scheme: dark)">
 <title>ABU Cockpit – Digitale Lernplattform</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/dm-sans.woff" as="font" type="font/woff" crossorigin>
@@ -14,7 +15,7 @@
 <link rel="stylesheet" href="assets/css/cockpit.css">
 </head>
 <body>
-<a class="skip-link" href="#module">Zu den Modulen springen</a>
+<a class="skip-link" href="#lernstudio">Zum Lernstudio springen</a>
 
 <header class="topbar">
   <div class="container topbar__inner">
@@ -28,14 +29,15 @@
 
 <main>
   <section class="hero">
+    <div class="hero__bg" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="container hero__grid">
       <div>
-        <span class="eyebrow reveal" style="--i:0" data-icon="sparkles" data-icon-class="icon--sm">Digitale Lernplattform</span>
+        <span class="pill reveal" style="--i:0" data-icon="sparkles" data-icon-class="icon--sm">Digitale Lernplattform für das ABU</span>
         <h1 class="hero__title reveal" style="--i:1">Handeln lernen für <em>Alltag, Beruf</em> und Gesellschaft.</h1>
-        <p class="hero__lead reveal" style="--i:2">Wählen Sie ein Modul und arbeiten Sie in Ihrem Tempo. Sie lösen realitätsnahe Situationen und erhalten zu jedem Schritt sofort eine Rückmeldung.</p>
+        <p class="hero__lead reveal" style="--i:2">Wählen Sie Ihr Lehrjahr und üben Sie in Ihrem Tempo. Sie lösen realitätsnahe Situationen und erhalten zu jedem Schritt sofort eine Rückmeldung.</p>
         <div class="hero__actions reveal" style="--i:3">
           <a class="btn btn--primary" href="lernstudio/">Lernstudio öffnen <span data-icon="arrow-right" data-icon-class="icon--arrow"></span></a>
-          <a class="btn btn--ghost" href="#module">Alle Module ansehen</a>
+          <a class="btn btn--ghost" href="#lernstudio">Lehrjahr wählen</a>
         </div>
         <ul class="trust reveal" style="--i:4">
           <li data-icon="user-x">Kein Konto nötig</li>
@@ -44,29 +46,44 @@
         </ul>
       </div>
 
-      <div class="card preview reveal" style="--i:3" aria-hidden="true">
-        <div class="preview__head">
-          <span class="icon-tile" data-icon="book-open"></span>
-          <div><strong>Lernstudio · Preisbildung</strong><span>Aufgabe 6 von 14</span></div>
+      <div class="hero__visual reveal" style="--i:3" aria-hidden="true">
+        <div class="card preview">
+          <div class="preview__head">
+            <span class="icon-tile year-3" data-icon="receipt"></span>
+            <div><strong>Steuern und Solidarität</strong><span>G3 · Aufgabe 6 von 14</span></div>
+          </div>
+          <div class="levels"><span class="is-past">Verstehen</span><span class="is-on">Anwenden</span><span>Transfer</span><span>Vertiefung</span></div>
+          <p class="preview__q">Ein Coiffeursalon verlangt CHF 50 für einen Haarschnitt, MWST inbegriffen. Wer trägt die Mehrwertsteuer?</p>
+          <div class="mock-opt is-good"><b data-icon="check"></b>Die Kundin, weil die Steuer im Preis enthalten ist</div>
+          <div class="mock-opt"><b>B</b>Der Salon, weil er die Steuer abrechnen muss</div>
+          <div class="feedback"><span data-icon="sparkles"></span>Richtig! Zwei Treffer in Folge – weiter auf «Transfer».</div>
         </div>
-        <div class="levels"><span class="is-past">Verstehen</span><span class="is-on">Anwenden</span><span>Transfer</span><span>Vertiefung</span></div>
-        <p class="preview__q">Die Erdbeerernte fällt besonders gut aus. Die Nachfrage bleibt gleich. Was geschieht mit dem Preis?</p>
-        <div class="mock-opt is-good"><b>A</b>Er sinkt tendenziell.</div>
-        <div class="mock-opt"><b>B</b>Er steigt.</div>
-        <div class="feedback"><span data-icon="sparkles"></span>Richtig! Zwei Treffer in Folge – Sie steigen auf «Transfer» auf.</div>
+        <div class="float-chip float-chip--a"><span data-icon="trophy"></span>G2 abgeschlossen</div>
+        <div class="float-chip float-chip--b"><span class="ring" style="--p:64;--size:34px"></span>64 %</div>
       </div>
     </div>
   </section>
 
-  <section class="modules" id="module" aria-labelledby="module-title">
+  <section class="studio" id="lernstudio" aria-labelledby="studio-title">
     <div class="container">
       <div class="section-head">
-        <span class="eyebrow" id="module-count">Module</span>
-        <h2 id="module-title">Weitere Module neben dem Lernstudio.</h2>
-        <p>Jedes Modul trainiert Kompetenzen, die Sie in Lehre, Alltag und als Bürgerin oder Bürger brauchen. Das Lernstudio öffnen Sie oben mit «Lernstudio öffnen».</p>
+        <span class="eyebrow" data-icon="book-open" data-icon-class="icon--sm">ABU Lernstudio</span>
+        <h2 id="studio-title">Drei Lehrjahre. Ein Ort zum Üben.</h2>
+        <p>Ihr Fortschritt bleibt auf diesem Gerät gespeichert. So sehen Sie jederzeit, wo Sie stehen.</p>
       </div>
-      <ul class="module-grid" id="module-grid"></ul>
-      <noscript><p>Bitte aktivieren Sie JavaScript, um die Module zu sehen. Direkt zum <a href="lernstudio/">Lernstudio</a>.</p></noscript>
+      <div class="bento" id="bento"></div>
+      <noscript><p>Bitte aktivieren Sie JavaScript. Direkt zum <a href="lernstudio/">Lernstudio</a>.</p></noscript>
+    </div>
+  </section>
+
+  <section class="tools" id="module" aria-labelledby="module-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-icon="sparkles" data-icon-class="icon--sm">Weitere Module</span>
+        <h2 id="module-title">Mehr als das Lernstudio.</h2>
+        <p>Diese Module ergänzen das Lernstudio. Sie öffnen sie direkt, ohne Lehrjahr zu wählen.</p>
+      </div>
+      <ul class="tool-grid" id="tool-grid"></ul>
     </div>
   </section>
 
@@ -77,32 +94,47 @@
         <h2 id="principles-title">Selbstständig, auf Ihrem Niveau, mit direkter Rückmeldung.</h2>
       </div>
       <ul class="principle-grid">
-        <li class="principle">
+        <li class="card principle principle--wide year-1">
           <span class="icon-tile" data-icon="target"></span>
-          <h3>Handlungsorientiert</h3>
-          <p>Sie lösen Situationen aus Lehre, Wohnen, Konsum und Politik – so, wie sie Ihnen tatsächlich begegnen.</p>
+          <div>
+            <h3>Handlungsorientiert</h3>
+            <p>Sie lösen Situationen aus Lehre, Wohnen, Konsum und Politik – so, wie sie Ihnen tatsächlich begegnen.</p>
+          </div>
         </li>
-        <li class="principle">
-          <span class="icon-tile" data-icon="compass"></span>
-          <h3>Selbstständig</h3>
-          <p>Sie bestimmen Reihenfolge und Tempo. Ihr Stand bleibt auf Ihrem Gerät gespeichert.</p>
-        </li>
-        <li class="principle">
+        <li class="card principle year-2">
           <span class="icon-tile" data-icon="layers"></span>
           <h3>Auf Ihrem Niveau</h3>
           <p>Vier Stufen von «Verstehen» bis «Vertiefung». Die Aufgaben passen sich Ihren Antworten an.</p>
+          <div class="levels levels--mini" aria-hidden="true"><span class="is-past"></span><span class="is-past"></span><span class="is-on"></span><span></span></div>
         </li>
-        <li class="principle">
+        <li class="card principle year-3">
           <span class="icon-tile" data-icon="message-circle"></span>
           <h3>Sofortige Rückmeldung</h3>
           <p>Nach jeder Antwort erfahren Sie, was stimmt, erhalten Hinweise und können es erneut versuchen.</p>
+        </li>
+        <li class="card principle principle--wide principle--dark">
+          <span class="icon-tile" data-icon="compass"></span>
+          <div>
+            <h3>Selbstständig</h3>
+            <p>Sie bestimmen Reihenfolge und Tempo. Bei jedem neuen Durchgang erhalten Sie nach Möglichkeit Aufgaben, die Sie noch nicht gelöst haben.</p>
+          </div>
         </li>
       </ul>
     </div>
   </section>
 
+  <section class="modules modules--soon" aria-labelledby="soon-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Bald im Cockpit</span>
+        <h2 id="soon-title">Weitere Module sind in Entwicklung.</h2>
+      </div>
+      <ul class="module-grid" id="module-grid"></ul>
+    </div>
+  </section>
+
   <div class="container">
-    <section class="card privacy" aria-labelledby="privacy-title">
+    <section class="privacy" aria-labelledby="privacy-title">
       <span class="icon-tile" data-icon="lock"></span>
       <div>
         <h2 id="privacy-title">Ihre Daten bleiben bei Ihnen</h2>
@@ -122,6 +154,7 @@
 <script src="assets/js/icons.js"></script>
 <script src="assets/js/modules.js"></script>
 <script src="lernstudio/katalog.js"></script>
+<script src="assets/js/progress.js"></script>
 <script src="assets/js/cockpit.js"></script>
 </body>
 </html>

@@ -140,6 +140,15 @@ Inspiration: Linear, Notion, Quizlet – modern, minimalistisch, ruhig, viel Wei
 | Schatten | `--shadow-sm`, `--shadow-md`, `--shadow-lg` (dezent) |
 | Bewegung | `--duration-fast/base/slow`, `--ease-out`; bei `prefers-reduced-motion` automatisch 0 |
 
+**Lehrjahr-Farben:** `.year-1` Blau, `.year-2` Violett, `.year-3` Grün setzen `--year`, `--year-strong`
+(Text, AA) und `--year-soft` (Fläche). Komponenten nutzen diese Variablen mit Akzent als Rückfall.
+
+**Dunkelmodus:** folgt automatisch `prefers-color-scheme`; alle Werte in `tokens.css`. Keine festen
+Farben in Komponenten, sonst bricht der Dunkelmodus.
+
+**Fortschritt:** `assets/js/progress.js` liest den Lernstand der Themen-Apps nur lokal
+(Katalogfeld `store` = STORE-Präfix der App). Bausteine `.ring` (`data-p`), `.bar`, `.goal-dots`.
+
 **Komponenten (base.css):** `.container`, `.topbar`, `.brand`, `.btn--primary`,
 `.btn--ghost`, `.card`, `.chip` (`--live`, `--soon`, `--aspect`), `.icon-tile`,
 `.eyebrow`, `.section-head`, `.site-footer`, `.reveal` (Einblenden).

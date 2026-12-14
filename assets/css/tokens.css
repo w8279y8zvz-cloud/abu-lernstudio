@@ -14,7 +14,7 @@
 }
 
 :root {
-  color-scheme: light;
+  color-scheme: light dark;
 
   /* ---- Farben: Marke ---- */
   --color-accent: #4255ff;        /* Primärfarbe (bestehend) */
@@ -22,6 +22,12 @@
   --color-accent-strong: #2a37c2; /* Text auf hellem Akzentgrund */
   --color-accent-soft: #eef0ff;   /* Flächen, Badges */
   --color-accent-ring: rgba(66, 85, 255, .28);
+
+  /* ---- Farben: Lehrjahre (Orientierung) ----
+     --year-N: Fläche/Grafik, --year-N-strong: Text (AA), --year-N-soft: Hintergrund */
+  --year-1: #4255ff;  --year-1-strong: #2a37c2;  --year-1-soft: #eef0ff;
+  --year-2: #8b5cf6;  --year-2-strong: #6331d6;  --year-2-soft: #f3eeff;
+  --year-3: #0f9f75;  --year-3-strong: #08704f;  --year-3-soft: #e2f6ef;
 
   /* ---- Farben: Neutral ---- */
   --color-bg: #f7f8fb;
@@ -32,6 +38,7 @@
   --color-muted: #5f6680;         /* Sekundärtext, AA auf Weiss */
   --color-line: #e4e7f0;
   --color-line-strong: #d3d8e5;
+  --color-on-accent: #ffffff;
 
   /* ---- Farben: Rückmeldung ---- */
   --color-success: #12805c;
@@ -41,6 +48,11 @@
   --color-warning: #7a5200;
   --color-warning-soft: #fff3d1;
 
+  /* ---- Verläufe (Kopfbereiche) ---- */
+  --glow-1: rgba(66, 85, 255, .20);
+  --glow-2: rgba(139, 92, 246, .16);
+  --glow-3: rgba(15, 159, 117, .14);
+
   /* ---- Typografie ---- */
   --font-sans: "DM Sans", "Avenir Next", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
   --text-xs: .75rem;
@@ -49,7 +61,8 @@
   --text-lg: 1.125rem;
   --text-xl: 1.375rem;
   --text-2xl: clamp(1.6rem, 1.2rem + 1.6vw, 2.1rem);
-  --text-display: clamp(2.1rem, 1.4rem + 3vw, 3.4rem);
+  --text-3xl: clamp(2rem, 1.4rem + 2.4vw, 2.9rem);
+  --text-display: clamp(2.5rem, 1.5rem + 4.4vw, 4.6rem);
   --leading-tight: 1.12;
   --leading-snug: 1.35;
   --leading-normal: 1.6;
@@ -58,6 +71,7 @@
   --weight-medium: 500;
   --weight-semibold: 600;
   --weight-bold: 700;
+  --weight-black: 800;
 
   /* ---- Abstände (4er-Raster) ---- */
   --space-1: 4px;
@@ -73,27 +87,69 @@
   --space-20: 80px;
 
   /* ---- Layout ---- */
-  --container: 1120px;
+  --container: 1160px;
   --container-narrow: 820px;
   --header-height: 64px;
 
   /* ---- Radien ---- */
   --radius-sm: 8px;
   --radius-md: 12px;
-  --radius-lg: 16px;
-  --radius-xl: 22px;
+  --radius-lg: 18px;
+  --radius-xl: 26px;
   --radius-full: 999px;
 
   /* ---- Schatten (dezent) ---- */
   --shadow-sm: 0 1px 2px rgba(22, 26, 44, .04);
   --shadow-md: 0 1px 2px rgba(22, 26, 44, .04), 0 6px 20px -8px rgba(22, 26, 44, .10);
-  --shadow-lg: 0 2px 4px rgba(22, 26, 44, .04), 0 16px 40px -16px rgba(40, 52, 160, .22);
+  --shadow-lg: 0 2px 4px rgba(22, 26, 44, .04), 0 18px 44px -16px rgba(40, 52, 160, .26);
 
   /* ---- Bewegung ---- */
   --ease-out: cubic-bezier(.2, .8, .2, 1);
+  --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
   --duration-fast: 140ms;
   --duration-base: 220ms;
   --duration-slow: 480ms;
+  --duration-progress: 1100ms;
+}
+
+/* ---- Dunkelmodus: folgt der Einstellung des Geräts ---- */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-accent: #6b7bff;
+    --color-accent-hover: #8290ff;
+    --color-accent-strong: #aab3ff;
+    --color-accent-soft: rgba(107, 123, 255, .16);
+    --color-accent-ring: rgba(130, 144, 255, .45);
+
+    --year-1: #6b7bff;  --year-1-strong: #aab3ff;  --year-1-soft: rgba(107, 123, 255, .16);
+    --year-2: #a78bfa;  --year-2-strong: #c9b6ff;  --year-2-soft: rgba(167, 139, 250, .16);
+    --year-3: #2fc595;  --year-3-strong: #7ee0bd;  --year-3-soft: rgba(47, 197, 149, .15);
+
+    --color-bg: #0d1020;
+    --color-surface: #161a2e;
+    --color-surface-muted: #1f2440;
+    --color-ink: #f2f4ff;
+    --color-text: #cfd4ea;
+    --color-muted: #9aa1c0;
+    --color-line: #262c4a;
+    --color-line-strong: #343b60;
+    --color-on-accent: #0b0e1c;
+
+    --color-success: #4ad39b;
+    --color-success-soft: rgba(74, 211, 155, .14);
+    --color-danger: #ff7b8e;
+    --color-danger-soft: rgba(255, 123, 142, .14);
+    --color-warning: #ffcf66;
+    --color-warning-soft: rgba(255, 207, 102, .14);
+
+    --glow-1: rgba(107, 123, 255, .30);
+    --glow-2: rgba(167, 139, 250, .22);
+    --glow-3: rgba(47, 197, 149, .16);
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, .3);
+    --shadow-md: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px -10px rgba(0, 0, 0, .6);
+    --shadow-lg: 0 2px 4px rgba(0, 0, 0, .3), 0 20px 48px -18px rgba(0, 0, 0, .7);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -101,5 +157,6 @@
     --duration-fast: 0ms;
     --duration-base: 0ms;
     --duration-slow: 0ms;
+    --duration-progress: 0ms;
   }
 }

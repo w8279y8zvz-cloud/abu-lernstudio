@@ -23,6 +23,7 @@
      icon      Name aus assets/js/icons.js
      kurz      ein Satz, Sie-Form
      lernziele [Kürzel, Titel] – nur zur Anzeige; massgebend ist die App
+     store     STORE-Präfix der App (nur «live»), für die Fortschrittsanzeige
      status    "live" (Ordner mit App vorhanden) | "soon"
    ===================================================================== */
 (function (ABU) {
@@ -54,6 +55,7 @@
             id: "geld-und-wirtschaft",
             titel: "Geld und Wirtschaft",
             icon: "wallet",
+            store: "abu-lernstudio:",
             kurz: "Vom ersten Lohn über das Budget bis zur Preisbildung: Sie üben, wie Geld und Wirtschaft Ihren Alltag prägen.",
             lernziele: [
               ["G01", "Lohnabrechnung"],
@@ -79,6 +81,7 @@
             nr: "05",
             titel: "Kaufen und Finanzieren",
             icon: "shopping-cart",
+            store: "abu-lernstudio:lj2-kaufen-und-finanzieren:",
             kurz: "Sie erkennen Ursachen und Folgen von Schulden, verstehen die Betreibung und erklären, wie Preise entstehen.",
             lernziele: [
               ["G8", "Ursachen und Folgen von Verschuldung"],
@@ -121,6 +124,7 @@
             nr: "08",
             titel: "Steuern und Solidarität",
             icon: "receipt",
+            store: "abu-lernstudio:lj3-steuern-und-solidaritaet:",
             kurz: "Sie erklären, wie sich der Staat finanziert, berechnen Ihre Steuerrechnung und planen die Steuern im Budget ein.",
             lernziele: [
               ["G1", "Steuerarten unterscheiden"],
