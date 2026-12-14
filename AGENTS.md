@@ -146,6 +146,11 @@ Inspiration: Linear, Notion, Quizlet – modern, minimalistisch, ruhig, viel Wei
 **Dunkelmodus:** folgt automatisch `prefers-color-scheme`; alle Werte in `tokens.css`. Keine festen
 Farben in Komponenten, sonst bricht der Dunkelmodus.
 
+**Themen-Apps im Lernstudio:** binden nach ihrem eingebetteten `<style>` `tokens.css` und
+`assets/css/lernstudio-app.css` ein; `<body class="ls-app year-N">`. Die Datei ordnet die App-Variablen
+(`--accent`, `--card` …) den Tokens zu (Lehrjahr-Farbe, Dunkelmodus, Erfolgsanimation). Neue Themen-Apps
+übernehmen diese drei Zeilen; Lernlogik und `STORE` bleiben unberührt.
+
 **Fortschritt:** `assets/js/progress.js` liest den Lernstand der Themen-Apps nur lokal
 (Katalogfeld `store` = STORE-Präfix der App). Bausteine `.ring` (`data-p`), `.bar`, `.goal-dots`.
 
