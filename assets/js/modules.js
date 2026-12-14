@@ -78,15 +78,10 @@
       summary: "Verstehen Sie Abstimmungen und Wahlen und bilden Sie sich eine begründete Meinung.",
       skills: ["Vorlagen analysieren", "Standpunkte vertreten"],
       status: "soon"
-    },
-    {
-      id: "pruefungstrainer",
-      title: "Prüfungstrainer",
-      icon: "graduation-cap",
-      aspects: ["Alle Aspekte"],
-      summary: "Bereiten Sie sich gezielt und mit sofortiger Rückmeldung auf die Schlussprüfung vor.",
-      skills: ["Wissen abrufen", "Lücken erkennen"],
-      status: "soon"
     }
+    /* Prüfungstrainer vorläufig ausgeblendet (Entscheid Lehrperson 14.12.2026). Bei Bedarf wieder ergänzen:
+       { id: "pruefungstrainer", title: "Prüfungstrainer", icon: "graduation-cap", aspects: ["Alle Aspekte"],
+         summary: "Bereiten Sie sich gezielt und mit sofortiger Rückmeldung auf die Schlussprüfung vor.",
+         skills: ["Wissen abrufen", "Lücken erkennen"], status: "soon" } */
   ];
 })(window.ABU = window.ABU || {});

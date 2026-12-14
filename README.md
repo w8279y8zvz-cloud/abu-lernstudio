@@ -12,6 +12,5 @@ Berufsfachschulen. Ohne Konto, ohne Datenübertragung, läuft direkt auf GitHub 
 | ABU Budgetlabor | in Entwicklung | – |
 | ABU Börsenlabor | in Entwicklung | – |
 | ABU Politikstudio | in Entwicklung | – |
-| ABU Prüfungstrainer | in Entwicklung | – |
 
 Aufbau, Designsystem und Regeln für die Weiterentwicklung: siehe [AGENTS.md](AGENTS.md).
