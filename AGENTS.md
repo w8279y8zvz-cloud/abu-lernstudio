@@ -108,6 +108,14 @@ dieser Checkliste geprüft:
 │   │   ├── index.html
 │   │   └── kaufen-und-finanzieren/index.html   Übungs-App G8–G12
 │   └── lehrjahr-3/index.html
+├── fakt-oder-fake/         Modul «Fakt oder Fake» (Fall der Woche + Archiv)
+│   ├── index.html, fakt-oder-fake.css, fakt-oder-fake.js
+│   └── fakt-oder-fake.json  Datendatei (Array, neue Einträge anhängen)
+├── begriffe/               Modul «Begriffe & Karteikarten» (Glossar + Trainer)
+│   ├── index.html, begriffe.css, begriffe.js
+│   └── daten/index.json, daten/<thema-slug>.json
+├── tools/pruefe-fakt-oder-fake.ps1  Prüfskript für die Datendatei
+├── tools/pruefe-begriffe.ps1        Prüfskript für begriffe/daten/
 └── preisbildung/index.html ältere Einzelübung G04 (Bestand, nicht verlinkt)
 ```
 
@@ -227,6 +235,50 @@ lernstudio/                         Lehrjahre wählen
 - Alte Links auf `/#lehrperson` leitet die Startseite hierher weiter.
 - Die App hat noch eigene CSS-Variablen und eine eingebettete Schrift.
   Geplant: Umstellung auf `tokens.css` (gleiche Werte, kein optischer Bruch).
+
+## 7a. Fakt oder Fake pflegen
+
+- Jede Woche wird automatisch der neueste freigeschaltete Eintrag zum «Fall der Woche»
+  (lokales Gerätedatum ≥ `sichtbar_ab`). Am Code muss dafür nichts geändert werden.
+- **Neue Einträge:** ans Array in `fakt-oder-fake/fakt-oder-fake.json` anhängen,
+  `sichtbar_ab` auf einen Montag setzen, Prüfskript ausführen, Prüfprotokoll in
+  `docs/rechtspruefung/` ablegen (z. B. `fakt-oder-fake-2027-02.md`).
+- Prüfskript (Windows, ohne Installation):
+  `powershell -ExecutionPolicy Bypass -File tools/pruefe-fakt-oder-fake.ps1`
+- Pflichtfelder: `id, thema, aussage, antwort, denkfalle, hinweis, erklaerung, quelle,
+  quelle_2, stand, geprueft_am, sichtbar_ab` (`quelle_2` darf leer sein);
+  `antwort` = `fakt` | `fake` | `teilweise`. Einträge mit Fehlern überspringt die Seite
+  (Meldung in der Konsole).
+- Vorschau eines künftigen Datums: `fakt-oder-fake/?datum=2027-01-11`.
+- Rechtsaussagen wie überall am Fedlex-Text prüfen (Abschnitt 2a).
+- Speicher: `abu-fakt-oder-fake:fortschritt` – nur id, Wahl, richtig/falsch,
+  Selbsteinschätzung, Datum. Die Begründung (Freitext) wird nie gespeichert.
+
+## 7b. Begriffe & Karteikarten pflegen
+
+- Das Modul sichert Fachbegriffe (Glossar + Karteikarten mit drei Fächern). Es doppelt keine
+  Lernstudio-Aufgaben; neue Themen brauchen **keine Codeänderung**.
+- **Neues Thema:** `begriffe/daten/<thema-slug>.json` anlegen (Aufbau wie
+  `geld-und-wirtschaft.json`: `thema`, `slug`, `stand`, `lernziele[]` mit `id`, `titel`, `begriffe[]`),
+  in `begriffe/daten/index.json` eintragen (`slug`, `thema`, `datei`), Prüfskript ausführen:
+  `powershell -ExecutionPolicy Bypass -File tools/pruefe-begriffe.ps1`
+- Pflichtfelder je Begriff: `id` (eindeutig über alle Themen, z. B. `g01-nettolohn`), `begriff`,
+  `erklaerung`, `beispiel`, `situation`, `abgrenzung`, `verwandt` (Liste von IDs). Mindestens
+  4 Begriffe pro Thema (sonst funktioniert Kartentyp B nicht).
+- Regeln für die Felder:
+  - `erklaerung`: 1–3 Sätze in Alltagssprache, ohne unerklärte Fremdwörter.
+  - `beispiel`: konkret aus dem Alltag von Lernenden (Lehre, Handy, Ausgang, erster Lohn).
+  - `situation`: kurze Szene in der Sie-Form, endet mit einer Frage, enthält den gesuchten Begriff **nicht**.
+  - `abgrenzung`: grenzt vom häufigsten Verwechslungsbegriff ab.
+  - `verwandt`: 1–3 IDs von oft verwechselten oder eng verbundenen Begriffen (dienen auch als Ablenker).
+  - Rechtliche oder aktuelle Angaben (Beträge, Prozentsätze) nur nach Prüfung an Schweizer Quellen
+    (Recht: Fedlex, Abschnitt 2a); im Zweifel weglassen, damit Begriffe lange gültig bleiben.
+- Deep-Links: `begriffe/?thema=<slug>`, `…&lernziel=G01` (öffnet die Karteikarten für G01),
+  `begriffe/?id=<begriff-id>` (öffnet den Begriff im Glossar), Test der Fälligkeit mit `&datum=JJJJ-MM-TT`.
+- Lernstudio-Verknüpfung: In einer Themen-App pro Lernziel einen Link
+  `…/begriffe/?thema=<slug>&lernziel=<ID>` ergänzen (Beispiel: `BEGRIFFE_LINK` in «Geld und Wirtschaft»).
+- Speicher: `abu-begriffe:<slug>` – pro Begriff nur `fach`, `zuletzt`, `richtig`, `falsch`, `aGesehen`.
+
 ## 8. Prüfliste vor jeder Veröffentlichung
 
 - [ ] Lokal mit einem statischen Server getestet (z. B. `npx serve` oder `python -m http.server`).

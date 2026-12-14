@@ -22,6 +22,28 @@
     /* Das Lernstudio hat keine eigene Karte mehr: Zugang über «Lernstudio öffnen» im Kopfbereich
        (index.html) → lernstudio/ mit allen Lehrjahren. */
     {
+      id: "fakt-oder-fake",
+      title: "Fakt oder Fake",
+      icon: "search",
+      aspects: ["Sprache und Kommunikation", "Recht", "Wirtschaft"],
+      summary: "Prüfen Sie jede Woche eine Behauptung aus den sozialen Medien und begründen Sie Ihr Urteil.",
+      skills: ["Aussagen kritisch prüfen", "Quellen beurteilen", "Urteil begründen"],
+      status: "live",
+      href: "fakt-oder-fake/",
+      meta: "Jede Woche ein neuer Fall"
+    },
+    {
+      id: "begriffe",
+      title: "Begriffe & Karteikarten",
+      icon: "layers",
+      aspects: ["Wirtschaft", "Sprache und Kommunikation"],
+      summary: "Schlagen Sie Fachbegriffe nach und wiederholen Sie sie mit Karteikarten, bis sie sitzen.",
+      skills: ["Fachbegriffe erklären", "Begriffe unterscheiden"],
+      status: "live",
+      href: "begriffe/",
+      meta: "Glossar und Karteikarten"
+    },
+    {
       id: "rechtslabor",
       title: "Rechtslabor",
       icon: "scale",

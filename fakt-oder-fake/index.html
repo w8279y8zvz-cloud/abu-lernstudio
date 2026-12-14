@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Fakt oder Fake · ABU Cockpit</title>
+<meta name="description" content="Jede Woche eine Behauptung aus den sozialen Medien prüfen: Fakt, Fake oder teilweise richtig? Ohne Konto, ohne Datenübertragung.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="fakt-oder-fake.css">
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a class="brand" href="../" aria-label="ABU Cockpit – Startseite">
+      <span class="brand__mark" data-icon="gauge"></span>
+      <span class="brand__name">ABU <b>Cockpit</b></span>
+    </a>
+    <span class="topbar__meta">Fakt oder Fake</span>
+  </div>
+</header>
+
+<main class="container" id="inhalt">
+  <div class="ff-col">
+    <div class="ff-head reveal" style="--i:0">
+      <a class="ff-back" href="../"><span data-icon="arrow-left"></span>Startseite</a>
+      <span class="eyebrow"><span data-icon="search" data-icon-class="icon--sm"></span>Medienkompetenz · jede Woche ein neuer Fall</span>
+      <h1>Fakt oder Fake</h1>
+      <p class="ff-lead">Prüfen Sie Behauptungen, wie sie in den sozialen Medien kursieren. Entscheiden Sie, ob die Aussage stimmt, und begründen Sie Ihr Urteil. Danach sehen Sie die Auflösung mit Quellen.</p>
+      <div class="ff-progress" id="fortschritt" hidden></div>
+    </div>
+
+    <p class="ff-testmodus" id="testmodus" hidden></p>
+
+    <section class="ff-section reveal" style="--i:1" aria-labelledby="fall-titel">
+      <div class="ff-section__head">
+        <h2 id="fall-titel" tabindex="-1">Fall der Woche</h2>
+        <span class="ff-section__meta" id="fall-meta"></span>
+      </div>
+      <div id="fall">
+        <p class="card ff-message" role="status">Die Fälle werden geladen …</p>
+      </div>
+    </section>
+
+    <section class="ff-section reveal" style="--i:2" id="archiv-bereich" aria-labelledby="archiv-titel" hidden>
+      <div class="ff-section__head">
+        <h2 id="archiv-titel"><span data-icon="archive"></span>Archiv</h2>
+        <span class="ff-section__meta">Ältere Fälle zum Üben, die neuesten zuerst</span>
+      </div>
+      <ul class="ff-archiv" id="archiv"></ul>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <span>ABU Cockpit · Fakt oder Fake</span>
+    <span>Ihr Stand bleibt auf diesem Gerät. Es werden keine Daten übertragen.</span>
+  </div>
+</footer>
+
+<script src="../assets/js/icons.js"></script>
+<script src="fakt-oder-fake.js"></script>
+</body>
+</html>

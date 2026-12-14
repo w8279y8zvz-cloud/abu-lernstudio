@@ -147,6 +147,8 @@ a.module:hover .module__cta .icon { transform: translateX(3px); }
 @media (min-width: 640px) { .module-grid > li:first-child { grid-column: span 2; } }
 @media (min-width: 640px) and (max-width: 1039px) { .module-grid > li:last-child:nth-child(even) { grid-column: span 2; } }
 @media (min-width: 1040px) { .module-grid > li:first-child { grid-row: span 2; } }
+/* Bleibt in der letzten Zeile nur eine Karte übrig, füllt sie die Zeile (z. B. bei 7 Modulen). */
+@media (min-width: 1040px) { .module-grid > li:last-child:nth-child(3n+1) { grid-column: span 3; } }
 .module--featured .module__title { font-size: var(--text-xl); }
 .module--featured .module__summary { font-size: var(--text-base); max-width: 46ch; }
 .skills { display: flex; flex-wrap: wrap; gap: 6px var(--space-4); margin: 0; padding: 0; list-style: none; font-size: var(--text-sm); color: var(--color-text); }

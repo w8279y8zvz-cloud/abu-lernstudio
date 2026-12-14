@@ -1,0 +1,352 @@
+{
+  "thema": "Geld und Wirtschaft",
+  "slug": "geld-und-wirtschaft",
+  "stand": "2026-12",
+  "lernziele": [
+    {
+      "id": "G01",
+      "titel": "Lernende können Elemente einer Lohnabrechnung erklären.",
+      "begriffe": [
+        {
+          "id": "g01-bruttolohn",
+          "begriff": "Bruttolohn",
+          "erklaerung": "Der vereinbarte Lohn vor allen Abzügen. Er steht im Arbeits- oder Lehrvertrag und zuoberst auf der Lohnabrechnung.",
+          "beispiel": "Im Lehrvertrag steht ein Lohn von 900 Franken pro Monat. Das ist der Bruttolohn.",
+          "situation": "Sie unterschreiben Ihren Lehrvertrag. Dort steht: 900 Franken pro Monat. Auf Ihrem Konto kommt später aber weniger an. Wie heisst der Betrag im Vertrag?",
+          "abgrenzung": "Der Nettolohn ist tiefer, weil die Sozialabzüge bereits abgezogen sind.",
+          "verwandt": [
+            "g01-nettolohn",
+            "g01-sozialabzuege"
+          ]
+        },
+        {
+          "id": "g01-sozialabzuege",
+          "begriff": "Sozialabzüge",
+          "erklaerung": "Beiträge an die Sozialversicherungen, die der Arbeitgeber direkt vom Bruttolohn abzieht und weiterleitet. Dazu gehören zum Beispiel AHV/IV/EO, Arbeitslosenversicherung (ALV), Nichtberufsunfallversicherung und je nach Alter und Lohn die Pensionskasse.",
+          "beispiel": "Auf der Lohnabrechnung stehen Zeilen wie «AHV/IV/EO» und «ALV». Diese Beträge werden vom Lohn abgezogen.",
+          "situation": "Auf Ihrer Lohnabrechnung werden Beträge für die AHV und die Arbeitslosenversicherung vom Lohn abgezogen. Wie nennt man diese Abzüge?",
+          "abgrenzung": "Steuern gehören in der Regel nicht dazu. Sie werden in der Schweiz meist nicht vom Lohn abgezogen, sondern später separat bezahlt.",
+          "verwandt": [
+            "g01-bruttolohn",
+            "g01-nettolohn"
+          ]
+        },
+        {
+          "id": "g01-nettolohn",
+          "begriff": "Nettolohn",
+          "erklaerung": "Der Betrag, der nach allen Abzügen tatsächlich auf das Konto überwiesen wird. Es gilt: Bruttolohn minus Abzüge = Nettolohn.",
+          "beispiel": "Vom Bruttolohn von 900 Franken bleiben nach den Sozialabzügen rund 830 Franken. Das ist der Nettolohn.",
+          "situation": "Am Monatsende sehen Sie im E-Banking, dass Ihr Lehrbetrieb rund 830 Franken überwiesen hat. Welcher Begriff passt zu diesem Betrag?",
+          "abgrenzung": "Der Bruttolohn ist der Betrag vor den Abzügen. Für das Budget zählt der Nettolohn, denn nur dieses Geld steht zur Verfügung.",
+          "verwandt": [
+            "g01-bruttolohn",
+            "g01-sozialabzuege"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "titel": "Lernende können verschiedene Zahlungsmittel einsetzen und Vor- und Nachteile identifizieren.",
+      "begriffe": [
+        {
+          "id": "g02-bargeld",
+          "begriff": "Bargeld",
+          "erklaerung": "Münzen und Banknoten. Man bezahlt direkt und sieht sofort, wie viel Geld noch übrig ist. Nachteil: Bargeld kann verloren gehen oder gestohlen werden, und grosse Beträge sind unpraktisch.",
+          "beispiel": "Für den Wochenmarkt nehmen Sie eine 20er-Note und etwas Münz mit.",
+          "situation": "Sie wollen Ihr Ausgangsbudget streng einhalten und nehmen deshalb nur 50 Franken in Noten mit. Welches Zahlungsmittel nutzen Sie?",
+          "abgrenzung": "Bei Karten und digitalen Zahlungsmitteln fliesst das Geld über ein Konto. Bei Bargeld wechselt das Geld direkt die Hand.",
+          "verwandt": [
+            "g02-debitkarte",
+            "g02-digitale-zahlungsmittel"
+          ]
+        },
+        {
+          "id": "g02-konto",
+          "begriff": "Konto",
+          "erklaerung": "Ein Konto bei einer Bank oder bei der Post, auf dem Geld aufbewahrt, empfangen und überwiesen wird. Ein Privat- oder Lohnkonto braucht man zum Beispiel, damit der Lohn überwiesen werden kann.",
+          "beispiel": "Für den ersten Lehrlingslohn eröffnen Sie ein Jugendkonto bei einer Bank.",
+          "situation": "Ihr Lehrbetrieb fragt nach Ihrer IBAN, damit er Ihnen den Lohn überweisen kann. Was brauchen Sie dafür?",
+          "abgrenzung": "Das Konto ist der «Ort», an dem das Geld liegt. E-Banking, Debitkarte und Twint sind Wege, um mit diesem Geld zu bezahlen.",
+          "verwandt": [
+            "g02-e-banking",
+            "g02-debitkarte"
+          ]
+        },
+        {
+          "id": "g02-e-banking",
+          "begriff": "E-Banking",
+          "erklaerung": "Zugang zum eigenen Konto über das Internet oder eine Banking-App. Damit kann man den Kontostand prüfen, Rechnungen bezahlen (zum Beispiel QR-Rechnungen) und Daueraufträge einrichten.",
+          "beispiel": "Sie richten im E-Banking einen Dauerauftrag ein, damit die Handyrechnung jeden Monat automatisch bezahlt wird.",
+          "situation": "Sie scannen die QR-Rechnung der Krankenkasse mit der App Ihrer Bank und geben die Zahlung frei. Was nutzen Sie?",
+          "abgrenzung": "Mit digitalen Zahlungsmitteln wie Twint bezahlt man vor allem an der Kasse oder schickt Geld an Freunde. Im E-Banking verwaltet man das Konto und bezahlt Rechnungen.",
+          "verwandt": [
+            "g02-konto",
+            "g02-digitale-zahlungsmittel"
+          ]
+        },
+        {
+          "id": "g02-debitkarte",
+          "begriff": "Debitkarte",
+          "erklaerung": "Eine Karte, die zu einem Konto gehört. Beim Bezahlen oder Geldabheben wird der Betrag direkt oder nach kurzer Zeit vom Konto abgebucht. Man gibt grundsätzlich nur Geld aus, das auf dem Konto ist.",
+          "beispiel": "Sie bezahlen im Laden mit der Karte Ihrer Bank, und der Betrag erscheint sofort im Kontoauszug.",
+          "situation": "Sie bezahlen den Einkauf mit der Karte Ihrer Bank. Noch am selben Tag ist der Betrag von Ihrem Konto abgebucht. Welche Karte haben Sie benutzt?",
+          "abgrenzung": "Bei der Kreditkarte wird zuerst gekauft und erst später mit einer Monatsrechnung bezahlt.",
+          "verwandt": [
+            "g02-kreditkarte",
+            "g02-konto"
+          ]
+        },
+        {
+          "id": "g02-kreditkarte",
+          "begriff": "Kreditkarte",
+          "erklaerung": "Mit der Kreditkarte kauft man zuerst und bezahlt später. Die Ausgaben werden gesammelt und einmal pro Monat in Rechnung gestellt. Wer die Rechnung nicht vollständig bezahlt, zahlt auf dem Rest hohe Zinsen.",
+          "beispiel": "Sie buchen online ein Hotel mit der Kreditkarte. Bezahlt wird erst mit der Monatsrechnung.",
+          "situation": "Sie kaufen im Onlineshop ein. Das Geld wird nicht sofort abgebucht, sondern Ende Monat kommt eine Sammelrechnung für alle Einkäufe. Welches Zahlungsmittel war das?",
+          "abgrenzung": "Bei der Debitkarte wird das Geld direkt vom eigenen Konto abgebucht. Bei der Kreditkarte gibt der Kartenherausgeber zuerst Kredit.",
+          "verwandt": [
+            "g02-debitkarte"
+          ]
+        },
+        {
+          "id": "g02-digitale-zahlungsmittel",
+          "begriff": "Digitale Zahlungsmittel",
+          "erklaerung": "Bezahlen mit Smartphone oder Smartwatch, zum Beispiel mit einer App wie Twint oder mit einer Wallet, in der eine Karte hinterlegt ist. Das ist schnell und praktisch. Man verliert aber leicht den Überblick über viele kleine Beträge, und ohne Handy oder Akku geht nichts.",
+          "beispiel": "Sie bezahlen den Kaffee am Kiosk, indem Sie das Handy ans Terminal halten.",
+          "situation": "Sie schulden einem Kollegen 12 Franken für die Pizza und schicken ihm das Geld in Sekunden mit einer App aufs Handy. Was nutzen Sie?",
+          "abgrenzung": "Hinter digitalen Zahlungsmitteln steckt immer ein Konto oder eine Karte. Das Geld kommt also nicht aus dem Handy.",
+          "verwandt": [
+            "g02-e-banking",
+            "g02-bargeld"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "titel": "Lernende können ein realistisches Budget erstellen und dieses evaluieren.",
+      "begriffe": [
+        {
+          "id": "g03-budget",
+          "begriff": "Budget",
+          "erklaerung": "Ein Plan, der die erwarteten Einnahmen und Ausgaben für einen bestimmten Zeitraum gegenüberstellt, meist für einen Monat. Ziel ist, dass die Ausgaben nicht höher sind als die Einnahmen.",
+          "beispiel": "Sie planen: 830 Franken Lohn, davon 35 Franken Handy, 60 Franken Ausgang, 100 Franken Sparen usw.",
+          "situation": "Vor dem ersten Lehrlingslohn planen Sie, wie viel Sie jeden Monat für Handy, Essen, Ausgang und Sparen ausgeben wollen. Was erstellen Sie?",
+          "abgrenzung": "Das Budget ist eine Planung für die Zukunft. Erst der Vergleich mit den tatsächlichen Ausgaben zeigt, ob es realistisch war.",
+          "verwandt": [
+            "g03-uebersicht",
+            "g03-fixkosten",
+            "g03-variable-kosten"
+          ]
+        },
+        {
+          "id": "g03-fixkosten",
+          "begriff": "Fixkosten",
+          "erklaerung": "Ausgaben, die regelmässig in gleicher oder fast gleicher Höhe anfallen und sich kurzfristig kaum verändern lassen, zum Beispiel Handyabo, Krankenkassenprämie, ÖV-Abo oder Miete.",
+          "beispiel": "Das ÖV-Abo kostet jeden Monat gleich viel, egal wie oft Sie fahren.",
+          "situation": "Jeden Monat werden 35 Franken für Ihr Handyabo abgebucht, egal wie viel Sie telefonieren. Zu welcher Art von Ausgaben gehört das?",
+          "abgrenzung": "Variable Kosten schwanken von Monat zu Monat und lassen sich leichter beeinflussen.",
+          "verwandt": [
+            "g03-variable-kosten",
+            "g03-budget"
+          ]
+        },
+        {
+          "id": "g03-variable-kosten",
+          "begriff": "Variable Kosten",
+          "erklaerung": "Ausgaben, deren Höhe von Monat zu Monat schwankt und die man selbst stark beeinflussen kann, zum Beispiel Ausgang, auswärts essen, Freizeit oder Shopping.",
+          "beispiel": "Im Ausgang geben Sie mal 40, mal 120 Franken aus.",
+          "situation": "Im Juni geben Sie 60 Franken für den Ausgang aus, im Juli wegen eines Festivals 180 Franken. Zu welcher Art von Ausgaben gehört das?",
+          "abgrenzung": "Fixkosten fallen regelmässig in gleicher Höhe an. Bei den variablen Kosten kann man am ehesten sparen.",
+          "verwandt": [
+            "g03-fixkosten",
+            "g03-budget"
+          ]
+        },
+        {
+          "id": "g03-rueckstellungen",
+          "begriff": "Rückstellungen",
+          "erklaerung": "Geld, das man jeden Monat zur Seite legt, um grössere oder unregelmässige Ausgaben später bezahlen zu können, zum Beispiel Steuern, Zahnarzt, Franchise, Kleider oder Ferien.",
+          "beispiel": "Sie legen jeden Monat 30 Franken für die Zahnarztkontrolle im Herbst zurück.",
+          "situation": "Sie legen monatlich 40 Franken auf ein separates Konto, damit Sie im Frühling die Steuerrechnung bezahlen können. Wie nennt man das im Budget?",
+          "abgrenzung": "Rückstellungen sind für bestimmte, erwartete Ausgaben vorgesehen. Sparen ohne festen Zweck ist etwas anderes.",
+          "verwandt": [
+            "g03-budget",
+            "g03-fixkosten"
+          ]
+        },
+        {
+          "id": "g03-uebersicht",
+          "begriff": "Übersicht Einnahmen/Ausgaben",
+          "erklaerung": "Eine Aufstellung aller Einnahmen und Ausgaben, zum Beispiel als Tabelle oder in einer App. Sie zeigt, wohin das Geld tatsächlich fliesst, und ist die Grundlage, um ein Budget zu erstellen und zu überprüfen.",
+          "beispiel": "In einer Tabelle stehen links alle Einnahmen (Lohn, Taschengeld) und rechts alle Ausgaben des Monats.",
+          "situation": "Sie notieren einen Monat lang jede Einnahme und jede Ausgabe in einer App und vergleichen am Ende die beiden Summen. Was erstellen Sie?",
+          "abgrenzung": "Das Budget plant im Voraus. Die Übersicht hält fest, was tatsächlich hereinkommt und ausgegeben wird.",
+          "verwandt": [
+            "g03-budget"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "titel": "Lernende können die Preisbildung mit Angebot und Nachfrage als Kernelement der Marktwirtschaft erkennen und erklären.",
+      "begriffe": [
+        {
+          "id": "g04-beduerfnis",
+          "begriff": "Bedürfnis",
+          "erklaerung": "Das Gefühl, dass einem etwas fehlt, verbunden mit dem Wunsch, diesen Mangel zu beheben. Bedürfnisse sind der Ausgangspunkt jeder wirtschaftlichen Tätigkeit.",
+          "beispiel": "Hunger, der Wunsch nach einem neuen Handy oder nach Anerkennung im Team.",
+          "situation": "Nach dem Training haben Sie grossen Durst und möchten unbedingt etwas trinken. Welcher Begriff beschreibt diesen Wunsch?",
+          "abgrenzung": "Erst wenn jemand ein Bedürfnis mit Geld befriedigen will und kann, entsteht Nachfrage auf dem Markt.",
+          "verwandt": [
+            "g04-nachfrage"
+          ]
+        },
+        {
+          "id": "g04-marktwirtschaft",
+          "begriff": "Marktwirtschaft",
+          "erklaerung": "Eine Wirtschaftsordnung, in der Haushalte und Unternehmen weitgehend frei entscheiden, was sie kaufen und herstellen. Die Preise entstehen auf Märkten durch Angebot und Nachfrage. In der Schweiz setzt der Staat Regeln und gleicht soziale Härten aus (soziale Marktwirtschaft).",
+          "beispiel": "Niemand schreibt einer Bäckerei vor, wie viele Gipfeli sie backen muss.",
+          "situation": "Eine Bäckerei entscheidet selbst, welche Brote sie backt und zu welchem Preis sie sie verkauft. Die Kundschaft entscheidet, wo sie einkauft. Welche Wirtschaftsordnung ist das?",
+          "abgrenzung": "In einer Planwirtschaft bestimmt der Staat, was zu welchem Preis hergestellt wird.",
+          "verwandt": [
+            "g04-preisbildung",
+            "g04-angebot",
+            "g04-nachfrage"
+          ]
+        },
+        {
+          "id": "g04-preisbildung",
+          "begriff": "Preisbildung",
+          "erklaerung": "Der Vorgang, wie auf einem Markt ein Preis entsteht. Wenn Angebot und Nachfrage aufeinandertreffen, pendelt sich ein Preis ein, bei dem die angebotene und die nachgefragte Menge gleich gross sind (Gleichgewichtspreis).",
+          "beispiel": "Sind viele Erdbeeren auf dem Markt, aber nur wenige Käufer, sinkt der Preis.",
+          "situation": "Nach einer schlechten Ernte gibt es wenig Erdbeeren, viele Leute wollen aber trotzdem welche. Der Preis pro Schale steigt. Welcher Vorgang wird hier beschrieben?",
+          "abgrenzung": "Angebot und Nachfrage sind die beiden Kräfte. Die Preisbildung ist das, was entsteht, wenn sie aufeinandertreffen.",
+          "verwandt": [
+            "g04-angebot",
+            "g04-nachfrage",
+            "g04-marktwirtschaft"
+          ]
+        },
+        {
+          "id": "g04-angebot",
+          "begriff": "Angebot",
+          "erklaerung": "Die Menge einer Ware oder Dienstleistung, die Verkäuferinnen und Verkäufer zu einem bestimmten Preis verkaufen wollen. Je höher der Preis, desto mehr wird in der Regel angeboten.",
+          "beispiel": "Weil sich Velos teurer verkaufen lassen, produzieren Hersteller mehr Velos.",
+          "situation": "Weil Velos plötzlich teurer verkauft werden können, stellen Hersteller mehr Velos her und bringen sie in die Läden. Welche Marktseite verändert sich?",
+          "abgrenzung": "Die Nachfrage ist die Seite der Käuferinnen und Käufer. Bei ihr gilt meistens das Gegenteil: Je höher der Preis, desto weniger wird gekauft.",
+          "verwandt": [
+            "g04-nachfrage",
+            "g04-preisbildung"
+          ]
+        },
+        {
+          "id": "g04-nachfrage",
+          "begriff": "Nachfrage",
+          "erklaerung": "Die Menge einer Ware oder Dienstleistung, die Käuferinnen und Käufer zu einem bestimmten Preis kaufen wollen und können. Je höher der Preis, desto weniger wird in der Regel nachgefragt.",
+          "beispiel": "Im Ausverkauf sind T-Shirts günstig, und viele Leute greifen zu.",
+          "situation": "Im Vorverkauf sind die Konzerttickets günstig, und sehr viele Leute wollen eines kaufen. Welche Marktseite wird hier beschrieben?",
+          "abgrenzung": "Ein Bedürfnis allein reicht nicht. Zur Nachfrage gehört, dass man auch bezahlen kann und will.",
+          "verwandt": [
+            "g04-angebot",
+            "g04-beduerfnis",
+            "g04-preisbildung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G05",
+      "titel": "Lernende können die Funktionsweise der Wirtschaft anhand des einfachen Wirtschaftskreislaufes und unterschiedlicher Anspruchsgruppen erklären.",
+      "begriffe": [
+        {
+          "id": "g05-wirtschaftskreislauf",
+          "begriff": "Einfacher Wirtschaftskreislauf",
+          "erklaerung": "Ein Modell, das zeigt, wie Haushalte und Unternehmen verbunden sind. Die Haushalte stellen ihre Arbeit zur Verfügung und erhalten dafür Einkommen. Mit diesem Geld kaufen sie Güter und Dienstleistungen der Unternehmen. So fliessen ein Güterstrom und ein Geldstrom in entgegengesetzter Richtung.",
+          "beispiel": "Arbeit fliesst vom Haushalt zum Unternehmen, Lohn zurück. Waren fliessen vom Unternehmen zum Haushalt, Geld für den Einkauf zurück.",
+          "situation": "Sie arbeiten in Ihrem Lehrbetrieb, erhalten dafür Lohn und kaufen damit im Supermarkt ein. Welches Modell beschreibt diese Geld- und Güterströme?",
+          "abgrenzung": "Der einfache Kreislauf kennt nur Haushalte und Unternehmen. Staat, Banken und Ausland kommen erst im erweiterten Wirtschaftskreislauf dazu.",
+          "verwandt": [
+            "g05-anspruchsgruppen"
+          ]
+        },
+        {
+          "id": "g05-anspruchsgruppen",
+          "begriff": "Anspruchsgruppen-Modell",
+          "erklaerung": "Ein Modell, das zeigt, welche Gruppen Erwartungen an ein Unternehmen haben, zum Beispiel Kundschaft, Mitarbeitende, Eigentümer und Kapitalgeber, Lieferanten, Staat, Konkurrenz und Öffentlichkeit. Ihre Interessen können sich widersprechen (Zielkonflikte).",
+          "beispiel": "Die Gemeinde erwartet Arbeitsplätze und Steuern, die Anwohner wollen möglichst wenig Lärm.",
+          "situation": "Die Mitarbeitenden wollen mehr Lohn, die Eigentümer mehr Gewinn und die Kundschaft tiefere Preise. Welches Modell macht diese unterschiedlichen Interessen sichtbar?",
+          "abgrenzung": "Der Wirtschaftskreislauf zeigt Geld- und Güterströme. Das Anspruchsgruppen-Modell zeigt Interessen und Erwartungen rund um ein Unternehmen.",
+          "verwandt": [
+            "g05-wirtschaftskreislauf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G06",
+      "titel": "Lernende können die wirtschaftliche Entwicklung einer Volkswirtschaft anhand von verschiedenen Messgrössen (Inflation/Deflation, BIP/VE) interpretieren und vergleichen.",
+      "begriffe": [
+        {
+          "id": "g06-konjunktur",
+          "begriff": "Konjunktur",
+          "erklaerung": "Die Schwankungen der wirtschaftlichen Entwicklung über mehrere Jahre. Typische Phasen sind Aufschwung, Hochkonjunktur, Abschwung und Tiefstand (Rezession).",
+          "beispiel": "In der Hochkonjunktur finden Firmen kaum genug Personal, im Abschwung bauen sie Stellen ab.",
+          "situation": "Firmen erhalten weniger Aufträge, einige stellen niemanden mehr ein, und die Arbeitslosigkeit steigt langsam. Welcher Begriff beschreibt dieses Auf und Ab der Wirtschaft?",
+          "abgrenzung": "Die Konjunktur beschreibt kurz- bis mittelfristige Schwankungen. Das langfristige Wachstum einer Volkswirtschaft ist etwas anderes.",
+          "verwandt": [
+            "g06-bip",
+            "g06-inflation"
+          ]
+        },
+        {
+          "id": "g06-bip",
+          "begriff": "Bruttoinlandprodukt (BIP)",
+          "erklaerung": "Der Wert aller Waren und Dienstleistungen, die in einem Land während eines Jahres (oder Quartals) für den Endverbrauch hergestellt werden. Das BIP ist die wichtigste Messgrösse für die Wirtschaftsleistung eines Landes.",
+          "beispiel": "Ein Bericht vergleicht, wie stark das BIP der Schweiz im letzten Jahr gewachsen ist.",
+          "situation": "Ein Bericht vergleicht, wie viel die Schweiz und Österreich in einem Jahr insgesamt an Waren und Dienstleistungen produziert haben. Welche Messgrösse wird verglichen?",
+          "abgrenzung": "Das BIP zählt, was im Inland produziert wird, egal von wem. Das Volkseinkommen zählt die Einkommen der Inländerinnen und Inländer. Für Vergleiche zwischen Ländern eignet sich das BIP pro Kopf besser.",
+          "verwandt": [
+            "g06-volkseinkommen",
+            "g06-konjunktur"
+          ]
+        },
+        {
+          "id": "g06-volkseinkommen",
+          "begriff": "Volkseinkommen (VE)",
+          "erklaerung": "Die Summe aller Einkommen, die die Inländerinnen und Inländer eines Landes in einem Jahr erzielen: Löhne, Gewinne, Zinsen sowie Mieten und Pachten. Dazu zählen auch Einkommen, die im Ausland erwirtschaftet werden.",
+          "beispiel": "Zum Volkseinkommen der Schweiz gehören die Löhne der Angestellten ebenso wie die Gewinne der Unternehmen.",
+          "situation": "Man zählt alle Löhne, Gewinne, Zinsen und Mieteinnahmen zusammen, die die Einwohnerinnen und Einwohner eines Landes in einem Jahr erhalten haben. Welche Messgrösse entsteht?",
+          "abgrenzung": "Das BIP misst die Produktion im Inland. Das Volkseinkommen misst die Einkommen der Inländer.",
+          "verwandt": [
+            "g06-bip"
+          ]
+        },
+        {
+          "id": "g06-inflation",
+          "begriff": "Inflation",
+          "erklaerung": "Das allgemeine Preisniveau steigt über längere Zeit. Mit dem gleichen Geld kann man weniger kaufen, die Kaufkraft sinkt. In der Schweiz wird die Teuerung mit dem Landesindex der Konsumentenpreise (LIK) gemessen.",
+          "beispiel": "Steigt die Teuerung, reicht der gleiche Lohn für weniger Einkäufe.",
+          "situation": "Für den gleichen Wocheneinkauf bezahlen Sie heute 110 Franken statt 100 Franken wie vor zwei Jahren, und auch viele andere Dinge sind teurer geworden. Welcher Begriff passt?",
+          "abgrenzung": "Wird nur ein einzelnes Produkt teurer, ist das noch keine Inflation. Gemeint ist ein Anstieg des allgemeinen Preisniveaus.",
+          "verwandt": [
+            "g06-deflation",
+            "g06-konjunktur"
+          ]
+        },
+        {
+          "id": "g06-deflation",
+          "begriff": "Deflation",
+          "erklaerung": "Das allgemeine Preisniveau sinkt über längere Zeit. Das klingt gut, kann aber gefährlich sein: Leute und Firmen schieben Käufe auf, weil es später billiger wird. Dann können Umsätze, Investitionen und Löhne sinken.",
+          "beispiel": "Wenn alle warten, bis Fernseher noch billiger werden, verkaufen die Händler weniger.",
+          "situation": "Über Monate sinken die Preise vieler Waren. Viele Leute verschieben grössere Käufe, weil sie hoffen, dass alles noch billiger wird. Welcher Begriff passt?",
+          "abgrenzung": "Inflation ist das Gegenteil: Das allgemeine Preisniveau steigt.",
+          "verwandt": [
+            "g06-inflation"
+          ]
+        }
+      ]
+    }
+  ]
+}

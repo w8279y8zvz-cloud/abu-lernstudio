@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Begriffe &amp; Karteikarten · ABU Cockpit</title>
+<meta name="description" content="Fachbegriffe nachschlagen und mit Karteikarten wiederholen. Ohne Konto, ohne Datenübertragung.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="begriffe.css">
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a class="brand" href="../" aria-label="ABU Cockpit – Startseite">
+      <span class="brand__mark" data-icon="gauge"></span>
+      <span class="brand__name">ABU <b>Cockpit</b></span>
+    </a>
+    <span class="topbar__meta">Begriffe &amp; Karteikarten</span>
+  </div>
+</header>
+
+<main class="container" id="inhalt">
+  <div class="bg-col">
+    <div class="bg-head reveal" style="--i:0">
+      <a class="bg-back" href="../"><span data-icon="arrow-left"></span>Startseite</a>
+      <span class="eyebrow"><span data-icon="layers" data-icon-class="icon--sm"></span>Fachbegriffe sichern</span>
+      <h1>Begriffe &amp; Karteikarten</h1>
+      <p class="bg-lead">Schlagen Sie Fachbegriffe nach oder wiederholen Sie sie mit Karteikarten. Was Sie gut wissen, kommt seltener, was noch unsicher ist, öfter.</p>
+    </div>
+
+    <p class="bg-testmodus" id="testmodus" hidden></p>
+
+    <div class="bg-bar reveal" style="--i:1">
+      <label class="bg-select">
+        <span>Thema</span>
+        <select id="thema" disabled><option>Wird geladen …</option></select>
+      </label>
+      <div class="bg-tabs" role="tablist" aria-label="Ansicht">
+        <button type="button" role="tab" id="tab-glossar" aria-controls="ansicht-glossar" aria-selected="true">
+          <span data-icon="book-open"></span>Glossar</button>
+        <button type="button" role="tab" id="tab-karten" aria-controls="ansicht-karten" aria-selected="false" tabindex="-1">
+          <span data-icon="layers"></span>Karteikarten</button>
+      </div>
+    </div>
+
+    <section class="bg-panel" id="ansicht-glossar" role="tabpanel" aria-labelledby="tab-glossar">
+      <div class="card bg-message" role="status">Die Begriffe werden geladen …</div>
+    </section>
+
+    <section class="bg-panel" id="ansicht-karten" role="tabpanel" aria-labelledby="tab-karten" hidden></section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <span>ABU Cockpit · Begriffe &amp; Karteikarten</span>
+    <span>Ihr Lernstand bleibt auf diesem Gerät. Es werden keine Daten übertragen.</span>
+  </div>
+</footer>
+
+<script src="../assets/js/icons.js"></script>
+<script src="begriffe.js"></script>
+</body>
+</html>
