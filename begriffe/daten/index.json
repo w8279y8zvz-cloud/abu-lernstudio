@@ -1,3 +1,4 @@
 [
-  { "slug": "geld-und-wirtschaft", "thema": "Geld und Wirtschaft", "datei": "geld-und-wirtschaft.json" }
+  { "slug": "geld-und-wirtschaft", "thema": "Geld und Wirtschaft", "datei": "geld-und-wirtschaft.json" },
+  { "slug": "steuern-und-solidaritaet", "thema": "Steuern und Solidarität", "datei": "steuern-und-solidaritaet.json" }
 ]

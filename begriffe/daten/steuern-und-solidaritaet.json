@@ -1,0 +1,388 @@
+{
+  "thema": "Steuern und Solidarität",
+  "slug": "steuern-und-solidaritaet",
+  "stand": "2026-12",
+  "lernziele": [
+    {
+      "id": "G1",
+      "titel": "Lernende können die Einnahmen des Staates erklären und Steuerarten unterscheiden.",
+      "begriffe": [
+        {
+          "id": "st-g1-direkte-steuer",
+          "begriff": "Direkte Steuer",
+          "erklaerung": "Eine Steuer, die sich nach dem Einkommen, dem Vermögen oder dem Gewinn richtet. Meist wird sie aufgrund der Steuererklärung berechnet und mit einer Steuerrechnung bezahlt.",
+          "beispiel": "Nach Ihrem ersten vollen Lohnjahr erhalten Sie eine Rechnung für die Einkommenssteuer. Das ist eine direkte Steuer.",
+          "situation": "Die Steuerverwaltung berechnet aufgrund Ihrer Steuererklärung, wie viel Sie auf Ihrem Lohn bezahlen müssen. Zu welcher Gruppe von Steuern gehört diese Abgabe?",
+          "abgrenzung": "Indirekte Steuern sind im Preis von Waren und Dienstleistungen enthalten. Sie hängen nicht davon ab, wie viel jemand verdient oder besitzt.",
+          "verwandt": ["st-g1-indirekte-steuer", "st-g1-einkommenssteuer", "st-g1-vermoegenssteuer"]
+        },
+        {
+          "id": "st-g1-einkommenssteuer",
+          "begriff": "Einkommenssteuer",
+          "erklaerung": "Direkte Steuer auf dem Einkommen, zum Beispiel auf Lohn, Nebenverdienst oder Renten. Bund und Kantone erheben sie (Art. 1 DBG, Art. 2 Abs. 1 StHG), ebenso die Gemeinden. Je höher das Einkommen, desto höher ist meist auch der Steuersatz.",
+          "beispiel": "Ihren Jahreslohn aus der Lehre geben Sie in der Steuererklärung an. Darauf berechnet die Steuerverwaltung die Einkommenssteuer.",
+          "situation": "Fiktives Beispiel: Sie verdienen im ersten Jahr nach der Lehre CHF 60’000. Ein Teil davon geht als Steuer an Bund, Kanton und Gemeinde. Welche Steuer ist das?",
+          "abgrenzung": "Die Vermögenssteuer richtet sich nicht nach dem, was Sie im Jahr verdienen, sondern nach dem, was Sie am Jahresende besitzen.",
+          "verwandt": ["st-g1-vermoegenssteuer", "st-g8-steuerbares-einkommen", "st-g1-quellensteuer"]
+        },
+        {
+          "id": "st-g1-vermoegenssteuer",
+          "begriff": "Vermögenssteuer",
+          "erklaerung": "Direkte Steuer auf dem Reinvermögen, also auf dem Vermögen nach Abzug der Schulden. Sie wird nur von Kantonen und Gemeinden erhoben, nicht vom Bund (Art. 2 Abs. 1 und Art. 13 Abs. 1 StHG, Art. 1 DBG).",
+          "beispiel": "Am 31. Dezember haben Sie CHF 8’000 auf dem Sparkonto und keine Schulden. Dieser Betrag gehört zu Ihrem Vermögen. Kleine Vermögen sind dank eines Freibetrags oft steuerfrei.",
+          "situation": "Ihre Tante besitzt Wertschriften und ein grosses Sparguthaben. Jedes Jahr bezahlt sie dem Kanton und der Gemeinde eine Steuer auf diesem Besitz. Welche Steuer ist das?",
+          "abgrenzung": "Die Einkommenssteuer betrifft, was im Laufe des Jahres hereinkommt, zum Beispiel den Lohn. Die Vermögenssteuer betrifft, was man an einem Stichtag besitzt.",
+          "verwandt": ["st-g1-einkommenssteuer", "st-g8-steuerbares-vermoegen", "st-g1-verrechnungssteuer"]
+        },
+        {
+          "id": "st-g1-verrechnungssteuer",
+          "begriff": "Verrechnungssteuer",
+          "erklaerung": "Bundessteuer von 35 % auf Kapitalerträgen wie Zinsen und Dividenden (Art. 1 und Art. 13 Abs. 1 Bst. a VStG). Die Bank oder die Firma zieht sie direkt ab. Wer die Erträge in der Steuererklärung angibt, erhält sie zurück. Wer sie nicht angibt, verliert den Anspruch auf Rückerstattung (Art. 23 VStG).",
+          "beispiel": "Fiktives Beispiel: Ihre Aktie einer Schweizer Firma bringt CHF 100 Dividende. Ausbezahlt werden CHF 65. Die CHF 35 erhalten Sie über die Steuererklärung zurück.",
+          "situation": "Von der Dividende auf Ihren Aktien werden 35 % abgezogen, bevor das Geld auf Ihrem Konto ankommt. Wie heisst dieser Abzug?",
+          "abgrenzung": "Die Quellensteuer wird ebenfalls direkt abgezogen, aber vom Lohn, nicht von Zinsen und Dividenden.",
+          "verwandt": ["st-g1-quellensteuer", "st-g1-vermoegenssteuer", "st-g1-einkommenssteuer"]
+        },
+        {
+          "id": "st-g1-indirekte-steuer",
+          "begriff": "Indirekte Steuer",
+          "erklaerung": "Eine Steuer, die im Preis von Waren oder Dienstleistungen enthalten ist. Man bezahlt sie beim Einkaufen oder Verbrauchen, unabhängig vom eigenen Einkommen. Beispiele sind die Mehrwertsteuer, die Mineralölsteuer und die Tabaksteuer.",
+          "beispiel": "Im Preis Ihres Kebabs ist Mehrwertsteuer enthalten. Sie bezahlen sie, ohne es zu merken.",
+          "situation": "Sie kaufen Kopfhörer für CHF 80. Im Preis ist eine Abgabe an den Staat enthalten, die der Laden später abrechnet. Zu welcher Gruppe von Steuern gehört diese Abgabe?",
+          "abgrenzung": "Direkte Steuern richten sich nach Einkommen oder Vermögen und werden meist mit einer Steuerrechnung bezahlt.",
+          "verwandt": ["st-g1-direkte-steuer", "st-g3-mehrwertsteuer", "st-g1-mineraloelsteuer"]
+        },
+        {
+          "id": "st-g1-mineraloelsteuer",
+          "begriff": "Mineralölsteuer",
+          "erklaerung": "Indirekte Steuer des Bundes auf Benzin, Diesel und anderen Treibstoffen (Art. 131 Abs. 1 Bst. e BV). Sie ist im Preis an der Tankstelle enthalten. Ein Teil des Ertrags fliesst in Aufgaben rund um den Strassenverkehr (Art. 86 BV).",
+          "beispiel": "Sie tanken Ihren Roller. Im Literpreis ist die Mineralölsteuer bereits enthalten.",
+          "situation": "Sie tanken an der Tankstelle Benzin für Ihren Töff. Im Literpreis steckt eine besondere Steuer des Bundes, die nur auf Treibstoffen erhoben wird. Welche?",
+          "abgrenzung": "Die Mehrwertsteuer gilt für fast alle Waren und kommt auch beim Benzin dazu. Die Mineralölsteuer gilt nur für Treibstoffe.",
+          "verwandt": ["st-g1-indirekte-steuer", "st-g1-tabak-alkoholsteuer", "st-g3-mehrwertsteuer"]
+        },
+        {
+          "id": "st-g1-tabak-alkoholsteuer",
+          "begriff": "Tabak- und Alkoholsteuer",
+          "erklaerung": "Indirekte Steuern des Bundes auf Zigaretten und anderen Tabakwaren sowie auf Bier und Spirituosen (Art. 131 Abs. 1 Bst. a–c BV). Sie sind im Verkaufspreis enthalten und machen diese Produkte teurer.",
+          "beispiel": "Ein Päckli Zigaretten ist auch deshalb so teuer, weil ein grosser Teil des Preises Tabaksteuer ist.",
+          "situation": "Am Kiosk kaufen Sie ein Päckli Zigaretten und eine Flasche Bier. In beiden Preisen steckt eine besondere Steuer des Bundes, die es nur auf solchen Genussmitteln gibt. Wie heisst sie?",
+          "abgrenzung": "Die Mehrwertsteuer gilt für fast alle Waren. Die Tabak- und Alkoholsteuer kommt bei diesen Produkten noch dazu.",
+          "verwandt": ["st-g1-indirekte-steuer", "st-g1-mineraloelsteuer", "st-g3-mehrwertsteuer"]
+        },
+        {
+          "id": "st-g1-quellensteuer",
+          "begriff": "Quellensteuer",
+          "erklaerung": "Der Arbeitgeber zieht die Einkommenssteuer direkt vom Lohn ab. Das gilt vor allem für ausländische Arbeitnehmende ohne Niederlassungsbewilligung C (Art. 83 DBG). Die Quellensteuer ist keine eigene Steuerart, sondern eine Form, die Einkommenssteuer zu erheben. Sie gehört deshalb zu den direkten Steuern.",
+          "beispiel": "Ihre Arbeitskollegin aus Portugal hat eine Aufenthaltsbewilligung B. Auf ihrer Lohnabrechnung steht jeden Monat ein Abzug «Quellensteuer».",
+          "situation": "Ein Kollege aus Italien mit Bewilligung B wundert sich: Auf seiner Lohnabrechnung wird jeden Monat eine Steuer abgezogen, auf Ihrer nicht. Wie heisst dieser Abzug?",
+          "abgrenzung": "Die Verrechnungssteuer wird ebenfalls an der Quelle abgezogen, aber auf Zinsen und Dividenden, nicht auf dem Lohn.",
+          "verwandt": ["st-g1-einkommenssteuer", "st-g1-verrechnungssteuer", "st-g1-direkte-steuer"]
+        }
+      ]
+    },
+    {
+      "id": "G2",
+      "titel": "Lernende können die Staatsausgaben des Bundes, des Kantons und der Gemeinde vergleichen.",
+      "begriffe": [
+        {
+          "id": "st-g2-staatshaushalt",
+          "begriff": "Staatshaushalt",
+          "erklaerung": "Alle Einnahmen und Ausgaben eines Gemeinwesens, also des Bundes, eines Kantons oder einer Gemeinde. Im Budget wird festgelegt, wie viel Geld für welche Aufgaben ausgegeben werden darf.",
+          "beispiel": "Ihre Gemeinde stellt im Herbst das Budget für das nächste Jahr vor: Steuereinnahmen auf der einen Seite, Ausgaben für Schule, Strassen und Abfall auf der anderen.",
+          "situation": "An der Gemeindeversammlung wird darüber diskutiert, wie viel Geld die Gemeinde nächstes Jahr einnimmt und wofür sie es ausgibt. Worum geht es dabei?",
+          "abgrenzung": "Der Staatshaushalt umfasst alle Einnahmen und Ausgaben. Ein Defizit ist nur ein mögliches Ergebnis, nämlich wenn die Ausgaben höher sind.",
+          "verwandt": ["st-g2-defizit", "st-g2-staatsverschuldung"]
+        },
+        {
+          "id": "st-g2-defizit",
+          "begriff": "Defizit",
+          "erklaerung": "Fehlbetrag, wenn ein Gemeinwesen in einem Jahr mehr ausgibt, als es einnimmt. Sind die Einnahmen höher, spricht man von einem Überschuss.",
+          "beispiel": "Fiktives Beispiel: Eine Gemeinde nimmt 48 Millionen Franken ein und gibt 51,5 Millionen aus. Es fehlen 3,5 Millionen Franken.",
+          "situation": "Fiktives Beispiel: Der Kanton gibt in diesem Jahr 200 Millionen Franken mehr aus, als er einnimmt. Wie nennt man diesen Fehlbetrag?",
+          "abgrenzung": "Das Defizit betrifft ein einzelnes Jahr. Die Staatsverschuldung umfasst alle Schulden, die sich über die Jahre angesammelt haben.",
+          "verwandt": ["st-g2-staatsverschuldung", "st-g2-staatshaushalt"]
+        },
+        {
+          "id": "st-g2-staatsverschuldung",
+          "begriff": "Staatsverschuldung",
+          "erklaerung": "Alle Schulden, die ein Gemeinwesen über die Jahre angehäuft hat. Sie wächst, wenn Defizite mit geliehenem Geld gedeckt werden. Für diese Schulden muss der Staat Zinsen bezahlen.",
+          "beispiel": "Fiktives Beispiel: Ein Kanton erzielt dieses Jahr einen Überschuss, hat aber noch Schulden von 3 Milliarden Franken aus früheren Jahren.",
+          "situation": "Fiktives Beispiel: In der Zeitung steht, ein Kanton habe über die Jahre insgesamt 3 Milliarden Franken geliehen, die er noch zurückzahlen muss. Welcher Begriff beschreibt diesen Betrag?",
+          "abgrenzung": "Ein Defizit ist der Fehlbetrag eines einzelnen Jahres. Die Staatsverschuldung ist die Summe aller bestehenden Schulden.",
+          "verwandt": ["st-g2-defizit", "st-g2-staatshaushalt"]
+        }
+      ]
+    },
+    {
+      "id": "G3",
+      "titel": "Lernende können die Funktionsweise der Mehrwertsteuer erklären.",
+      "begriffe": [
+        {
+          "id": "st-g3-mehrwertsteuer",
+          "begriff": "Mehrwertsteuer",
+          "erklaerung": "Indirekte Steuer des Bundes auf fast allen Waren und Dienstleistungen (Art. 1 MWSTG). Die Unternehmen rechnen sie ab, getragen wird sie von den Konsumentinnen und Konsumenten. Für Lebensmittel gilt ein tieferer Satz als für die meisten anderen Waren (Art. 25 MWSTG).",
+          "beispiel": "Auf dem Kassenzettel vom Einkauf steht unten «inkl. MWST». Die Steuer ist im Preis bereits enthalten.",
+          "situation": "Sie kaufen einen Pullover für CHF 50. Der Laden liefert einen Teil davon an den Bund ab, darf aber die Steuer abziehen, die er selbst beim Einkauf bezahlt hat. Um welche Steuer geht es?",
+          "abgrenzung": "Die Unternehmen liefern die Steuer ab, bezahlt wird sie aber mit dem Kaufpreis. Unternehmen dürfen die Steuer abziehen, die sie selbst beim Einkauf bezahlt haben (Vorsteuerabzug, Art. 28 MWSTG). Privatpersonen können das nicht.",
+          "verwandt": ["st-g1-indirekte-steuer", "st-g1-tabak-alkoholsteuer", "st-g1-mineraloelsteuer"]
+        }
+      ]
+    },
+    {
+      "id": "G4",
+      "titel": "Lernende können den Steuerwettbewerb und dessen Folgen erklären.",
+      "begriffe": [
+        {
+          "id": "st-g4-steuerfuss",
+          "begriff": "Steuerfuss",
+          "erklaerung": "Prozentsatz oder Faktor, mit dem die einfache Steuer multipliziert wird. Kantone und Gemeinden legen ihn selbst fest. Deshalb bezahlt man je nach Wohnort unterschiedlich viel Steuern.",
+          "beispiel": "Fiktives Beispiel: Die einfache Steuer beträgt CHF 2’000. Bei einem Gemeindesteuerfuss von 110 % bezahlen Sie CHF 2’200 Gemeindesteuer.",
+          "situation": "Ihre Gemeinde beschliesst, dass alle Einwohnerinnen und Einwohner künftig 100 % statt 110 % der einfachen Steuer bezahlen. Welche Grösse hat die Gemeinde verändert?",
+          "abgrenzung": "Der Steuerfuss ist nicht der Steuersatz aus dem Tarif. Der Tarif ergibt die einfache Steuer, erst der Steuerfuss bestimmt den Betrag, den Kanton oder Gemeinde verlangen.",
+          "verwandt": ["st-g10-einfache-steuer", "st-g4-steuersenkung", "st-g10-gemeindesteuer"]
+        },
+        {
+          "id": "st-g4-steuersenkung",
+          "begriff": "Steuersenkung",
+          "erklaerung": "Eine bestehende Steuer wird tiefer angesetzt, zum Beispiel mit einem tieferen Steuerfuss oder Tarif. Die Steuer bleibt bestehen. Kantone und Gemeinden wollen damit oft Einwohnerinnen, Einwohner und Unternehmen anziehen.",
+          "beispiel": "Ihr Kanton senkt den Steuerfuss von 100 % auf 95 %. Ihre nächste Steuerrechnung fällt kleiner aus.",
+          "situation": "Eine Gemeinde verlangt künftig 100 % statt 110 % der einfachen Steuer, damit mehr Familien zuziehen. Wie nennt man diese Massnahme?",
+          "abgrenzung": "Bei einer Steuerabschaffung wird eine Steuer ganz aufgehoben. Bei einer Steuersenkung muss man sie weiterhin bezahlen, nur weniger.",
+          "verwandt": ["st-g4-steuerabschaffung", "st-g4-steuerfuss", "st-g6-nationaler-steuerwettbewerb"]
+        },
+        {
+          "id": "st-g4-steuerabschaffung",
+          "begriff": "Steuerabschaffung",
+          "erklaerung": "Eine Steuer wird ganz aufgehoben und muss nicht mehr bezahlt werden. Dem Staat fehlen danach diese Einnahmen. Er muss sparen oder das Geld anders beschaffen.",
+          "beispiel": "Die meisten Kantone haben die Erbschaftssteuer für Kinder aufgehoben. Wer dort von den Eltern erbt, bezahlt keine Erbschaftssteuer mehr.",
+          "situation": "Ein Kanton beschliesst, eine bestimmte Steuer ab nächstem Jahr gar nicht mehr zu erheben. Wie nennt man diesen Entscheid?",
+          "abgrenzung": "Bei einer Steuersenkung bleibt die Steuer bestehen und fällt nur tiefer aus. Bei einer Abschaffung verschwindet sie ganz.",
+          "verwandt": ["st-g4-steuersenkung", "st-g4-flat-tax"]
+        },
+        {
+          "id": "st-g4-flat-tax",
+          "begriff": "Flat Tax",
+          "erklaerung": "Einheitssteuer: Alle bezahlen denselben Prozentsatz auf ihrem Einkommen, egal wie viel sie verdienen. Wer mehr verdient, bezahlt mehr Franken, aber keinen höheren Anteil.",
+          "beispiel": "Fiktives Beispiel: Bei einer Flat Tax von 10 % bezahlt, wer CHF 50’000 verdient, CHF 5’000 Steuern. Wer CHF 200’000 verdient, bezahlt CHF 20’000.",
+          "situation": "Eine Partei schlägt vor: Künftig sollen alle Einkommen mit genau 15 % besteuert werden, egal ob sie tief oder hoch sind. Wie heisst ein solches Steuermodell?",
+          "abgrenzung": "Bei der direkten Bundessteuer und in den meisten Kantonen ist die Einkommenssteuer progressiv: Mit steigendem Einkommen steigt auch der Steuersatz. Bei der Flat Tax bleibt der Satz gleich.",
+          "verwandt": ["st-g4-steuersenkung", "st-g1-einkommenssteuer"]
+        }
+      ]
+    },
+    {
+      "id": "G5",
+      "titel": "Lernende können Vor- und Nachteile des Finanzausgleichs erklären (Bund oder Kanton).",
+      "begriffe": [
+        {
+          "id": "st-g5-finanzausgleich",
+          "begriff": "Finanzausgleich",
+          "erklaerung": "System, das die finanziellen Unterschiede zwischen den Kantonen verringert (Art. 135 Abs. 2 BV). Der Bund und die finanzstarken Kantone bezahlen (Art. 135 Abs. 3 BV), finanzschwache Kantone erhalten Geld. Auch innerhalb der Kantone gibt es einen Ausgleich zwischen den Gemeinden.",
+          "beispiel": "Ein Bergkanton mit wenig Industrie erhält Geld, das unter anderem aus wirtschaftsstarken Kantonen wie Zug stammt.",
+          "situation": "Ein Kanton mit tiefen Steuereinnahmen erhält jedes Jahr Geld vom Bund und von reicheren Kantonen, damit er seine Schulen und Spitäler finanzieren kann. Wie nennt man dieses System?",
+          "abgrenzung": "Beim Steuerwettbewerb werben Kantone mit tiefen Steuern um Steuerzahlende. Der Finanzausgleich mildert die Unterschiede, die dabei entstehen, schafft sie aber nicht ab.",
+          "verwandt": ["st-g6-nationaler-steuerwettbewerb", "st-g2-staatshaushalt"]
+        }
+      ]
+    },
+    {
+      "id": "G6",
+      "titel": "Lernende können nationale und internationale Steuern vergleichen.",
+      "begriffe": [
+        {
+          "id": "st-g6-nationaler-steuerwettbewerb",
+          "begriff": "Nationaler Steuerwettbewerb",
+          "erklaerung": "Kantone und Gemeinden in der Schweiz werben mit tiefen Steuern um Einwohnerinnen, Einwohner und Unternehmen. Das ist möglich, weil sie ihre Tarife und Steuerfüsse selbst festlegen.",
+          "beispiel": "Mit demselben Lohn bezahlen Sie in einer Gemeinde im Kanton Zug deutlich weniger Steuern als in vielen anderen Kantonen.",
+          "situation": "Eine Firma zieht von Bern nach Zug, weil sie dort weniger Steuern bezahlt. Wie nennt man das Werben der Kantone und Gemeinden um solche Firmen?",
+          "abgrenzung": "Beim internationalen Steuerwettbewerb konkurrieren Staaten miteinander, nicht Kantone und Gemeinden.",
+          "verwandt": ["st-g6-internationaler-steuerwettbewerb", "st-g5-finanzausgleich", "st-g4-steuersenkung"]
+        },
+        {
+          "id": "st-g6-internationaler-steuerwettbewerb",
+          "begriff": "Internationaler Steuerwettbewerb",
+          "erklaerung": "Staaten versuchen, mit tiefen Steuern oder besonderen Steuervorteilen Unternehmen, Investitionen und vermögende Personen ins Land zu holen. Internationale Abmachungen wie die Mindeststeuer für grosse Konzerne sollen diesen Wettbewerb begrenzen.",
+          "beispiel": "Ein internationaler Konzern verlegt seinen Hauptsitz in die Schweiz, weil die Gewinnsteuern hier tiefer sind als in seinem Heimatland.",
+          "situation": "Irland und die Schweiz bieten grossen Konzernen tiefe Gewinnsteuern an, damit sich diese bei ihnen niederlassen. Wie nennt man dieses Werben zwischen Ländern?",
+          "abgrenzung": "Beim nationalen Steuerwettbewerb konkurrieren Kantone und Gemeinden innerhalb der Schweiz.",
+          "verwandt": ["st-g6-nationaler-steuerwettbewerb", "st-g6-steueroase", "st-g6-doppelbesteuerung"]
+        },
+        {
+          "id": "st-g6-doppelbesteuerung",
+          "begriff": "Doppelbesteuerung",
+          "erklaerung": "Dasselbe Einkommen oder Vermögen wird für denselben Zeitraum von zwei Staaten besteuert. Doppelbesteuerungsabkommen legen fest, welcher Staat besteuern darf. Zwischen den Kantonen ist die Doppelbesteuerung verboten (Art. 127 Abs. 3 BV).",
+          "beispiel": "Sie wohnen in Basel und arbeiten in Deutschland. Ein Abkommen zwischen den beiden Ländern regelt, dass Ihr Lohn nicht in beiden Ländern voll besteuert wird.",
+          "situation": "Eine Schweizerin arbeitet ein Jahr in Frankreich. Beide Länder verlangen Steuern auf demselben Lohn. Welches Problem liegt vor?",
+          "abgrenzung": "Dass man in der Schweiz Bundes-, Kantons- und Gemeindesteuern bezahlt, ist keine Doppelbesteuerung. Das ist eine Folge des Föderalismus.",
+          "verwandt": ["st-g6-internationaler-steuerwettbewerb", "st-g6-steueroase"]
+        },
+        {
+          "id": "st-g6-steueroase",
+          "begriff": "Steueroase",
+          "erklaerung": "Land oder Gebiet mit besonders tiefen oder gar keinen Steuern für bestimmte Personen oder Firmen. Oft kommt wenig Transparenz gegenüber ausländischen Behörden dazu. Steuerbetrug ist dort nicht einfach erlaubt.",
+          "beispiel": "Ein Unternehmen gründet auf einer Karibikinsel eine Briefkastenfirma, um Gewinne dorthin zu verschieben.",
+          "situation": "Eine Firma hat auf einer kleinen Insel nur einen Briefkasten, verbucht dort aber hohe Gewinne, weil sie dort fast keine Steuern bezahlt. Wie nennt man ein solches Gebiet?",
+          "abgrenzung": "Tiefe Steuern allein machen noch keine Steueroase. Typisch sind sehr tiefe Steuern zusammen mit wenig Transparenz gegenüber anderen Staaten.",
+          "verwandt": ["st-g6-internationaler-steuerwettbewerb", "st-g6-doppelbesteuerung"]
+        }
+      ]
+    },
+    {
+      "id": "G7",
+      "titel": "Lernende können den Steuerbetrag verschiedener Bevölkerungsschichten (nach Wohnort) vergleichen.",
+      "begriffe": [
+        {
+          "id": "st-g7-unterschicht",
+          "begriff": "Unterschicht",
+          "erklaerung": "Vereinfachende Bezeichnung für Menschen mit tiefem Einkommen und wenig oder keinem Vermögen. Sie bezahlen oft wenig oder keine Einkommenssteuer, aber wie alle die indirekten Steuern beim Einkaufen.",
+          "beispiel": "Fiktives Beispiel: Eine Alleinerziehende mit Teilzeitstelle im Detailhandel kommt knapp über die Runden und bezahlt kaum Einkommenssteuer.",
+          "situation": "Herr Rossi arbeitet als Hilfskraft, verdient wenig und hat kein Erspartes. Seine Einkommenssteuer ist sehr tief. Zu welcher vereinfachten Bevölkerungsgruppe wird er gezählt?",
+          "abgrenzung": "Die Schichten sind keine Begriffe aus dem Steuergesetz. Die Steuer richtet sich nach dem steuerbaren Einkommen und Vermögen, nicht nach der Schicht.",
+          "verwandt": ["st-g7-mittelschicht", "st-g7-oberschicht"]
+        },
+        {
+          "id": "st-g7-mittelschicht",
+          "begriff": "Mittelschicht",
+          "erklaerung": "Vereinfachende Bezeichnung für Menschen mit regelmässigem mittlerem Einkommen und etwas Vermögen, zum Beispiel Fachkräfte mit Berufslehre. Sie bezahlen spürbar Einkommenssteuer, je nach Wohnort sehr unterschiedlich viel.",
+          "beispiel": "Eine Polymechanikerin mit einigen Jahren Berufserfahrung verdient einen mittleren Lohn und spart jeden Monat etwas.",
+          "situation": "Frau Meier ist Pflegefachfrau, verdient einen mittleren Lohn und hat etwas gespart. Zu welcher vereinfachten Bevölkerungsgruppe gehört sie?",
+          "abgrenzung": "Zur Oberschicht zählen Menschen mit sehr hohem Einkommen oder grossem Vermögen. Die Grenzen zwischen den Schichten sind nicht genau festgelegt.",
+          "verwandt": ["st-g7-unterschicht", "st-g7-oberschicht"]
+        },
+        {
+          "id": "st-g7-oberschicht",
+          "begriff": "Oberschicht",
+          "erklaerung": "Vereinfachende Bezeichnung für Menschen mit sehr hohem Einkommen oder grossem Vermögen. Wegen der Steuerprogression bezahlen sie einen höheren Anteil ihres Einkommens als Steuern, dazu oft eine hohe Vermögenssteuer.",
+          "beispiel": "Fiktives Beispiel: Ein Unternehmer besitzt ein Vermögen von mehreren Millionen Franken und bezahlt dafür jedes Jahr Vermögenssteuer.",
+          "situation": "Fiktives Beispiel: Eine Bankdirektorin verdient über CHF 500’000 im Jahr und besitzt mehrere Liegenschaften. Zu welcher vereinfachten Bevölkerungsgruppe gehört sie?",
+          "abgrenzung": "Hohe Steuern bezahlt man nicht wegen der Schicht, sondern wegen des hohen steuerbaren Einkommens und Vermögens. In Gemeinden mit tiefem Steuerfuss fällt die Belastung deutlich tiefer aus.",
+          "verwandt": ["st-g7-mittelschicht", "st-g7-unterschicht"]
+        }
+      ]
+    },
+    {
+      "id": "G8",
+      "titel": "Lernende können steuerrelevante Faktoren der Einkommens- oder Vermögenssteuer zuordnen.",
+      "begriffe": [
+        {
+          "id": "st-g8-steuerbares-einkommen",
+          "begriff": "Steuerbares Einkommen",
+          "erklaerung": "Das Einkommen nach allen erlaubten Abzügen, zum Beispiel für den Arbeitsweg oder für Versicherungsprämien (Art. 26 und 33 DBG). Auf diesem Betrag wird die Einkommenssteuer berechnet.",
+          "beispiel": "Fiktives Beispiel: Ihr Nettolohn beträgt CHF 20’000. Nach den Abzügen für Fahrkosten, Verpflegung und Versicherungsprämien bleibt ein steuerbares Einkommen von CHF 14’000.",
+          "situation": "In der Steuererklärung ziehen Sie vom Lohn die Kosten für den Arbeitsweg und die Krankenkassenprämien ab. Wie heisst der Betrag, der danach übrig bleibt und besteuert wird?",
+          "abgrenzung": "Der Nettolohn gemäss Lohnausweis ist noch nicht das steuerbare Einkommen. Erst nach den Abzügen in der Steuererklärung ergibt sich der Betrag, auf dem die Steuer berechnet wird.",
+          "verwandt": ["st-g8-steuerbares-vermoegen", "st-g9-nettolohn", "st-g1-einkommenssteuer"]
+        },
+        {
+          "id": "st-g8-steuerbares-vermoegen",
+          "begriff": "Steuerbares Vermögen",
+          "erklaerung": "Das Reinvermögen, also alle Vermögenswerte minus Schulden (Art. 13 Abs. 1 StHG), abzüglich eines allfälligen Freibetrags, den der Kanton festlegt (Art. 1 Abs. 3 StHG). Massgebend ist der Stand am Ende des Jahres (Art. 17 Abs. 1 StHG).",
+          "beispiel": "Fiktives Beispiel: Sie haben CHF 12’000 auf dem Sparkonto und CHF 2’000 Schulden bei einem Kollegen. Ihr Reinvermögen beträgt CHF 10’000.",
+          "situation": "Am 31. Dezember zählen Sie Sparkonto und Wertschriften zusammen und ziehen Ihren Kleinkredit ab. Wie heisst der Betrag, auf dem Kanton und Gemeinde dann die Steuer berechnen?",
+          "abgrenzung": "Das steuerbare Einkommen betrifft, was im ganzen Jahr hereinkommt. Das steuerbare Vermögen betrifft den Besitz an einem Stichtag, meist am 31. Dezember.",
+          "verwandt": ["st-g8-steuerbares-einkommen", "st-g1-vermoegenssteuer"]
+        }
+      ]
+    },
+    {
+      "id": "G9",
+      "titel": "Lernende können den Aufbau des Lohnausweises erklären.",
+      "begriffe": [
+        {
+          "id": "st-g9-bruttolohn",
+          "begriff": "Bruttolohn",
+          "erklaerung": "Der gesamte Lohn vor den Abzügen für Sozialversicherungen und Pensionskasse. Auf dem Lohnausweis steht er unter Ziffer 8 «Bruttolohn total» und umfasst alle Lohnzahlungen eines Kalenderjahres.",
+          "beispiel": "Auf Ihrem Lohnausweis steht unter Ziffer 8 der Jahreslohn inklusive 13. Monatslohn.",
+          "situation": "Im Januar erhalten Sie von Ihrem Arbeitgeber den Lohnausweis. Unter Ziffer 8 steht die Summe aller Lohnzahlungen des Jahres vor den Abzügen. Wie heisst dieser Betrag?",
+          "abgrenzung": "Der Nettolohn unter Ziffer 11 ist tiefer, weil die Beiträge an AHV/IV/EO/ALV/NBUV und an die Pensionskasse bereits abgezogen sind.",
+          "verwandt": ["st-g9-nettolohn", "st-g8-steuerbares-einkommen"]
+        },
+        {
+          "id": "st-g9-nettolohn",
+          "begriff": "Nettolohn",
+          "erklaerung": "Der Lohn nach Abzug der Beiträge an Sozialversicherungen und Pensionskasse. Auf dem Lohnausweis steht er unter Ziffer 11. Diesen Betrag übertragen Sie in die Steuererklärung.",
+          "beispiel": "In der Steuererklärung tragen Sie den Betrag aus Ziffer 11 Ihres Lohnausweises als Einkommen aus unselbstständiger Erwerbstätigkeit ein.",
+          "situation": "Beim Ausfüllen der Steuererklärung suchen Sie auf dem Lohnausweis den Betrag, der nach Abzug von AHV und Pensionskasse übrig bleibt. Wie heisst er?",
+          "abgrenzung": "Der Nettolohn ist noch nicht das steuerbare Einkommen: In der Steuererklärung werden weitere Abzüge gemacht, etwa für den Arbeitsweg.",
+          "verwandt": ["st-g9-bruttolohn", "st-g8-steuerbares-einkommen"]
+        }
+      ]
+    },
+    {
+      "id": "G10",
+      "titel": "Lernende können den Steuerrechnungsbetrag berechnen.",
+      "begriffe": [
+        {
+          "id": "st-g10-einfache-steuer",
+          "begriff": "Einfache Steuer",
+          "erklaerung": "Der Betrag, der sich aus dem steuerbaren Einkommen oder Vermögen und dem Steuertarif des Kantons ergibt. Er ist ein Zwischenergebnis: In vielen Kantonen wird er mit den Steuerfüssen von Kanton und Gemeinde multipliziert.",
+          "beispiel": "Fiktives Beispiel: Laut Tarif beträgt die einfache Steuer CHF 1’500. Bei einem Gemeindesteuerfuss von 120 % beträgt die Gemeindesteuer CHF 1’800.",
+          "situation": "Sie lesen im Steuertarif Ihres Kantons für Ihr steuerbares Einkommen den Betrag CHF 1’200 ab. Diesen müssen Sie noch mit den Steuerfüssen multiplizieren. Wie heisst dieser Betrag?",
+          "abgrenzung": "Die einfache Steuer ist noch nicht der geschuldete Betrag. Diesen ergibt erst die Multiplikation mit dem Steuerfuss.",
+          "verwandt": ["st-g4-steuerfuss", "st-g10-kantonssteuer", "st-g10-gemeindesteuer"]
+        },
+        {
+          "id": "st-g10-direkte-bundessteuer",
+          "begriff": "Direkte Bundessteuer",
+          "erklaerung": "Einkommenssteuer des Bundes, die in der ganzen Schweiz gleich gilt (Art. 1 DBG). Sie wird nach einem schweizweit einheitlichen Tarif berechnet, ohne Steuerfuss. Die Kantone veranlagen sie und ziehen sie ein (Art. 2 DBG).",
+          "beispiel": "Auf Ihrer Steuerrechnung steht eine eigene Zeile «Direkte Bundessteuer». Bei gleichem steuerbarem Einkommen ist sie in Genf und in Chur gleich hoch.",
+          "situation": "Sie ziehen von Zürich nach Luzern. Kantons- und Gemeindesteuer ändern sich, eine Steuer auf Ihrer Rechnung bleibt bei gleichem Einkommen genau gleich. Welche?",
+          "abgrenzung": "Kantons- und Gemeindesteuern hängen vom Wohnort ab. Die direkte Bundessteuer ist überall gleich und wird nicht mit einem Steuerfuss multipliziert.",
+          "verwandt": ["st-g10-kantonssteuer", "st-g10-gemeindesteuer", "st-g10-einfache-steuer"]
+        },
+        {
+          "id": "st-g10-kantonssteuer",
+          "begriff": "Kantonssteuer",
+          "erklaerung": "Einkommens- und Vermögenssteuer, die der Wohnkanton erhebt. Auf der Steuerrechnung heisst sie oft «Staatssteuer». Jeder Kanton legt seinen Tarif und seinen Steuerfuss selbst fest (Art. 1 Abs. 3 StHG).",
+          "beispiel": "Auf der Steuerrechnung des Kantons Luzern steht die Zeile «Staatssteuer». Gemeint ist die Kantonssteuer.",
+          "situation": "Auf Ihrer Steuerrechnung steht eine Zeile «Staatssteuer». Mit «Staat» ist hier nicht der Bund gemeint. Welche Steuer ist das?",
+          "abgrenzung": "Die direkte Bundessteuer geht an den Bund und ist überall gleich. Die Staatssteuer geht an den Kanton und hängt vom Wohnkanton ab.",
+          "verwandt": ["st-g10-direkte-bundessteuer", "st-g10-gemeindesteuer", "st-g10-bezirkssteuer"]
+        },
+        {
+          "id": "st-g10-bezirkssteuer",
+          "begriff": "Bezirkssteuer",
+          "erklaerung": "Steuer, die in einigen wenigen Kantonen zusätzlich die Bezirke erheben, zum Beispiel im Kanton Schwyz. In den meisten Kantonen gibt es keine Bezirkssteuer.",
+          "beispiel": "Wer in Einsiedeln wohnt, bezahlt neben der Kantons- und der Gemeindesteuer auch eine Steuer an den Bezirk Einsiedeln.",
+          "situation": "Sie ziehen in den Kanton Schwyz. Auf der Steuerrechnung steht neben Kanton und Gemeinde noch eine dritte Ebene, die zwischen diesen beiden liegt. Welche Steuer ist das?",
+          "abgrenzung": "Die Gemeindesteuer bezahlen alle Steuerpflichtigen. Die Bezirkssteuer gibt es nur in wenigen Kantonen.",
+          "verwandt": ["st-g10-gemeindesteuer", "st-g10-kantonssteuer"]
+        },
+        {
+          "id": "st-g10-gemeindesteuer",
+          "begriff": "Gemeindesteuer",
+          "erklaerung": "Steuer der Wohngemeinde auf Einkommen und Vermögen. Meist wird die einfache Steuer des Kantons mit dem Steuerfuss der Gemeinde multipliziert. Deshalb ist sie von Gemeinde zu Gemeinde verschieden hoch.",
+          "beispiel": "Zwei Kolleginnen verdienen gleich viel, wohnen aber in verschiedenen Gemeinden. Ihre Gemeindesteuer ist unterschiedlich hoch.",
+          "situation": "Ihre Wohngemeinde senkt ihren Steuerfuss. Welcher Teil Ihrer Steuerrechnung wird dadurch kleiner?",
+          "abgrenzung": "Die Kantonssteuer erhält der Kanton. Beide werden oft aus derselben einfachen Steuer berechnet, aber mit verschiedenen Steuerfüssen.",
+          "verwandt": ["st-g10-kantonssteuer", "st-g4-steuerfuss", "st-g10-bezirkssteuer"]
+        },
+        {
+          "id": "st-g10-kirchensteuer",
+          "begriff": "Kirchensteuer",
+          "erklaerung": "Steuer für die vom Kanton anerkannten Kirchen, zum Beispiel die reformierte oder die römisch-katholische Kirche. Je nach Kanton bezahlen sie die Mitglieder zusätzlich zu Kantons- und Gemeindesteuer. Wer keiner solchen Kirche angehört, bezahlt als Privatperson keine Kirchensteuer.",
+          "beispiel": "Auf Ihrer Steuerrechnung steht eine Zeile «Kirchensteuer», weil Sie Mitglied der reformierten Kirche sind.",
+          "situation": "Ihre Kollegin ist aus der Kirche ausgetreten. Auf ihrer neuen Steuerrechnung fehlt deshalb eine Zeile, die bei Ihnen noch steht. Welche?",
+          "abgrenzung": "Die Kirchensteuer hängt von der Mitgliedschaft ab. Kantons- und Gemeindesteuern bezahlen alle Steuerpflichtigen.",
+          "verwandt": ["st-g10-gemeindesteuer", "st-g10-kantonssteuer"]
+        }
+      ]
+    },
+    {
+      "id": "G11",
+      "titel": "Lernende können die Bezahlung der Steuern budgetieren.",
+      "begriffe": [
+        {
+          "id": "st-g11-bezahlung-in-raten",
+          "begriff": "Bezahlung in Raten",
+          "erklaerung": "Die Steuern werden nicht auf einmal, sondern in mehreren Teilbeträgen bezahlt, zum Beispiel jeden Monat. So muss am Schluss nicht ein grosser Betrag auf einmal bezahlt werden. Viele Kantone und Gemeinden bieten dafür Einzahlungsscheine oder Vorauszahlungen an.",
+          "beispiel": "Fiktives Beispiel: Sie rechnen mit CHF 1’800 Steuern im Jahr und überweisen jeden Monat CHF 150. Mit einem Dauerauftrag geht das automatisch.",
+          "situation": "Damit am Ende des Jahres nicht eine grosse Steuerrechnung auf einmal fällig ist, überweisen Sie jeden Monat CHF 150 an das Steueramt. Wie nennt man diese Art zu bezahlen?",
+          "abgrenzung": "Bei der Quellensteuer zieht der Arbeitgeber die Steuer automatisch vom Lohn ab. Bei der Bezahlung in Raten überweisen Sie die Teilbeträge selbst.",
+          "verwandt": ["st-g1-quellensteuer", "st-g1-einkommenssteuer"]
+        }
+      ]
+    }
+  ]
+}

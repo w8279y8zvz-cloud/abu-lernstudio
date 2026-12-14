@@ -43,6 +43,7 @@ h3{font-size:1.05rem;font-weight:800;margin:0 0 .2em}
 .steps i{display:block;height:6px;border-radius:3px;background:var(--line);margin-bottom:3px}
 .steps i.f{background:var(--green)}
 .btns{margin-top:auto}
+.blink{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;font-size:.85rem;font-weight:600;color:var(--accent);text-decoration:none}.blink:hover{text-decoration:underline}
 .lv{display:flex;gap:4px;margin-bottom:14px}
 .pill{flex:1;text-align:center;font-size:.72rem;font-weight:700;padding:6px 2px;border-radius:8px;background:var(--bg);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pill.on{background:var(--accent);color:var(--on)}
@@ -173,6 +174,7 @@ var KATALOG=[
 ];
 
 var LEVELS=["Verstehen","Anwenden","Transfer","Vertiefung"];
+var BEGRIFFE_LINK="../../../begriffe/?thema=steuern-und-solidaritaet&amp;lernziel=";
 /* Eigener Speicherbereich je Thema – nie ändern, sonst geht der Lernstand verloren. */
 var STORE="abu-lernstudio:lj3-steuern-und-solidaritaet:";
 var MODULES=[];
@@ -667,7 +669,7 @@ function homeView(){
     if(mod&&M&&M.started){mx=1;mod.teile.forEach(function(te){var T=M.T[te.id];if(T&&T.max>mx)mx=T.max});if(M.done)mx=4}
     var cls=off?"":(M&&M.done?"done":(M&&M.started?"act":""));
     var steps='';if(!off){steps='<div class="steps">';for(var i=1;i<=4;i++)steps+='<div><i'+(i<=mx?' class="f"':'')+'></i>'+LEVELS[i-1]+'</div>';steps+='</div>'}
-    h+='<div class="card'+(off?' off':'')+'" style="--c:'+FARBEN[ix%FARBEN.length]+'"><div class="lz"><div class="lzhead"><span class="badge">'+icon(k.id)+'</span><div><div class="gid">'+k.id+'</div><h3>'+esc(k.titel)+'</h3></div></div><div class="lzbody"><div class="small">'+esc(k.ziel)+'</div><div><span class="chip '+cls+'">'+esc(st.text)+'</span></div>'+steps+'<div class="btns">'+st.btn+'</div></div></div></div>';
+    h+='<div class="card'+(off?' off':'')+'" style="--c:'+FARBEN[ix%FARBEN.length]+'"><div class="lz"><div class="lzhead"><span class="badge">'+icon(k.id)+'</span><div><div class="gid">'+k.id+'</div><h3>'+esc(k.titel)+'</h3></div></div><div class="lzbody"><div class="small">'+esc(k.ziel)+'</div><div><span class="chip '+cls+'">'+esc(st.text)+'</span></div>'+steps+'<div class="btns">'+st.btn+(off?'':'<a class="blink" href="'+BEGRIFFE_LINK+k.id+'">Begriffe zu '+k.id+' üben</a>')+'</div></div></div></div>';
   });
   return h+'</div>';
 }
