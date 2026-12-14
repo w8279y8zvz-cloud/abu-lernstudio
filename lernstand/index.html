@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Lernstand mitnehmen · ABU Cockpit</title>
+<meta name="description" content="Lernstand mit einem Code vom Handy auf den Computer übertragen und umgekehrt. Ohne Konto, ohne Server.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="lernstand.css">
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a class="brand" href="../" aria-label="ABU Cockpit – Startseite">
+      <span class="brand__mark" data-icon="gauge"></span>
+      <span class="brand__name">ABU <b>Cockpit</b></span>
+    </a>
+    <span class="topbar__meta">Lernstand mitnehmen</span>
+  </div>
+</header>
+
+<main class="container ls-col" id="inhalt">
+  <div class="ls-head reveal" style="--i:0">
+    <a class="ls-back" href="../"><span data-icon="arrow-left"></span>Startseite</a>
+    <span class="eyebrow"><span data-icon="arrow-left-right" data-icon-class="icon--sm"></span>Gerät wechseln</span>
+    <h1>Lernstand mitnehmen</h1>
+    <p class="ls-lead">Sie üben am Handy und später am Computer weiter? Oder umgekehrt? Nehmen Sie Ihren Lernstand mit einem Code mit. Es gibt kein Konto und keinen Server: Der Code kommt nur dorthin, wohin Sie ihn selbst schicken.</p>
+  </div>
+
+  <ol class="ls-steps reveal" style="--i:1">
+    <li><b>1</b><span>Auf dem Gerät, auf dem Sie geübt haben: Code <strong>teilen, kopieren oder speichern</strong>.</span></li>
+    <li><b>2</b><span>Code zum anderen Gerät bringen, zum Beispiel per AirDrop, Notiz oder E-Mail an sich selbst.</span></li>
+    <li><b>3</b><span>Auf dem anderen Gerät diese Seite öffnen und den Code <strong>übernehmen</strong>.</span></li>
+  </ol>
+
+  <div class="ls-grid">
+    <section class="card ls-card reveal" style="--i:2" aria-labelledby="export-titel">
+      <div class="ls-card__head">
+        <span class="ls-card__icon" data-icon="upload"></span>
+        <div>
+          <h2 id="export-titel">Von diesem Gerät mitnehmen</h2>
+          <p class="ls-muted">Das ist auf diesem Gerät gespeichert:</p>
+        </div>
+      </div>
+      <div id="export-inhalt" aria-live="polite"></div>
+      <div class="ls-actions" id="export-aktionen" hidden>
+        <button type="button" class="btn btn--primary" id="btn-teilen" hidden><span data-icon="share"></span>Teilen</button>
+        <button type="button" class="btn btn--ghost" id="btn-kopieren"><span data-icon="copy"></span>Code kopieren</button>
+        <button type="button" class="btn btn--ghost" id="btn-datei"><span data-icon="download"></span>Als Datei speichern</button>
+      </div>
+      <p class="ls-meldung" id="export-meldung" role="status" hidden></p>
+      <details class="ls-details" id="export-details" hidden>
+        <summary>Code anzeigen</summary>
+        <textarea id="export-code" rows="5" readonly aria-label="Ihr Lernstand-Code"></textarea>
+      </details>
+      <p class="ls-tipp"><span data-icon="lightbulb" data-icon-class="icon--sm"></span>Tipp: Speichern Sie die Datei auch als Sicherung, etwa vor den Ferien. Safari auf dem iPhone kann gespeicherte Daten löschen, wenn Sie eine Seite längere Zeit nicht öffnen.</p>
+    </section>
+
+    <section class="card ls-card reveal" style="--i:3" aria-labelledby="import-titel">
+      <div class="ls-card__head">
+        <span class="ls-card__icon" data-icon="download"></span>
+        <div>
+          <h2 id="import-titel">Auf diesem Gerät übernehmen</h2>
+          <p class="ls-muted">Fügen Sie den Code ein oder wählen Sie die gespeicherte Datei.</p>
+        </div>
+      </div>
+      <label class="ls-label" for="import-code">Code</label>
+      <textarea id="import-code" rows="4" placeholder="ABU-LERNSTAND-…" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+      <div class="ls-actions">
+        <button type="button" class="btn btn--primary" id="btn-pruefen"><span data-icon="search"></span>Code prüfen</button>
+        <label class="btn btn--ghost ls-file"><span data-icon="archive"></span>Datei wählen<input type="file" id="import-datei" accept=".txt,text/plain"></label>
+      </div>
+      <div id="import-ergebnis" aria-live="polite"></div>
+      <div id="rueckgaengig"></div>
+    </section>
+  </div>
+
+  <aside class="ls-hinweis reveal" style="--i:4">
+    <span data-icon="shield-check"></span>
+    <p>Der Code enthält nur Ihr Pseudonym und Ihren Lernstand. Ergebnis-Codes aus dem Bereich für Lehrpersonen bleiben auf dem Gerät. Schicken Sie den Code nur an sich selbst.</p>
+  </aside>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <span>ABU Cockpit · Lernstand mitnehmen</span>
+    <span>Ohne Konto · Ohne Server · Der Code bleibt bei Ihnen</span>
+  </div>
+</footer>
+
+<script src="../assets/js/icons.js"></script>
+<script src="../lernstudio/katalog.js"></script>
+<script src="../assets/js/progress.js"></script>
+<script src="lernstand.js"></script>
+</body>
+</html>

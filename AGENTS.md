@@ -151,6 +151,12 @@ Farben in Komponenten, sonst bricht der Dunkelmodus.
 (`--accent`, `--card` …) den Tokens zu (Lehrjahr-Farbe, Dunkelmodus, Erfolgsanimation). Neue Themen-Apps
 übernehmen diese drei Zeilen; Lernlogik und `STORE` bleiben unberührt.
 
+**Lernstand mitnehmen (`lernstand/`):** Export/Import des Lernstands als Text-Code oder `.txt`-Datei,
+ohne Server. Mitgenommen werden nur Schlüssel, die `erlaubt()` in `lernstand/lernstand.js` kennt
+(`abu-lernstudio:`, `abu-begriffe:`, `abu-fakt-oder-fake:`, `abu-cockpit:zuletzt`, `abu-gNN-vN`).
+`…_codes` (Ergebnis-Codes der Lehrperson) bleiben bewusst auf dem Gerät. **Ein neues Modul mit eigenem
+Speicherschlüssel muss dort ergänzt werden**, ebenso in `zusammenfassung()` und `bereichVon()`.
+
 **Fortschritt:** `assets/js/progress.js` liest den Lernstand der Themen-Apps nur lokal
 (Katalogfeld `store` = STORE-Präfix der App). Bausteine `.ring` (`data-p`), `.bar`, `.goal-dots`.
 
