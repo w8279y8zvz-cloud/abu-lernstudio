@@ -94,12 +94,9 @@ img, svg { display: block; }
 .brand__mark {
   width: 34px; height: 34px; border-radius: 10px;
   display: grid; place-items: center;
-  background: linear-gradient(135deg, var(--year-1), var(--year-2));
-  color: #fff;
-  box-shadow: inset 0 -2px 0 rgba(0, 0, 0, .14), 0 6px 14px -6px var(--glow-1);
-  transition: transform var(--duration-base) var(--ease-spring);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
 }
-.brand:hover .brand__mark { transform: rotate(-8deg) scale(1.06); }
 .brand__mark .icon { width: 18px; height: 18px; stroke-width: 2.2; }
 .brand__name { font-size: var(--text-lg); }
 .brand__name b { color: var(--color-accent); font-weight: var(--weight-bold); }
@@ -121,17 +118,13 @@ img, svg { display: block; }
               box-shadow var(--duration-base) var(--ease-out),
               transform var(--duration-base) var(--ease-spring);
 }
-.btn:hover { transform: translateY(-2px); }
-.btn:active { transform: translateY(0) scale(.98); }
-.btn--primary {
-  background: var(--color-accent); color: var(--color-on-accent);
-  box-shadow: 0 8px 22px -10px var(--color-accent);
-}
-.btn--primary:hover { background: var(--color-accent-hover); box-shadow: 0 12px 28px -10px var(--color-accent); }
+.btn:active { transform: scale(.98); }
+.btn--primary { background: var(--color-accent); color: var(--color-on-accent); }
+.btn--primary:hover { background: var(--color-accent-hover); }
 .btn--ghost { background: var(--color-surface); color: var(--color-ink); border-color: var(--color-line-strong); }
 .btn--ghost:hover { border-color: var(--color-accent); color: var(--color-accent); }
 .btn .icon { transition: transform var(--duration-base) var(--ease-out); }
-.btn:hover .icon--arrow { transform: translateX(3px); }
+.btn:hover .icon--arrow { transform: translateX(2px); }
 
 /* ---- Karten ---- */
 .card {
@@ -152,14 +145,8 @@ img, svg { display: block; }
 }
 .chip .icon { width: 13px; height: 13px; stroke-width: 2; }
 .chip--live { background: var(--color-success-soft); color: var(--color-success); }
-.chip--live::before {
-  content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor;
-  animation: pulse 2.4s ease-in-out infinite;
-}
 .chip--soon { background: transparent; border: 1px dashed var(--color-line-strong); }
 .chip--aspect { background: var(--color-accent-soft); color: var(--color-accent-strong); }
-@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
-@media (prefers-reduced-motion: reduce) { .chip--live::before { animation: none; } }
 
 /* ---- Icon-Kachel ---- */
 .icon-tile {
@@ -187,12 +174,12 @@ img, svg { display: block; }
 
 /* ---- Fortschritt: Balken ---- */
 .bar {
-  height: 8px; border-radius: var(--radius-full);
+  height: 6px; border-radius: var(--radius-full);
   background: var(--color-surface-muted); overflow: hidden;
 }
 .bar > span {
   display: block; height: 100%; width: 0; border-radius: inherit;
-  background: linear-gradient(90deg, var(--year, var(--color-accent)), color-mix(in srgb, var(--year, var(--color-accent)) 60%, #fff));
+  background: var(--year, var(--color-accent));
   transition: width var(--duration-progress) var(--ease-out);
 }
 
@@ -209,10 +196,10 @@ img, svg { display: block; }
 .eyebrow {
   display: inline-flex; align-items: center; gap: var(--space-2);
   font-size: var(--text-sm); font-weight: var(--weight-semibold);
-  color: var(--year-strong, var(--color-accent-strong));
+  color: var(--color-muted);
 }
-.section-head { display: grid; gap: var(--space-2); margin-bottom: var(--space-8); }
-.section-head h2 { font-size: var(--text-3xl); line-height: var(--leading-tight); letter-spacing: -.03em; }
+.section-head { display: grid; gap: var(--space-3); margin-bottom: var(--space-8); }
+.section-head h2 { font-size: var(--text-2xl); line-height: var(--leading-tight); letter-spacing: -.03em; }
 .section-head p { color: var(--color-muted); max-width: 60ch; }
 
 /* ---- Footer ---- */
@@ -224,30 +211,21 @@ img, svg { display: block; }
 .site-footer__inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-4); }
 
 /* ---- Einblenden beim Laden ---- */
-.reveal { opacity: 0; transform: translateY(14px); }
+.reveal { opacity: 0; transform: translateY(6px); }
 .is-ready .reveal {
   opacity: 1; transform: none;
   transition: opacity var(--duration-slow) var(--ease-out), transform var(--duration-slow) var(--ease-out);
-  transition-delay: calc(var(--i, 0) * 55ms);
+  transition-delay: calc(var(--i, 0) * 30ms);
 }
 @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } }
 
-/* ---- Karten mit Lichtkante beim Überfahren ---- */
+/* ---- Anklickbare Karten: beim Überfahren nur Rahmen und Schatten ---- */
 .lift {
-  position: relative; isolation: isolate;
-  transition: transform var(--duration-base) var(--ease-spring),
-              box-shadow var(--duration-base) var(--ease-out),
+  transition: box-shadow var(--duration-base) var(--ease-out),
               border-color var(--duration-base) var(--ease-out);
 }
 a.lift:hover {
-  transform: translateY(-4px);
-  border-color: color-mix(in srgb, var(--year, var(--color-accent)) 45%, var(--color-line));
-  box-shadow: var(--shadow-lg);
+  border-color: color-mix(in srgb, var(--year, var(--color-accent)) 40%, var(--color-line));
+  box-shadow: var(--shadow-md);
 }
-a.lift::after {
-  /* weicher Lichtschein, folgt der Maus (--mx/--my setzt JS) */
-  content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none;
-  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 0%), var(--year-soft, var(--color-accent-soft)), transparent 60%);
-  opacity: 0; transition: opacity var(--duration-base) var(--ease-out);
-}
-a.lift:hover::after { opacity: 1; }
+a.lift:active { border-color: var(--year, var(--color-accent)); }

@@ -64,18 +64,6 @@
     return pick;
   };
 
-  /* Lichtschein auf Karten folgt der Maus (nur Zeigegeräte) */
-  ABU.lichtschein = function (root) {
-    if (!window.matchMedia || !matchMedia("(hover: hover)").matches) return;
-    (root || document).addEventListener("pointermove", function (e) {
-      var el = e.target.closest && e.target.closest("a.lift");
-      if (!el) return;
-      var r = el.getBoundingClientRect();
-      el.style.setProperty("--mx", (e.clientX - r.left) + "px");
-      el.style.setProperty("--my", (e.clientY - r.top) + "px");
-    });
-  };
-
   /* Ringe und Balken nach dem Einblenden auf ihren Wert setzen */
   ABU.fuelleFortschritt = function () {
     requestAnimationFrame(function () {

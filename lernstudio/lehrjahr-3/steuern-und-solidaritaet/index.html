@@ -833,7 +833,7 @@ function act(a,arg){
     if(nm.length<2){LOGINMSG="Bitte geben Sie ein Pseudonym mit mindestens 2 Zeichen ein.";render();return}
     LOGINMSG="";
     S=load(nm)||{name:nm,mods:{}};if(!S.mods)S.mods={};
-    VIEW="home";save();render();
+    VIEW="home";save();var lz=(location.hash.match(/^#lernziel=([A-Za-z0-9]+)$/)||[])[1];if(lz&&getMod(lz)&&FREIGEGEBEN.indexOf(lz)>-1){history.replaceState(null,"",location.pathname+location.search);act("open",lz);return}render();
   }else if(a==="open"){
     VIEW=arg;var m=ms(arg);
     if(!m.started){m.started=true;nextTask(arg)}

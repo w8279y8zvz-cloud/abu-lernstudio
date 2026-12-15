@@ -20,50 +20,17 @@
   }
   function themeHref(lj, t) { return "lernstudio/" + lj.id + "/" + t.id + "/"; }
 
-  /* Grosse Kachel: Weiterlernen (mit Lernstand) oder Einstieg */
-  function mainTile(lehrjahre, i) {
+  /* Grosse Kachel «Weiterlernen» – nur wenn auf diesem Gerät schon geübt wurde */
+  function mainTile(i) {
     var w = ABU.weiterlernen && ABU.weiterlernen();
-    if (w) {
-      var p = w.p, dots = w.t.lernziele.map(function (g) {
-        var st = p.goals[g[0]];
-        return '<li class="' + (st ? "is-" + st : "") + '" title="' + esc(g[0] + " " + g[1]) + '"></li>';
-      }).join("");
-      return '<a class="card lift bento__main reveal year-' + w.lj.nr + '" style="--i:' + i + '" href="' + esc(themeHref(w.lj, w.t)) + '">' +
-        "<div>" +
-        '<span class="eyebrow">' + ABU.icon("play", "icon--sm") + "Weiterlernen als " + esc(p.name) + "</span>" +
-        "<h3>" + esc(w.t.titel) + "</h3>" +
-        "<p>" + esc(w.lj.titel) + " · " + p.done + " von " + p.total + " Lernzielen abgeschlossen" +
-        (p.started > p.done ? ", " + (p.started - p.done) + " begonnen" : "") + ".</p>" +
-        '<ul class="goal-dots" aria-hidden="true">' + dots + "</ul>" +
-        '<span class="btn btn--primary">Weiterüben' + ABU.icon("arrow-right", "icon--arrow") + "</span>" +
-        "</div>" +
-        '<span class="ring" data-p="' + p.pct + '" role="img" aria-label="' + p.pct + ' Prozent abgeschlossen">' +
-        "<span>" + p.pct + "%<small>erledigt</small></span></span></a>";
-    }
-    var years = lehrjahre.map(function (lj) {
-      return '<a class="year-' + lj.nr + '" href="lernstudio/' + esc(lj.id) + '/"><b>' + lj.nr + "</b>" + esc(lj.titel) + "</a>";
-    }).join("");
-    return '<div class="card bento__main reveal" style="--i:' + i + '">' +
-      "<div>" +
-      '<span class="eyebrow">' + ABU.icon("rocket", "icon--sm") + "Los geht’s</span>" +
-      "<h3>In welchem Lehrjahr sind Sie?</h3>" +
-      "<p>Wählen Sie Ihr Lehrjahr, dann ein Thema. Sie üben mit einem Pseudonym – ohne Konto, ohne Anmeldung.</p>" +
-      '<div class="start-years">' + years + "</div>" +
-      "</div>" +
-      '<span class="bento__hero-icon" aria-hidden="true">' + ABU.icon("book-open") + "</span></div>";
-  }
-
-  function statTile(lehrjahre, i) {
-    var live = 0, ziele = 0;
-    lehrjahre.forEach(function (lj) {
-      lj.themen.forEach(function (t) {
-        if (t.status === "live") { live++; ziele += (t.lernziele || []).length; }
-      });
-    });
-    return '<div class="card bento__stat reveal" style="--i:' + i + '">' +
-      '<div><span class="big">' + ziele + "</span><p>Lernziele zum Üben, verteilt auf " + live + " Themen</p></div>" +
-      '<div class="stat-row"><div><b>4</b>Niveaustufen</div><div><b>0</b>Konten nötig</div><div><b>100 %</b>lokal</div></div>' +
-      "</div>";
+    if (!w) return "";
+    var p = w.p;
+    return '<a class="card lift bento__main reveal year-' + w.lj.nr + '" style="--i:' + i + '" href="' + esc(themeHref(w.lj, w.t)) + '">' +
+      '<span class="eyebrow">Weiterlernen als ' + esc(p.name) + "</span>" +
+      "<h3>" + esc(w.t.titel) + "</h3>" +
+      '<div class="tile-progress"><span>' + esc(w.lj.titel) + " · " + p.done + " von " + p.total + " Lernzielen abgeschlossen</span>" +
+      '<div class="bar" data-p="' + p.pct + '"><span></span></div></div>' +
+      '<span class="btn btn--primary">Weiterüben' + ABU.icon("arrow-right", "icon--arrow") + "</span></a>";
   }
 
   function yearTile(lj, i) {
@@ -74,23 +41,19 @@
       var p = ABU.progress ? ABU.progress(t) : null;
       if (p) { any = true; done += p.done; }
       if (isLive) total += (t.lernziele || []).length;
-      var info = !isLive ? "bald" : p ? p.done + "/" + p.total : (t.lernziele || []).length + " Lernziele";
-      return '<li class="' + (isLive ? "" : "is-soon") + '">' + ABU.icon(t.icon) + "<span>" + esc(t.titel) + "</span><em>" + esc(info) + "</em></li>";
+      var info = !isLive ? "bald" : p ? p.done + " von " + p.total : (t.lernziele || []).length + " Lernziele";
+      return '<li class="' + (isLive ? "" : "is-soon") + '"><span>' + esc(t.titel) + "</span><em>" + esc(info) + "</em></li>";
     }).join("");
     var pct = total ? Math.round(done / total * 100) : 0;
-    var foot = any
-      ? '<div><span>Ihr Fortschritt</span><b>' + pct + " %</b></div>" + '<div class="bar" data-p="' + pct + '"><span></span></div>'
-      : "<div><span>" + (live ? live + (live === 1 ? " Thema" : " Themen") + " verfügbar" : "Themen in Vorbereitung") + "</span>" +
-        '<span class="year-tile__cta">Öffnen' + ABU.icon("arrow-right") + "</span></div>";
+    var foot = any && done
+      ?'<div class="tile-progress"><span>Ihr Fortschritt · ' + pct + ' %</span><div class="bar" data-p="' + pct + '"><span></span></div></div>'
+      : "";
     return '<a class="card lift year-tile reveal year-' + lj.nr + '" style="--i:' + i + '" href="lernstudio/' + esc(lj.id) + '/">' +
       '<div class="year-tile__top"><span class="year-badge" aria-hidden="true">' + lj.nr + "</span>" +
-      '<span class="chip">' + esc((ABU.RLP && ABU.RLP[lj.rlp]) || "") + "</span></div>" +
-      "<div><h3>" + esc(lj.titel) + "</h3></div>" +
-      "<p>" + esc(lj.kurz) + "</p>" +
-      '<ul class="theme-list">' + rows + "</ul>" +
-      '<div class="year-tile__foot">' + foot + "</div></a>";
+      "<div><h3>" + esc(lj.titel) + '</h3><span class="year-tile__rlp">' + esc((ABU.RLP && ABU.RLP[lj.rlp]) || "") + "</span></div></div>" +
+      '<ul class="theme-list">' + rows + "</ul>" + foot +
+      '<span class="year-tile__cta">' + (live ? "Themen ansehen" : "Themen folgen") + ABU.icon("arrow-right") + "</span></a>";
   }
-
   /* Lokaler Stand der Module (nur lesen, nur auf diesem Gerät) */
   function toolStand(m) {
     try {
@@ -115,31 +78,26 @@
 
   function toolCard(m, i) {
     var stand = toolStand(m);
-    return '<li><a class="card lift tool reveal tool--' + (i % 3 + 1) + '" style="--i:' + i + '" href="' + esc(m.href) + '">' +
-      '<div class="tool__top"><span class="tool__icon" aria-hidden="true">' + ABU.icon(m.icon) + "</span>" +
-      '<span class="chip chip--live">Verfügbar</span></div>' +
-      '<h3 class="tool__title">' + esc(m.title) + "</h3>" +
+    return '<li><a class="card lift tool reveal" style="--i:' + i + '" href="' + esc(m.href) + '">' +
+      '<div class="tool__top"><span class="icon-tile" aria-hidden="true">' + ABU.icon(m.icon) + "</span>" +
+      '<h3 class="tool__title">' + esc(m.title) + "</h3></div>" +
       '<p class="tool__summary">' + esc(m.summary) + "</p>" +
-      '<ul class="tool__skills" aria-label="Handlungskompetenzen">' +
-      m.skills.map(function (s) { return "<li>" + ABU.icon("check", "icon--sm") + esc(s) + "</li>"; }).join("") + "</ul>" +
       '<div class="tool__foot"><span>' + (stand ? '<b class="tool__stand">' + esc(stand) + "</b>" : esc(m.meta || "")) + "</span>" +
       '<span class="tool__cta">' + (stand ? "Weitermachen" : "Öffnen") + ABU.icon("arrow-right") + "</span></div></a></li>";
   }
 
   function moduleCard(m, i) {
-    return '<li><article class="card module reveal" style="--i:' + i + '" aria-label="ABU ' + esc(m.title) + ', in Entwicklung">' +
-      '<span class="icon-tile">' + ABU.icon(m.icon) + "</span>" +
+    return '<li class="module" aria-label="ABU ' + esc(m.title) + ', in Entwicklung">' +
       '<h3 class="module__title">' + esc(m.title) + "</h3>" +
-      '<p class="module__summary">' + esc(m.summary) + "</p>" +
-      '<span class="module__aspect">' + esc(m.aspects.join(" · ")) + "</span></article></li>";
+      '<p class="module__summary">' + esc(m.summary) + "</p></li>";
   }
 
   function render() {
     var lehrjahre = (ABU.LERNSTUDIO && ABU.LERNSTUDIO.lehrjahre) || [];
     var bento = document.getElementById("bento");
     if (bento) {
-      bento.innerHTML = mainTile(lehrjahre, 1) + statTile(lehrjahre, 2) +
-        lehrjahre.map(function (lj, k) { return yearTile(lj, k + 3); }).join("");
+      bento.innerHTML = mainTile(1) +
+        lehrjahre.map(function (lj, k) { return yearTile(lj, k + 2); }).join("");
     }
 
     var tools = document.getElementById("tool-grid");
@@ -157,7 +115,6 @@
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
 
-    if (ABU.lichtschein) ABU.lichtschein();
     requestAnimationFrame(function () {
       document.body.classList.add("is-ready");
       if (ABU.fuelleFortschritt) setTimeout(ABU.fuelleFortschritt, 250);

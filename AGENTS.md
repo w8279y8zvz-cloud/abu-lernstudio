@@ -129,6 +129,16 @@ Inspiration: Linear, Notion, Quizlet – modern, minimalistisch, ruhig, viel Wei
 **Regel:** In Modul-CSS keine festen Farb-, Abstands- oder Radiuswerte. Immer
 `var(--…)` aus `assets/css/tokens.css` verwenden.
 
+**Ruhig halten (seit 15.12.2026, mobile first, ab 375 px):**
+- Pro Karte nur Titel, ein kurzer Satz, eine Zusatzangabe und höchstens ein Handlungsaufruf.
+  Keine Chips «Verfügbar», keine Listen von Unterpunkten in Übersichtskarten.
+- Akzent- und Lehrjahrfarbe nur für Interaktives (Knöpfe, Links, Pfeile) und Fortschritt.
+- Keine Farbverläufe, farbigen Schatten, Punktraster oder Lichtscheine. Abzeichen flach (`--year-soft`).
+- Schrift: Titel `--weight-bold`, Text `--weight-regular`, Zusatzangaben `--text-sm` in `--color-muted`.
+- Bewegung: nur kurzes Einblenden (`.reveal`) und Pfeil-Verschiebung um 2 px; keine Dauer-Animationen.
+  `prefers-reduced-motion` setzt alle Dauern auf 0 (tokens.css).
+- Tippflächen mindestens 44 px hoch.
+
 | Token-Gruppe | Wichtigste Werte |
 |---|---|
 | Akzent | `--color-accent` **#4255FF**, `--color-accent-hover`, `--color-accent-soft` (Flächen), `--color-accent-strong` (Text auf Akzentfläche) |
@@ -221,6 +231,13 @@ lernstudio/                         Lehrjahre wählen
 - Jedes Thema ist eine eigenständige Übungs-App (Single File). Die Lernziele
   eines Themas sind darin die «Module» (`KATALOG` + `MODULES.push({...})`).
 - Rücklink jeder Themen-App: `href="../"` → Themenübersicht des Lehrjahrs.
+- **Themenübersicht und Themenansicht:** Die Übersicht eines Lehrjahrs zeigt nur die Themen (Titel,
+  Kurzbeschreibung, Anzahl Lernziele). Ein Tipp öffnet die Themenansicht `lehrjahr-N/#<thema-id>` mit der
+  Liste der Lernziele (aus `katalog.js`, Feld `lernziele`). Weil sie eine eigene Adresse hat, führen
+  Zurück-Taste und Wischgeste zur Übersicht zurück. Neue Themen brauchen dafür keinen Code.
+- **Direktsprung zu einem Lernziel:** Die Lernziele der Themenansicht verlinken auf
+  `<thema>/#lernziel=<ID>`. Die Themen-App öffnet nach der Eingabe des Pseudonyms direkt dieses Lernziel
+  (Zeile in `act("start")`). Neue Themen-Apps übernehmen diese Zeile aus der Vorlage.
 - **Lehrpläne:** Das 1. Lehrjahr folgt dem neuen RLP, das 2. und 3. Lehrjahr dem
   bisherigen RLP (Feld `rlp` im Katalog, sichtbar als Etikett). Begriffe und
   Themennummern des jeweiligen Lehrplans unverändert übernehmen, nicht angleichen.

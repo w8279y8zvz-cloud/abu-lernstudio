@@ -35,10 +35,7 @@ body.ls-app {
   --font: var(--font-sans);
   --ls-text-accent: var(--year-strong, var(--color-accent-strong)); /* Text in Akzentfarbe */
 
-  background:
-    radial-gradient(900px 420px at 100% -120px, var(--accent2), transparent 70%),
-    var(--color-bg);
-  background-attachment: fixed;
+  background: var(--color-bg);
   color: var(--text);
 }
 
@@ -63,10 +60,10 @@ body.ls-app .card {
   box-shadow: var(--shadow-sm);
   transition: box-shadow var(--duration-base) var(--ease-out), transform var(--duration-base) var(--ease-out);
 }
-body.ls-app .grid .card:not(.off):hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+body.ls-app .grid .card:not(.off):hover { box-shadow: var(--shadow-md); }
 body.ls-app .badge { background: var(--accent2); color: var(--ls-text-accent); border-radius: 14px; }
 body.ls-app .chip.act { color: var(--ls-text-accent); }
-body.ls-app .intro h2 { font-weight: 800; letter-spacing: -.035em; }
+body.ls-app .intro h2 { font-weight: 700; letter-spacing: -.03em; }
 
 /* Lernziel-Fortschritt (Stufen) */
 body.ls-app .steps i { background: var(--color-surface-muted); }
@@ -79,7 +76,6 @@ body.ls-app .pill.on { background: var(--accent); color: var(--on); }
 
 /* Antworten */
 body.ls-app .opt { transition: border-color var(--duration-fast), background var(--duration-fast), transform var(--duration-fast) var(--ease-out); }
-body.ls-app .opt:hover { transform: translateY(-1px); }
 body.ls-app .opt .ltr { background: var(--color-surface-muted); }
 body.ls-app .opt:has(input:checked) .ltr { background: var(--accent); color: var(--on); }
 body.ls-app .opt.good .ltr, body.ls-app .opt.bad .ltr { color: var(--color-on-accent); }
@@ -110,5 +106,4 @@ body.ls-app select, body.ls-app textarea, body.ls-app input[type=text] { backgro
 
 @media (prefers-reduced-motion: reduce) {
   body.ls-app .msg.ok, body.ls-app .msg.ok::before, body.ls-app .opt.good { animation: none; }
-  body.ls-app .opt:hover, body.ls-app .grid .card:not(.off):hover { transform: none; }
 }
