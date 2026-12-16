@@ -204,7 +204,7 @@
 
   var FEHLERTEXT = {
     "kein-code": "Hier ist kein Lernstand-Code. Der Code beginnt mit «ABU-LERNSTAND-».",
-    "kaputt": "Der Code ist unvollständig oder beschädigt. Kopieren Sie ihn nochmals ganz, am besten mit «Code kopieren» oder als Datei.",
+    "kaputt": "Der Code ist unvollständig oder beschädigt. Kopieren Sie ihn nochmals ganz, am besten mit «Code kopieren».",
     "browser": "Dieser Browser ist zu alt, um den Code zu lesen. Aktualisieren Sie den Browser oder verwenden Sie einen anderen.",
     "gross": "Der Code ist zu gross."
   };
@@ -238,7 +238,6 @@
       $("export-code").value = code;
       $("export-aktionen").hidden = false;
       $("export-details").hidden = false;
-      $("btn-teilen").hidden = !navigator.share;
     });
   }
 
@@ -256,41 +255,6 @@
         meldeExport("Code kopiert. Schicken Sie ihn sich selbst, zum Beispiel per E-Mail oder Notiz.", "ok");
       }, alt);
     } else alt();
-  }
-
-  function dateiInhalt() {
-    return "ABU Cockpit · Lernstand vom " + datumKurz() + "\n" +
-      "So übernehmen Sie ihn: Öffnen Sie auf dem anderen Gerät «Lernstand mitnehmen» im ABU Cockpit\n" +
-      "und wählen Sie diese Datei oder fügen Sie den Code unten ein.\n\n" + EXPORT_CODE + "\n";
-  }
-  function dateiName() {
-    var d = new Date();
-    function z(n) { return (n < 10 ? "0" : "") + n; }
-    return "abu-lernstand-" + d.getFullYear() + "-" + z(d.getMonth() + 1) + "-" + z(d.getDate()) + ".txt";
-  }
-
-  function speichereDatei() {
-    var blob = new Blob([dateiInhalt()], { type: "text/plain;charset=utf-8" });
-    var url = URL.createObjectURL(blob), a = document.createElement("a");
-    a.href = url; a.download = dateiName();
-    document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
-    meldeExport("Die Datei «" + dateiName() + "» wird gespeichert. Sie finden sie in Ihren Downloads.", "ok");
-  }
-
-  function teile() {
-    var file = null;
-    try { file = new File([dateiInhalt()], dateiName(), { type: "text/plain" }); } catch (e) { file = null; }
-    var mitDatei = file && navigator.canShare && navigator.canShare({ files: [file] });
-    var daten = mitDatei
-      ? { title: "ABU Lernstand", files: [file] }
-      : { title: "ABU Lernstand", text: EXPORT_CODE };
-    navigator.share(daten).then(function () {
-      meldeExport("Geteilt. Übernehmen Sie den Lernstand jetzt auf dem anderen Gerät.", "ok");
-    }, function (e) {
-      if (e && e.name === "AbortError") return;
-      kopiere();
-    });
   }
 
   /* ---------- Import ---------- */
@@ -341,7 +305,6 @@
     }
     GEPRUEFT = null;
     $("import-code").value = "";
-    $("import-datei").value = "";
     $("import-ergebnis").innerHTML = '<div class="ls-erfolg" role="status"><span class="ls-erfolg__haken">' + ABU.icon("check") +
       '</span><div><b>Lernstand übernommen.</b><p>Öffnen Sie Ihr Thema und melden Sie sich mit demselben Pseudonym an. Dann üben Sie dort weiter, wo Sie aufgehört haben.</p>' +
       '<a class="btn btn--primary" href="../">Zur Startseite' + ABU.icon("arrow-right", "icon--arrow") + "</a></div></div>";
@@ -380,20 +343,9 @@
     });
 
     $("btn-kopieren").addEventListener("click", kopiere);
-    $("btn-datei").addEventListener("click", speichereDatei);
-    $("btn-teilen").addEventListener("click", teile);
     $("btn-pruefen").addEventListener("click", function () { pruefe($("import-code").value); });
     $("import-code").addEventListener("paste", function () {
       setTimeout(function () { pruefe($("import-code").value); }, 0);
-    });
-    $("import-datei").addEventListener("change", function () {
-      var f = this.files && this.files[0];
-      if (!f) return;
-      if (f.size > MAX_BYTES * 2) { zeigeImportFehler("gross"); return; }
-      var r = new FileReader();
-      r.onload = function () { $("import-code").value = String(r.result || "").slice(-MAX_BYTES * 2); pruefe(r.result); };
-      r.onerror = function () { zeigeImportFehler("kaputt"); };
-      r.readAsText(f);
     });
 
     var bar = document.querySelector(".topbar");
