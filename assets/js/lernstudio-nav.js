@@ -81,19 +81,21 @@
     var p = prog(t), href = esc(t.id) + "/";
     var goals = (t.lernziele || []).map(function (g) {
       var st = p ? p.goals[g[0]] : "";
-      var status = st === "done" ? '<span class="goal__status is-done">' + ABU.icon("check") + "Abgeschlossen</span>"
-                 : st === "started" ? '<span class="goal__status">Begonnen</span>' : "";
-      return '<li><a class="goal" href="' + href + "#lernziel=" + esc(g[0]) + '" data-thema="' + esc(t.id) + '">' +
-        '<span class="goal__id">' + esc(g[0]) + "</span>" +
-        '<span class="goal__title">' + esc(g[1]) + status + "</span>" +
-        ABU.icon("chevron-right") + "</a></li>";
+      var status = st === "done" ? '<span class="goal-card__status is-done">' + ABU.icon("check") + "Abgeschlossen</span>"
+                 : st === "started" ? '<span class="goal-card__status is-started">In Arbeit</span>'
+                 : '<span class="goal-card__status">Noch nicht begonnen</span>';
+      var ueben = '<a class="btn btn--primary goal-card__main" href="' + href + "#lernziel=" + esc(g[0]) + '" data-thema="' + esc(t.id) + '">' +
+        (st ? "Weiter" : "Starten") + ABU.icon("arrow-right", "icon--arrow") + "</a>";
+      var begriffe = t.begriffe
+        ? '<a class="goal-card__terms" href="../../begriffe/?thema=' + esc(t.begriffe) + "&amp;lernziel=" + esc(g[0]) + '">Begriffe zu ' + esc(g[0]) + " üben</a>"
+        : "";
+      return '<li class="card goal-card"><div class="goal-card__head"><span class="goal-card__id">' + esc(g[0]) + "</span>" +
+        "<h3>" + esc(g[1]) + "</h3></div>" + status + ueben + begriffe + "</li>";
     }).join("");
     return '<div class="theme-view">' +
       (p ? '<div class="theme-view__progress">' + bar(p.pct, p.done + " von " + p.total + " Lernzielen abgeschlossen · " + esc(p.name)) + "</div>" : "") +
-      '<a class="btn btn--primary theme-view__start" href="' + href + '" data-thema="' + esc(t.id) + '">' +
-      (p ? "Weiterüben" : "Üben starten") + ABU.icon("arrow-right", "icon--arrow") + "</a>" +
-      '<h2 class="theme-view__label">' + n((t.lernziele || []).length, "Lernziel", "Lernziele") + "</h2>" +
-      '<ul class="goal-list card">' + goals + "</ul>" +
+      '<h2 class="theme-view__label">' + n((t.lernziele || []).length, "Lernziel", "Lernziele") + ": Üben und/oder Begriffe wiederholen</h2>" +
+      '<ul class="goal-grid">' + goals + "</ul>" +
       '<p class="theme-view__note">Jedes Lernziel üben Sie auf vier Niveaustufen. Die Aufgaben passen sich Ihren Antworten an.</p>' +
       "</div>";
   }

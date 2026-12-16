@@ -24,6 +24,7 @@
      kurz      ein Satz, Sie-Form
      lernziele [Kürzel, Titel] – nur zur Anzeige; massgebend ist die App
      store     STORE-Präfix der App (nur «live»), für die Fortschrittsanzeige
+     begriffe  Slug aus begriffe/daten/index.json (optional): zeigt «Begriffe zu Gxx üben»
      status    "live" (Ordner mit App vorhanden) | "soon"
    ===================================================================== */
 (function (ABU) {
@@ -56,6 +57,7 @@
             titel: "Geld und Wirtschaft",
             icon: "wallet",
             store: "abu-lernstudio:",
+            begriffe: "geld-und-wirtschaft",
             kurz: "Vom ersten Lohn über das Budget bis zur Preisbildung: Sie üben, wie Geld und Wirtschaft Ihren Alltag prägen.",
             lernziele: [
               ["G01", "Lohnabrechnung"],
@@ -125,6 +127,7 @@
             titel: "Steuern und Solidarität",
             icon: "receipt",
             store: "abu-lernstudio:lj3-steuern-und-solidaritaet:",
+            begriffe: "steuern-und-solidaritaet",
             kurz: "Sie erklären, wie sich der Staat finanziert, berechnen Ihre Steuerrechnung und planen die Steuern im Budget ein.",
             lernziele: [
               ["G1", "Steuerarten unterscheiden"],
