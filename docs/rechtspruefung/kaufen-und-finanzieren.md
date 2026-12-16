@@ -44,3 +44,70 @@ Abgleich der Rechtsaussagen in G9 und G10 mit dem amtlichen Gesetzestext.
 - Passt die Tiefe der Ergänzungen (z. B. 20-jährige Verjährung, Art. 8a) zu Ihrem Unterricht, oder sollen
   einzelne Angaben wieder weg?
 - G8, G11, G12 enthalten keine Gesetzesaussagen im engeren Sinn und wurden nicht am Gesetz geprüft.
+
+---
+
+# Ergänzung G1–G6 (Kaufvertrag, AGB, Konsumkredit)
+
+- **Geprüft am:** 16.12.2026, am Wortlaut auf Fedlex
+- **Quellen (Stand):**
+  - Obligationenrecht (OR), SR 220, Stand 1. Oktober 2026 – <https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de>
+  - Zivilgesetzbuch (ZGB), SR 210, Stand 1. Juli 2026 – <https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de>
+  - Konsumkreditgesetz (KKG), SR 221.214.1, Stand 1. September 2023 – <https://www.fedlex.admin.ch/eli/cc/2002/593/de>
+  - Verordnung zum KKG (VKKG), SR 221.214.11, Stand 1. Juli 2021 – <https://www.fedlex.admin.ch/eli/cc/2002/594/de>
+  - Gesetz gegen den unlauteren Wettbewerb (UWG), SR 241, Stand 1. Januar 2025 – <https://www.fedlex.admin.ch/eli/cc/1988/223_223_223/de>
+- **Grundlage der Aufgaben:** Lerntexte der Lehrperson zu G1–G6 (16.12.2026). Aufgaben gehen nicht über
+  diese Texte hinaus; wo eine Aufgabe einen Artikel zusätzlich nennt, steht er unten.
+
+| Aussage in der App | Artikel | Ergebnis |
+|---|---|---|
+| Vertrag entsteht durch übereinstimmende gegenseitige Willensäusserung, ausdrücklich oder stillschweigend | Art. 1 OR | ✓ bestätigt |
+| Antrag mit Frist bindet bis Fristablauf; frei, wenn Annahme nicht vor Ablauf **eingetroffen** ist | Art. 3 OR | ✓ bestätigt (G2-A12 prüft «Eingang, nicht Absenden») |
+| Antrag unter Anwesenden ohne Frist: nur bei sofortiger Annahme; Telefon gilt als unter Anwesenden | Art. 4 OR | ✓ bestätigt |
+| Antrag unter Abwesenden ohne Frist: gebunden, bis rechtzeitige Antwort zu erwarten ist | Art. 5 Abs. 1 OR | ✓ bestätigt |
+| Unbestellte Sache ist kein Antrag; weder zurücksenden noch aufbewahren; bei offensichtlichem Irrtum benachrichtigen | Art. 6a OR | ✓ bestätigt |
+| «Freibleibend/unverbindlich» schliesst Bindung aus; Preislisten/Prospekte an sich kein Antrag; Auslage mit Preis in der Regel Antrag | Art. 7 OR | ✓ bestätigt |
+| Besondere Form nur, wenn Gesetz sie vorschreibt; sonst Gültigkeit abhängig von der Form | Art. 11 OR | ✓ bestätigt |
+| Unmöglicher oder widerrechtlicher Inhalt → nichtig | Art. 20 OR | ✓ bestätigt |
+| Grundstückkauf braucht öffentliche Beurkundung | Art. 216 Abs. 1 OR | ✓ bestätigt |
+| Handlungsfähig = volljährig (18) und urteilsfähig; Rausch kann Urteilsfähigkeit ausschliessen | Art. 13, 14, 16, 18 ZGB | ✓ bestätigt |
+| Urteilsfähige Minderjährige: Verpflichtungen nur mit Zustimmung; geringfügige Alltagsgeschäfte ohne; nachträgliche Genehmigung möglich | Art. 19, 19a ZGB | ✓ bestätigt (G1-A9, A13, C1) |
+| Kaufvertrag: Übergabe und Eigentumsverschaffung gegen Preis | Art. 184 Abs. 1 OR | ✓ bestätigt |
+| Käufer muss bezahlen und vertragsgemäss angebotene Sache annehmen | Art. 211 OR | ✓ bestätigt |
+| Gläubiger-(Annahme-)Verzug; Hinterlegung auf Gefahr und Kosten; Verkauf nur mit Bewilligung des Gerichts | Art. 91–93 OR | ✓ bestätigt |
+| Verzug durch Mahnung; bei Verfalltag ohne Mahnung | Art. 102 OR | ✓ bestätigt |
+| Verzugszins 5 % pro Jahr, auch ohne Vereinbarung | Art. 104 Abs. 1 OR | ✓ bestätigt |
+| Nachfrist; danach Erfüllung + Schadenersatz oder (unverzüglich erklärt) Verzicht mit Schadenersatz oder Rücktritt | Art. 107 OR | ✓ bestätigt |
+| Prüfen und Mängel **sofort** anzeigen; sonst genehmigt; versteckte Mängel sofort nach Entdeckung | Art. 201 OR | ✓ bestätigt. Lerntext sagt «unverzüglich», Gesetz «sofort» – in der App «sofort» |
+| Wandelung oder Minderung | Art. 205 OR | ✓ bestätigt |
+| Ersatzlieferung bei vertretbaren Sachen | Art. 206 OR | ✓ bestätigt |
+| Gewährleistungsklagen verjähren nach 2 Jahren (nur als Ablenker-Erklärung in G5-A4) | Art. 210 OR | ✓ bestätigt |
+| Missbräuchliche AGB: erhebliches, ungerechtfertigtes Missverhältnis zum Nachteil der Konsumenten | Art. 8 UWG | ✓ bestätigt |
+| Konsumkredit: Darlehen, Zahlungsaufschub; Leasing; Kredit-/Kundenkarten mit Kreditoption | Art. 1 KKG | ✓ bestätigt |
+| Ausnahmen: zins- und gebührenfrei; < CHF 500 oder > CHF 80’000; Rückzahlung innert höchstens 3 Monaten | Art. 7 Abs. 1 lit. c, e, f KKG | ✓ bestätigt |
+| Barkredit schriftlich mit Kopie; Pflichtangaben u. a. Nettobetrag, effektiver Jahreszins, Rückzahlung | Art. 9 KKG | ✓ bestätigt |
+| Leasingvertrag: Tabelle für vorzeitige Beendigung | Art. 11 Abs. 2 lit. g KKG | ✓ bestätigt |
+| Minderjährige: schriftliche Zustimmung der gesetzlichen Vertretung, sonst nichtig | Art. 13, 15 Abs. 1 KKG | ✓ bestätigt |
+| Widerruf innert 14 Tagen schriftlich; Frist ab Erhalt der Vertragskopie; eingehalten bei Übergabe an Post am letzten Tag | Art. 16 KKG | ✓ bestätigt. Fristberechnung (Tag des Erhalts zählt nicht) nach Art. 77 OR sinngemäss |
+| Vorzeitige Rückzahlung: Erlass der Zinsen, angemessene Kostenermässigung | Art. 17 KKG | ✓ bestätigt |
+| Zweck Kreditfähigkeitsprüfung: Überschuldung vermeiden | Art. 22 KKG | ✓ bestätigt |
+| Meldung gewährter Kredite und Zahlungsrückstände an Informationsstelle | Art. 25 KKG | ✓ bestätigt |
+| Kreditfähig, wenn ohne Beanspruchung des unpfändbaren Einkommens; Annahme Amortisation in 36 Monaten | Art. 28 Abs. 2–4 KKG | ✓ bestätigt |
+| Abweichung zu Ungunsten der Konsumenten unzulässig (G3-A12) | Art. 37 KKG | ✓ bestätigt |
+| Höchstzins: Bundesrat legt fest, in der Regel max. 15 % | Art. 14 KKG | ✓ bestätigt |
+| Höchstzins = SARON 3M + 10 Prozentpunkte, mindestens 10 %; Karten/Überziehung + 12, mindestens 12 % | Art. 1 VKKG | ✓ bestätigt |
+
+## Bewusste Vereinfachungen und offene Punkte (G1–G6)
+
+- **Höchstzins 2026 (10 % / 12 %):** Fedlex enthält die Formel und die Mindestwerte. Den aktuellen Wert legt
+  das EJPD fest (Art. 1 Abs. 4 VKKG); er steht nicht im Gesetzestext. Die App übernimmt 10 % / 12 % aus dem
+  Lerntext. **Bitte bei einer Änderung des Leitzinses neu prüfen.**
+- **Leasing im KKG:** Nach Art. 1 Abs. 2 lit. a KKG gelten nur Leasingverträge über private bewegliche Sachen als
+  Konsumkredit, bei denen die Raten bei vorzeitiger Auflösung steigen. Die App sagt deshalb «dem KKG unterstellter
+  Leasingvertrag» und prüft das Detail nicht.
+- **Einbezug von AGB** (Hinweis vor Vertragsabschluss, Möglichkeit zur Kenntnisnahme) ist nicht im Gesetz geregelt,
+  sondern Rechtsprechung. Die App stützt sich auf den Lerntext und nennt keinen Artikel.
+- **Onlineshop-Darstellung als Einladung zur Offerte:** Lerntext («häufig»); in der App mit «in der Regel» und
+  Verweis auf Art. 7 Abs. 2 OR sinngemäss.
+- **Leasing, Barkauf, Kreditkauf, Internetkauf** sind keine Gesetzesbegriffe des OR; Aussagen stammen aus dem Lerntext.
+- G4 und G3 enthalten nur wenige Gesetzesaussagen; diese sind oben aufgeführt.
