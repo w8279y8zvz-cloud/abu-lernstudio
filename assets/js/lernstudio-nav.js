@@ -119,14 +119,14 @@
     } else {
       body.classList.remove("is-thema");
       document.title = lj.titel + " · ABU Lernstudio · ABU Cockpit";
-      $("crumbs").innerHTML = crumbs([["ABU Cockpit", "../../"], ["Lernstudio", "../"], [lj.titel]]);
+      $("crumbs").innerHTML = crumbs([["ABU Cockpit", "../../"], ["Lehrjahr wählen", "../../#lernstudio"], [lj.titel]]);
       $("page-title").innerHTML = '<span class="page-kicker">' + esc(rlpText(lj)) + "</span>" + esc(lj.titel);
       $("page-lead").textContent = lj.themen.length ? "Wählen Sie ein Thema." : lj.kurz;
       $("content").innerHTML = lj.themen.length
         ? '<ul class="tile-grid">' + lj.themen.map(themeTile).join("") + "</ul>"
         : '<div class="card empty reveal" style="--i:2"><div>' +
           "<h2>Themen in Vorbereitung</h2><p>Für das " + esc(lj.titel) + " werden die Übungen zurzeit erstellt. " +
-          'Üben Sie in der Zwischenzeit die Themen der anderen Lehrjahre. <a href="../">Zur Übersicht</a></p></div></div>';
+          'Üben Sie in der Zwischenzeit die Themen der anderen Lehrjahre. <a href="../../#lernstudio">Zur Lehrjahr-Auswahl</a></p></div></div>';
       // zurück aus einer Themenansicht: Kachel des Themas wieder in den Blick nehmen
       var back = letztesThema && document.querySelector('[data-zu-thema="' + letztesThema + '"]');
       if (back) { back.scrollIntoView({ block: "center" }); back.focus({ preventScroll: true }); }

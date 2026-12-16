@@ -3,10 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light">
 <meta name="description" content="ABU Cockpit – digitale Lernplattform für den allgemeinbildenden Unterricht an Schweizer Berufsfachschulen. Ohne Konto, ohne Datenübertragung.">
-<meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0d1020" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff">
 <title>ABU Cockpit – Digitale Lernplattform</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/dm-sans.woff" as="font" type="font/woff" crossorigin>
@@ -15,12 +14,12 @@
 <link rel="stylesheet" href="assets/css/cockpit.css">
 </head>
 <body>
-<a class="skip-link" href="#lernstudio">Zum Lernstudio springen</a>
+<a class="skip-link" href="#lernstudio">Zur Lehrjahr-Auswahl springen</a>
 
 <header class="topbar">
   <div class="container topbar__inner">
     <a class="brand" href="./" aria-label="ABU Cockpit – Startseite">
-      <span class="brand__mark" data-icon="gauge"></span>
+      <img class="brand__logo" src="assets/bbzg-logo.png" width="151" height="32" alt="BBZG – Berufsbildungszentrum Goldau">
       <span class="brand__name">ABU <b>Cockpit</b></span>
     </a>
     <span class="topbar__meta">Allgemeinbildender Unterricht · Berufsfachschule</span>
@@ -35,8 +34,8 @@
         <h1 class="hero__title reveal" style="--i:1">Handeln lernen für <em>Alltag, Beruf</em> und Gesellschaft.</h1>
         <p class="hero__lead reveal" style="--i:2">Wählen Sie Ihr Lehrjahr und üben Sie in Ihrem Tempo. Sie lösen realitätsnahe Situationen und erhalten zu jedem Schritt sofort eine Rückmeldung.</p>
         <div class="hero__actions reveal" style="--i:3">
-          <a class="btn btn--primary" href="lernstudio/">Lernstudio öffnen <span data-icon="arrow-right" data-icon-class="icon--arrow"></span></a>
-          <a class="btn btn--ghost" href="#lernstudio">Lehrjahr wählen</a>
+          <a class="btn btn--primary" href="#lernstudio">Jetzt üben <span data-icon="arrow-right" data-icon-class="icon--arrow"></span></a>
+          <a class="btn btn--ghost" href="#module">Alle Module ansehen</a>
         </div>
         <ul class="trust reveal" style="--i:4">
           <li data-icon="user-x">Kein Konto nötig</li>
@@ -69,7 +68,7 @@
         <p>Ihr Fortschritt bleibt auf diesem Gerät gespeichert. So sehen Sie jederzeit, wo Sie stehen.</p>
       </div>
       <div class="bento" id="bento"></div>
-      <noscript><p>Bitte aktivieren Sie JavaScript. Direkt zum <a href="lernstudio/">Lernstudio</a>.</p></noscript>
+      <noscript><p>Bitte aktivieren Sie JavaScript. Direkt zum <a href="lernstudio/lehrjahr-1/">1. Lehrjahr</a>, <a href="lernstudio/lehrjahr-2/">2. Lehrjahr</a> oder <a href="lernstudio/lehrjahr-3/">3. Lehrjahr</a>.</p></noscript>
     </div>
   </section>
 
@@ -133,7 +132,7 @@
 
 <footer class="site-footer">
   <div class="container site-footer__inner">
-    <span>ABU Cockpit · Allgemeinbildender Unterricht an Berufsfachschulen</span>
+    <span>ABU Cockpit · BBZG Berufsbildungszentrum Goldau</span>
     <span><a href="lernstand/">Lernstand mitnehmen</a> · Ohne Konto · Ohne Tracking · Open Source auf GitHub</span>
   </div>
 </footer>

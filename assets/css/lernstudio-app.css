@@ -2,7 +2,7 @@
    ABU Cockpit – gemeinsames Design der Lernstudio-Themen-Apps
    Wird NACH dem eingebetteten <style> der App geladen und ordnet die
    App-Variablen (--bg, --card, --accent …) den Design-Tokens zu.
-   Dadurch erhalten die Apps Lehrjahr-Farbe und Dunkelmodus, ohne dass
+   Dadurch erhalten die Apps Lehrjahr-Farbe, ohne dass
    Lernlogik oder Speicher (STORE) angetastet werden.
    Voraussetzung im <body>: class="ls-app year-N" (N = Lehrjahr 1–3).
    ===================================================================== */
@@ -10,9 +10,6 @@
 .year-1 { --year: var(--year-1); --year-strong: var(--year-1-strong); --year-soft: var(--year-1-soft); --year-btn: var(--year-1); }
 .year-2 { --year: var(--year-2); --year-strong: var(--year-2-strong); --year-soft: var(--year-2-soft); --year-btn: var(--year-2-strong); }
 .year-3 { --year: var(--year-3); --year-strong: var(--year-3-strong); --year-soft: var(--year-3-soft); --year-btn: var(--year-3-strong); }
-@media (prefers-color-scheme: dark) {
-  .year-1, .year-2, .year-3 { --year-btn: var(--year); }
-}
 
 body.ls-app {
   --bg: var(--color-bg);
@@ -107,3 +104,22 @@ body.ls-app select, body.ls-app textarea, body.ls-app input[type=text] { backgro
 @media (prefers-reduced-motion: reduce) {
   body.ls-app .msg.ok, body.ls-app .msg.ok::before, body.ls-app .opt.good { animation: none; }
 }
+
+/* Rückmeldung «noch nicht richtig»: nie nur Farbe, immer Symbol + Text (Kreuz-Kreis) */
+body.ls-app .msg.fail {
+  display: flex; align-items: center; gap: 10px;
+}
+body.ls-app .msg.fail::before {
+  content: ""; flex: none; width: 26px; height: 26px; border-radius: 50%;
+  background: var(--bad) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M12 7v6M12 17h.01'/%3E%3C/svg%3E") center / 16px no-repeat;
+}
+
+/* BBZG-Logo in der Kopfzeile der Themen-Apps (Logo nie verzerren oder einfärben) */
+body.ls-app .hero-logo { display: block; width: fit-content; margin-bottom: var(--space-2); border-radius: var(--radius-sm); }
+body.ls-app .hero-logo img { display: block; height: 24px; width: auto; }
+@media (min-width: 640px) { body.ls-app .hero-logo img { height: 32px; } }
+
+/* Antwort-Buchstabe: richtig/falsch mit eigener Fläche (sonst weisse Schrift auf hellem Grund) */
+body.ls-app .opt.good .ltr { background: var(--ok); }
+body.ls-app .opt.bad .ltr { background: var(--bad); }
+

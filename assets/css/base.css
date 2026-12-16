@@ -91,13 +91,14 @@ img, svg { display: block; }
   display: inline-flex; align-items: center; gap: var(--space-3);
   color: var(--color-ink); font-weight: var(--weight-bold); letter-spacing: -.01em;
 }
-.brand__mark {
-  width: 34px; height: 34px; border-radius: 10px;
-  display: grid; place-items: center;
-  background: var(--color-accent);
-  color: var(--color-on-accent);
+.brand__logo {
+  display: block; height: 28px; width: auto; flex: none;   /* Logo nie verzerren oder einfärben */
+  padding-right: var(--space-3);
+  border-right: 1px solid var(--color-line-strong);        /* feine graue Trennlinie zum Namen */
+  box-sizing: content-box;
+  margin-right: var(--space-1);
 }
-.brand__mark .icon { width: 18px; height: 18px; stroke-width: 2.2; }
+@media (min-width: 640px) { .brand__logo { height: 36px; } }
 .brand__name { font-size: var(--text-lg); }
 .brand__name b { color: var(--color-accent); font-weight: var(--weight-bold); }
 .topbar__meta {

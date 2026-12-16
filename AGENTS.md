@@ -101,7 +101,7 @@ Jede neue oder geänderte Aufgabe wird mit der Checkliste in `.claude/rules/aufg
 │   ├── fonts/dm-sans.woff  DM Sans (variabel, 400–800)
 │   └── favicon.svg
 ├── lernstudio/
-│   ├── index.html          Übersicht: Lehrjahre
+│   ├── index.html          Weiterleitung auf die Lehrjahr-Auswahl der Startseite (alte Links)
 │   ├── katalog.js          Katalog Lehrjahre › Themen › Lernziele
 │   ├── lehrjahr-1/
 │   │   ├── index.html      Übersicht: Themen des 1. Lehrjahrs
