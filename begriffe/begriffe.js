@@ -168,8 +168,31 @@
     var gewaehlt = (lernziele || []).filter(function (id) { return t.lernziele.some(function (l) { return l.id === id; }); });
     t.lernziele.forEach(function (l) { S.auswahl[l.id] = !gewaehlt.length || gewaehlt.indexOf(l.id) > -1; });
     $("thema").value = t.slug;
+    // Fokus-Ansicht: Aufruf von einem einzelnen Lernziel aus – nur dessen Begriffe, ohne Auswahl
+    S.fokus = gewaehlt.length === 1 ? gewaehlt[0] : "";
+    document.body.classList.toggle("bg-fokus", !!S.fokus);
+    if (S.fokus) richteFokusKopfEin();
     renderGlossar();
     renderKarten();
+  }
+
+  function fokusLernziel() {
+    return S.fokus ? S.t.lernziele.filter(function (l) { return l.id === S.fokus; })[0] : null;
+  }
+
+  function richteFokusKopfEin() {
+    var l = fokusLernziel(); if (!l) return;
+    var h1 = document.querySelector(".bg-head h1"), lead = document.querySelector(".bg-lead");
+    var ey = document.querySelector(".bg-head .eyebrow"), back = document.querySelector(".bg-back");
+    if (h1) h1.textContent = "Begriffe zu " + l.id;
+    if (lead) lead.textContent = l.titel;
+    if (ey) ey.lastChild.textContent = S.t.thema;
+    document.title = "Begriffe zu " + l.id + " · " + S.t.thema + " · ABU Cockpit";
+    if (back) {
+      var ref = document.referrer || "";
+      if (ref.indexOf(location.origin) === 0 && ref.indexOf("/begriffe/") === -1) back.href = ref;
+      back.lastChild.textContent = "Zurück zum Thema";
+    }
   }
 
   /* ---------- Ansicht (Tabs) ---------- */
@@ -187,7 +210,7 @@
 
   /* ---------- Glossar ---------- */
   function termHtml(e, mitLz) {
-    var rel = e.verwandt.map(function (v) {
+    var rel = e.verwandt.filter(function (v) { return !S.fokus || S.t.nachId[v].lz.id === S.fokus; }).map(function (v) {
       var z = S.t.nachId[v];
       return '<li><a href="?thema=' + esc(S.t.slug) + "&amp;id=" + esc(v) + '" data-term="' + esc(v) + '">' + esc(z.begriff) + "</a></li>";
     }).join("");
@@ -205,6 +228,11 @@
 
   function renderGlossar() {
     var p = $("ansicht-glossar");
+    if (S.fokus) {
+      p.innerHTML = '<div id="fokus-start"></div><p class="bg-count" id="treffer" aria-live="polite"></p><div id="glossar-liste"></div>';
+      renderListe();
+      return;
+    }
     p.innerHTML =
       '<div class="bg-gtools">' +
         '<label class="bg-search"><span>Suchen in Begriff und Erklärung</span>' +
@@ -227,6 +255,14 @@
 
   function renderListe() {
     var liste = $("glossar-liste"), h = "", n = 0;
+    if (S.fokus) {
+      var fl = fokusLernziel();
+      $("fokus-start").innerHTML = '<button type="button" class="btn btn--primary" data-ueben="' + esc(fl.id) + '">' +
+        icon("layers") + "Karteikarten üben</button>";
+      liste.innerHTML = '<div class="bg-group">' + fl.begriffe.map(function (e) { return termHtml(e, false); }).join("") + "</div>";
+      $("treffer").textContent = fl.begriffe.length + (fl.begriffe.length === 1 ? " Begriff" : " Begriffe");
+      return;
+    }
     if (S.sort === "lernziel") {
       S.t.lernziele.forEach(function (l) {
         var bs = l.begriffe.filter(treffer);
@@ -329,6 +365,19 @@
         '<button type="button" class="btn btn--ghost" data-aktion="trotzdem">' + icon("rotate-ccw") + "Trotzdem üben</button>";
     }
 
+    if (S.fokus) {
+      p.innerHTML =
+        '<div class="card kt-setup">' +
+          "<div><h2>Karteikarten zu " + esc(S.fokus) + "</h2></div>" +
+          '<div class="kt-facher" aria-label="Fächer">' +
+            '<div class="kt-fach"><b>' + fach[1] + "</b><span>Fach 1</span></div>" +
+            '<div class="kt-fach"><b>' + fach[2] + "</b><span>Fach 2</span></div>" +
+            '<div class="kt-fach"><b>' + fach[3] + "</b><span>Fach 3 · sitzt</span></div></div>" +
+          '<div class="kt-start" aria-live="polite">' + start + "</div>" +
+          '<p><button type="button" class="bg-linkbtn" data-aktion="zumglossar">Zurück zur Begriffsliste</button></p>' +
+        "</div>";
+      return;
+    }
     p.innerHTML =
       '<div class="card kt-setup">' +
         "<div><h2>Karteikarten</h2></div>" +
@@ -588,6 +637,7 @@
         });
         starte(pool.slice(0, RUNDE));
       }
+      else if (a === "zumglossar") { zeige("glossar"); window.scrollTo(0, 0); }
       else if (a === "drehen") drehen();
       else if (a === "weiter") weiter();
       else if (a === "schwer") starte(S.runde.schwer || []);
@@ -674,6 +724,7 @@
     }).then(ladeThema).then(function (t) {
       setzeThema(t, lz);
       if (id && t.nachId[id]) { oeffneBegriff(id); return; }
+      if (S.fokus) { zeige(ansicht === "karten" ? "karten" : "glossar"); return; }
       if (ansicht === "karten" || (lz.length && ansicht !== "glossar")) { zeige("karten"); return; }
       zeige("glossar");
       if (lz.length) {
