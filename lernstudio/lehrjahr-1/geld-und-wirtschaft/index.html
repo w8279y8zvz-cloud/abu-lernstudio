@@ -502,7 +502,7 @@ function homeView(){
     if(mod&&M&&M.started){mx=1;mod.teile.forEach(function(te){var T=M.T[te.id];if(T&&T.max>mx)mx=T.max});if(M.done)mx=4}
     var cls=off?"":(M&&M.done?"done":(M&&M.started?"act":""));
     var steps='';if(!off){steps='<div class="steps">';for(var i=1;i<=4;i++)steps+='<div><i'+(i<=mx?' class="f"':'')+'></i>'+LEVELS[i-1]+'</div>';steps+='</div>'}
-    h+='<div class="card'+(off?' off':'')+'" style="--c:'+FARBEN[ix%FARBEN.length]+'"><div class="lz"><div class="lzhead"><span class="badge">'+icon(k.id)+'</span><div><div class="gid">'+k.id+'</div><h3>'+esc(k.titel)+'</h3></div></div><div class="lzbody"><div class="small">'+esc(k.ziel)+'</div><div><span class="chip '+cls+'">'+esc(st.text)+'</span></div>'+steps+'<div class="btns">'+st.btn+(off?'':'<a class="blink" href="'+BEGRIFFE_LINK+k.id+'">Begriffe zu '+k.id+' üben</a>')+'</div></div></div></div>';
+    h+='<div class="card'+(off?' off':'')+'" style="--c:'+FARBEN[ix%FARBEN.length]+'"><div class="lz"><div class="lzhead"><div><div class="gid">'+k.id+'</div><h3>'+esc(k.titel)+'</h3></div></div><div class="lzbody"><div class="small">'+esc(k.ziel)+'</div><div><span class="chip '+cls+'">'+esc(st.text)+'</span></div>'+steps+'<div class="btns">'+st.btn+(off?'':'<a class="blink" href="'+BEGRIFFE_LINK+k.id+'">Begriffe zu '+k.id+' üben</a>')+'</div></div></div></div>';
   });
   return h+'</div>';
 }
