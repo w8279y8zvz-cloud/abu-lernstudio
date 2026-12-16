@@ -99,7 +99,7 @@ Jede neue oder geänderte Aufgabe wird mit der Checkliste in `.claude/rules/aufg
 │   │   ├── lernstudio-nav.js Rendering der Lernstudio-Übersichten
 │   │   └── progress.js     Fortschrittsanzeige (liest Lernstand lokal)
 │   ├── fonts/dm-sans.woff  DM Sans (variabel, 400–800)
-│   └── favicon.svg
+│   └── favicon.png
 ├── lernstudio/
 │   ├── index.html          Weiterleitung auf die Lehrjahr-Auswahl der Startseite (alte Links)
 │   ├── katalog.js          Katalog Lehrjahre › Themen › Lernziele
