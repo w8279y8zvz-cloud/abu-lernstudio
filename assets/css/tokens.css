@@ -25,10 +25,10 @@
 
   /* ---- Farben: Lehrjahre (Orientierung) ----
      --year-N: Fläche/Grafik, --year-N-strong: Text (AA), --year-N-soft: Hintergrund
-     Rot · Anthrazit · Bordeaux (zusätzlich immer mit Ziffer 1/2/3 gekennzeichnet) */
+     Einheitlich BBZG-Rot für alle Lehrjahre (Unterscheidung über die Ziffer 1/2/3) */
   --year-1: #e2001a;  --year-1-strong: #b80015;  --year-1-soft: #fdecee;
-  --year-2: #525053;  --year-2-strong: #525053;  --year-2-soft: #f4f4f4;
-  --year-3: #8f0012;  --year-3-strong: #8f0012;  --year-3-soft: #f6e3e5;
+  --year-2: #e2001a;  --year-2-strong: #b80015;  --year-2-soft: #fdecee;
+  --year-3: #e2001a;  --year-3-strong: #b80015;  --year-3-soft: #fdecee;
 
   /* ---- Farben: Neutral ---- */
   --color-bg: #ffffff;

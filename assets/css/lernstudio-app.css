@@ -8,8 +8,8 @@
    ===================================================================== */
 
 .year-1 { --year: var(--year-1); --year-strong: var(--year-1-strong); --year-soft: var(--year-1-soft); --year-btn: var(--year-1); }
-.year-2 { --year: var(--year-2); --year-strong: var(--year-2-strong); --year-soft: var(--year-2-soft); --year-btn: var(--year-2-strong); }
-.year-3 { --year: var(--year-3); --year-strong: var(--year-3-strong); --year-soft: var(--year-3-soft); --year-btn: var(--year-3-strong); }
+.year-2 { --year: var(--year-2); --year-strong: var(--year-2-strong); --year-soft: var(--year-2-soft); --year-btn: var(--year-2); }
+.year-3 { --year: var(--year-3); --year-strong: var(--year-3-strong); --year-soft: var(--year-3-soft); --year-btn: var(--year-3); }
 
 body.ls-app {
   --bg: var(--color-bg);
