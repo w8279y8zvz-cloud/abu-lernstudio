@@ -84,6 +84,7 @@
             titel: "Kaufen und Finanzieren",
             icon: "shopping-cart",
             store: "abu-lernstudio:lj2-kaufen-und-finanzieren:",
+            begriffe: "kaufen-und-finanzieren",
             kurz: "Sie erkennen Ursachen und Folgen von Schulden, verstehen die Betreibung und erklären, wie Preise entstehen.",
             lernziele: [
               ["G8", "Ursachen und Folgen von Verschuldung"],

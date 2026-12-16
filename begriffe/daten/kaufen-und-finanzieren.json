@@ -1,0 +1,246 @@
+{
+  "thema": "Kaufen und Finanzieren",
+  "slug": "kaufen-und-finanzieren",
+  "stand": "2026-12",
+  "lernziele": [
+    {
+      "id": "G8",
+      "titel": "Lernende können Ursachen und Folgen von Verschuldung (von Jugendlichen) beschreiben.",
+      "begriffe": [
+        {
+          "id": "kf-g8-budget",
+          "begriff": "Budget",
+          "erklaerung": "Ein Plan, der zeigt, wie viel Geld Sie in einem bestimmten Zeitraum einnehmen und wie viel Sie ausgeben wollen. Er hilft, rechtzeitig zu merken, wenn das Geld nicht reicht.",
+          "beispiel": "Sie schreiben auf: 900 Franken Lehrlingslohn, dazu Ausgaben für Handyabo, ÖV-Abo und Ausgang. So sehen Sie schon am Monatsanfang, was am Ende übrig bleibt.",
+          "situation": "Sie verdienen im ersten Lehrjahr 900 Franken im Monat. Sie möchten Handy, ÖV und Ausgang im Voraus planen, damit am Monatsende nicht plötzlich Geld fehlt. Was stellen Sie dafür auf?",
+          "abgrenzung": "Ein Budget plant die Zukunft. Ein Kontoauszug zeigt nur, was bereits bezahlt wurde.",
+          "verwandt": [
+            "kf-g10-existenzminimum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G9",
+      "titel": "Lernende können Betreibungsarten unterscheiden.",
+      "begriffe": [
+        {
+          "id": "kf-g9-betreibung-konkurs",
+          "begriff": "Betreibung auf Konkurs",
+          "erklaerung": "Die Betreibungsart für Schuldner, die im Handelsregister eingetragen sind, zum Beispiel eine AG, eine GmbH oder eine Einzelfirma. Das gesamte pfändbare Vermögen wird für alle Gläubiger zusammen verwertet.",
+          "beispiel": "Die Muster GmbH bezahlt ihre Lieferantenrechnungen nicht mehr. Die Betreibung wird auf Konkurs fortgesetzt, und alle Gläubiger werden aus dem Vermögen der Firma bezahlt, soweit es reicht.",
+          "situation": "Eine GmbH, die im Handelsregister eingetragen ist, bezahlt ihre Rechnungen trotz Mahnungen nicht. Wie wird die Betreibung gegen sie fortgesetzt?",
+          "abgrenzung": "Bei der Betreibung auf Pfändung geht es um einzelne Werte einer Person, die nicht im Handelsregister eingetragen ist. Beim Konkurs geht es um das ganze pfändbare Vermögen.",
+          "verwandt": [
+            "kf-g9-betreibung-pfaendung",
+            "kf-g10-pfaendung"
+          ]
+        },
+        {
+          "id": "kf-g9-betreibung-pfaendung",
+          "begriff": "Betreibung auf Pfändung",
+          "erklaerung": "Die Betreibungsart für alle Schuldner, die nicht im Handelsregister eingetragen sind, zum Beispiel Lernende und Angestellte. Das Betreibungsamt nimmt einzelne Vermögenswerte oder einen Teil des Lohns in Beschlag.",
+          "beispiel": "Die Lernende Aylin bezahlt eine Rechnung nicht und wird betrieben. Weil sie nicht im Handelsregister steht, wird die Betreibung auf Pfändung fortgesetzt.",
+          "situation": "Aylin ist Lernende und bezahlt eine Rechnung trotz Aufforderung nicht. Auf welchem Weg wird die Betreibung gegen sie fortgesetzt?",
+          "abgrenzung": "Auch Lernende können betrieben werden. Die Konkursbetreibung gilt dagegen nur für im Handelsregister Eingetragene.",
+          "verwandt": [
+            "kf-g9-betreibung-konkurs",
+            "kf-g10-pfaendung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G10",
+      "titel": "Lernende können den Ablauf der Betreibung auf Pfändung erklären.",
+      "begriffe": [
+        {
+          "id": "kf-g10-betreibungsbegehren",
+          "begriff": "Betreibungsbegehren",
+          "erklaerung": "Der Antrag der Gläubigerin an das Betreibungsamt, jemanden zu betreiben. Er kann schriftlich oder mündlich gestellt werden und nennt den Grund der Forderung.",
+          "beispiel": "Ein Fitnessstudio wartet auf die Bezahlung des Abos und stellt beim Betreibungsamt einen Antrag, damit das Geld eingefordert wird.",
+          "situation": "Sie haben einem Kollegen 200 Franken geliehen. Er zahlt trotz mehrerer Mahnungen nicht zurück. Sie möchten das Geld auf dem amtlichen Weg einfordern und gehen zum Betreibungsamt. Wie heisst Ihr Antrag dort?",
+          "abgrenzung": "Das Betreibungsbegehren stellt die Gläubigerin. Den Zahlungsbefehl erlässt anschliessend das Amt.",
+          "verwandt": [
+            "kf-g10-zahlungsbefehl"
+          ]
+        },
+        {
+          "id": "kf-g10-zahlungsbefehl",
+          "begriff": "Zahlungsbefehl",
+          "erklaerung": "Die Aufforderung des Betreibungsamts an die Schuldnerin, die Forderung samt Kosten zu bezahlen. Das Amt erlässt ihn nach dem Antrag der Gläubigerin, ohne zu prüfen, ob die Forderung berechtigt ist. Die Zahlungsfrist beträgt 20 Tage.",
+          "beispiel": "Ein Brief vom Betreibungsamt: «Bezahlen Sie innert 20 Tagen 400 Franken samt Kosten, oder erheben Sie innert 10 Tagen Rechtsvorschlag.»",
+          "situation": "Sie erhalten amtliche Post vom Betreibungsamt. Darin steht, dass Sie 400 Franken samt Kosten innert 20 Tagen bezahlen sollen, sonst gehe es weiter. Wie heisst dieses Schreiben?",
+          "abgrenzung": "Der Zahlungsbefehl ist noch kein Urteil. Wer die Forderung nicht anerkennt, kann sich mit einem Rechtsvorschlag wehren.",
+          "verwandt": [
+            "kf-g10-betreibungsbegehren",
+            "kf-g10-rechtsvorschlag"
+          ]
+        },
+        {
+          "id": "kf-g10-rechtsvorschlag",
+          "begriff": "Rechtsvorschlag",
+          "erklaerung": "Die Erklärung der Schuldnerin, dass sie die Forderung bestreitet. Sie muss innert 10 Tagen nach Erhalt des Zahlungsbefehls erfolgen, ist mündlich oder schriftlich möglich und muss nicht begründet werden. Die Betreibung steht dann still.",
+          "beispiel": "Sie erhalten eine Betreibung für eine Rechnung, die Sie nie bekommen haben. Sie erklären dem Betreibungsamt rechtzeitig, dass Sie die Forderung bestreiten.",
+          "situation": "Sie sollen eine Rechnung bezahlen, die Sie nie erhalten haben, und bekommen Post vom Betreibungsamt. Was können Sie innert 10 Tagen tun, damit die Betreibung zunächst stillsteht?",
+          "abgrenzung": "Ein Rechtsvorschlag löscht die Schuld nicht. Die Gläubigerin muss ihren Anspruch danach in einem Verfahren durchsetzen.",
+          "verwandt": [
+            "kf-g10-zahlungsbefehl"
+          ]
+        },
+        {
+          "id": "kf-g10-pfaendung",
+          "begriff": "Pfändung",
+          "erklaerung": "Das Betreibungsamt nimmt Vermögenswerte oder einen Teil des Lohns der Schuldnerin in Beschlag, damit die Schuld bezahlt werden kann. Sie folgt erst, wenn die Gläubigerin die Betreibung fortsetzt.",
+          "beispiel": "Ein Teil von Marcos Lohn wird monatlich direkt an das Betreibungsamt überwiesen, bis die Schuld bezahlt ist.",
+          "situation": "Nach Ablauf aller Fristen setzt eine Gläubigerin die Betreibung fort. Das Amt sperrt einen Teil Ihres Lohns, bis die Schuld bezahlt ist. Wie nennt man diesen Schritt?",
+          "abgrenzung": "Die Pfändung ist die Durchführung bei Privatpersonen. Beim Konkurs wird das ganze pfändbare Vermögen für alle Gläubiger verwertet.",
+          "verwandt": [
+            "kf-g10-existenzminimum",
+            "kf-g9-betreibung-pfaendung"
+          ]
+        },
+        {
+          "id": "kf-g10-existenzminimum",
+          "begriff": "Existenzminimum",
+          "erklaerung": "Der Betrag, den eine Person zum Leben unbedingt braucht, zum Beispiel für Wohnen, Essen und Krankenkasse. Bei einer Lohnpfändung darf nur der Teil des Lohns gepfändet werden, der darüber liegt.",
+          "beispiel": "Von Marcos Lohn bleiben Miete, Essen und Krankenkasse geschützt. Nur der Betrag darüber kann zur Bezahlung der Schulden verwendet werden.",
+          "situation": "Das Betreibungsamt pfändet Ihren Lohn. Ein Teil davon bleibt jedoch geschützt, damit Sie Miete, Essen und Krankenkasse weiter bezahlen können. Wie heisst dieser Betrag?",
+          "abgrenzung": "Das Existenzminimum ist keine feste Zahl für alle. Es hängt von der persönlichen Situation ab und wird im Einzelfall berechnet.",
+          "verwandt": [
+            "kf-g10-pfaendung",
+            "kf-g8-budget"
+          ]
+        },
+        {
+          "id": "kf-g10-schuldschein",
+          "begriff": "Schuldschein",
+          "erklaerung": "Ein schriftliches Dokument, in dem jemand mit seiner Unterschrift bestätigt, einen bestimmten Betrag zu schulden. Es dient als Beweis, dass die Schuld anerkannt wurde.",
+          "beispiel": "Marco leiht sich 500 Franken von einer Kollegin und unterschreibt ein Blatt: «Ich schulde Lea 500 Franken und zahle sie bis Ende Jahr zurück.»",
+          "situation": "Sie leihen sich 500 Franken von einer Kollegin. Damit später nichts bestritten werden kann, schreiben Sie auf, dass Sie das Geld schulden, und unterschreiben. Wie nennt man dieses Dokument?",
+          "abgrenzung": "Ein Verlustschein wird vom Betreibungsamt ausgestellt, wenn eine Schuld bei der Pfändung nicht gedeckt wurde. Den Schuldschein unterschreibt die Schuldnerin selbst.",
+          "verwandt": [
+            "kf-g10-zahlungsbefehl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G11",
+      "titel": "Lernende können den Einfluss von Angebot und Nachfrage auf die Preisbildung beschreiben.",
+      "begriffe": [
+        {
+          "id": "kf-g11-preisbildung",
+          "begriff": "Preisbildung",
+          "erklaerung": "Der Vorgang, bei dem sich der Preis eines Produkts ergibt. Auf einem freien Markt entsteht er aus dem Zusammenspiel von Angebot und Nachfrage.",
+          "beispiel": "Vor einem Konzert sind alle Tickets verkauft. Im Internet werden sie plötzlich für das Doppelte angeboten, weil viele Personen noch eines haben wollen.",
+          "situation": "Ein Konzert ist ausverkauft, und im Internet werden Tickets plötzlich viel teurer weiterverkauft. Wie nennt man den Vorgang, bei dem sich ein solcher Preis ergibt?",
+          "abgrenzung": "Die Preisbildung erklärt, wie ein Preis entsteht. Die Inflation beschreibt dagegen, dass viele Preise gleichzeitig über längere Zeit steigen.",
+          "verwandt": [
+            "kf-g11-angebot",
+            "kf-g11-nachfrage",
+            "kf-g11-marktwirtschaft"
+          ]
+        },
+        {
+          "id": "kf-g11-angebot",
+          "begriff": "Angebot",
+          "erklaerung": "Die Menge eines Produkts, die Anbieter zu einem bestimmten Preis verkaufen wollen. Steigt der Preis, sind Anbieter in der Regel bereit, mehr zu verkaufen.",
+          "beispiel": "Eine Bäckerei backt jeden Morgen 200 Brote, die sie zum Tagespreis verkaufen möchte.",
+          "situation": "Ein Bäcker backt jeden Morgen 200 Brote, die er zum Tagespreis verkaufen möchte. Wie nennt man die Menge, die Anbieter zu einem Preis verkaufen wollen?",
+          "abgrenzung": "Das Angebot kommt von den Verkäufern. Die Nachfrage kommt von den Käufern.",
+          "verwandt": [
+            "kf-g11-nachfrage",
+            "kf-g11-preisbildung"
+          ]
+        },
+        {
+          "id": "kf-g11-nachfrage",
+          "begriff": "Nachfrage",
+          "erklaerung": "Die Menge eines Produkts, die Käufer zu einem bestimmten Preis kaufen möchten und können. Sinkt der Preis, wollen in der Regel mehr Personen kaufen.",
+          "beispiel": "Wenn es heiss ist, wollen viele Leute Glace kaufen. Bei Regen fragen nur wenige danach.",
+          "situation": "Im Sommer wollen auf einmal viel mehr Personen Glace kaufen als im Frühling. Wie nennt man die Menge, die Käufer zu einem bestimmten Preis kaufen möchten und können?",
+          "abgrenzung": "Die Nachfrage kommt von den Käufern. Das Angebot kommt von den Verkäufern.",
+          "verwandt": [
+            "kf-g11-angebot",
+            "kf-g11-preisbildung"
+          ]
+        },
+        {
+          "id": "kf-g11-inflation",
+          "begriff": "Inflation",
+          "erklaerung": "Der Anstieg des allgemeinen Preisniveaus über längere Zeit. Für das gleiche Geld erhält man dann weniger, die Kaufkraft sinkt.",
+          "beispiel": "Ihr Znüni kostete letztes Jahr 4 Franken, jetzt 4.30 Franken. Auch viele andere Dinge sind teurer geworden. Mit 100 Franken können Sie weniger kaufen als früher.",
+          "situation": "Vieles im Alltag ist teurer geworden, und mit Ihrem Geld können Sie weniger kaufen als vor einem Jahr. Wie nennt man den allgemeinen Anstieg der Preise über längere Zeit?",
+          "abgrenzung": "Wenn nur ein einzelnes Produkt teurer wird, ist das noch keine Inflation. Entscheidend ist der Anstieg des allgemeinen Preisniveaus.",
+          "verwandt": [
+            "kf-g11-deflation"
+          ]
+        },
+        {
+          "id": "kf-g11-deflation",
+          "begriff": "Deflation",
+          "erklaerung": "Das Sinken des allgemeinen Preisniveaus über längere Zeit. Das Geld ist dann mehr wert, doch viele Käufe werden aufgeschoben, weil man auf noch tiefere Preise wartet.",
+          "beispiel": "Alles wird nach und nach günstiger. Viele warten mit dem Kauf eines neuen Handys, weil es bald noch billiger sein könnte. Die Geschäfte verkaufen weniger.",
+          "situation": "Die Preise sinken in allen Bereichen über längere Zeit. Viele Kundinnen warten mit dem Kauf, weil sie auf noch tiefere Preise hoffen. Wie nennt man diese Entwicklung?",
+          "abgrenzung": "Ein Sonderangebot ist etwas anderes: Dabei sinkt nur der Preis einzelner Produkte, nicht das allgemeine Preisniveau.",
+          "verwandt": [
+            "kf-g11-inflation"
+          ]
+        },
+        {
+          "id": "kf-g11-marktwirtschaft",
+          "begriff": "Marktwirtschaft",
+          "erklaerung": "Eine Wirtschaftsordnung, in der Unternehmen und Haushalte weitgehend frei entscheiden, was sie herstellen und kaufen. Die Preise entstehen auf den Märkten durch Angebot und Nachfrage. Der Staat setzt den Rahmen.",
+          "beispiel": "In der Schweiz legen die meisten Geschäfte ihre Preise selbst fest. Kundinnen entscheiden, was sie kaufen. Nur in einzelnen Bereichen greift der Staat ein.",
+          "situation": "In einem Land entscheiden Unternehmen und Haushalte weitgehend selbst, was sie herstellen und kaufen. Die Preise ergeben sich auf den Märkten. Wie heisst diese Wirtschaftsordnung?",
+          "abgrenzung": "In einer Planwirtschaft legt der Staat fest, was hergestellt wird und was es kostet.",
+          "verwandt": [
+            "kf-g11-preisbildung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G12",
+      "titel": "Lernende können Eingriffe in die Preisbildung erklären.",
+      "begriffe": [
+        {
+          "id": "kf-g12-subventionen",
+          "begriff": "Subventionen",
+          "erklaerung": "Geldbeiträge des Staates an Unternehmen oder Branchen. Sie senken die Kosten der Anbieter und sollen bestimmte Tätigkeiten fördern oder Produkte günstiger machen.",
+          "beispiel": "Der Bund zahlt Bauernbetrieben Beiträge für die Pflege von Blumenwiesen. Das senkt die Kosten der Betriebe.",
+          "situation": "Der Bund zahlt Bauernbetrieben Beiträge für die Pflege von Blumenwiesen. Wie nennt man solche staatlichen Geldbeiträge?",
+          "abgrenzung": "Eine Steuer nimmt dem Betrieb Geld ab und verteuert ein Produkt. Eine Subvention gibt dem Betrieb Geld und kann es verbilligen.",
+          "verwandt": [
+            "kf-g12-steuern",
+            "kf-g12-mindestpreis"
+          ]
+        },
+        {
+          "id": "kf-g12-steuern",
+          "begriff": "Steuern",
+          "erklaerung": "Abgaben an den Staat. Wird eine Steuer auf ein bestimmtes Produkt erhoben, wird es teurer. Oft sinkt dadurch die Nachfrage. Der Staat kann damit auch ein Ziel verfolgen, zum Beispiel weniger Tabakkonsum.",
+          "beispiel": "Auf Zigaretten wird eine zusätzliche Abgabe erhoben. Sie werden teurer, und weniger Personen kaufen sie.",
+          "situation": "Der Staat erhebt auf Zigaretten eine zusätzliche Abgabe, damit sie teurer werden und weniger geraucht wird. Wie nennt man solche Abgaben an den Staat?",
+          "abgrenzung": "Subventionen verbilligen ein Produkt. Eine Steuer auf ein Produkt verteuert es.",
+          "verwandt": [
+            "kf-g12-subventionen"
+          ]
+        },
+        {
+          "id": "kf-g12-mindestpreis",
+          "begriff": "Mindestpreis",
+          "erklaerung": "Ein vom Staat festgelegter Preis, unter dem ein Produkt nicht verkauft werden darf. Liegt er über dem Marktpreis, ist das Angebot grösser als die Nachfrage und es entsteht ein Angebotsüberschuss.",
+          "beispiel": "Milch darf nicht unter einem festgelegten Preis verkauft werden. Die Bauern erhalten dadurch einen sicheren Preis, aber es kann mehr Milch geben, als gekauft wird.",
+          "situation": "Der Staat legt fest, dass Milch nicht unter einem bestimmten Preis verkauft werden darf, auch wenn der Markt einen tieferen Preis ergäbe. Wie nennt man diesen Eingriff?",
+          "abgrenzung": "Der Mindestlohn betrifft die Entlöhnung von Arbeit. Der Mindestpreis betrifft den Verkaufspreis eines Produkts.",
+          "verwandt": [
+            "kf-g12-subventionen",
+            "kf-g11-angebot"
+          ]
+        }
+      ]
+    }
+  ]
+}

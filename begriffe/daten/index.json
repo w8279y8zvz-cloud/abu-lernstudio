@@ -1,4 +1,5 @@
 [
   { "slug": "geld-und-wirtschaft", "thema": "Geld und Wirtschaft", "datei": "geld-und-wirtschaft.json" },
-  { "slug": "steuern-und-solidaritaet", "thema": "Steuern und Solidarität", "datei": "steuern-und-solidaritaet.json" }
+  { "slug": "steuern-und-solidaritaet", "thema": "Steuern und Solidarität", "datei": "steuern-und-solidaritaet.json" },
+  { "slug": "kaufen-und-finanzieren", "thema": "Kaufen und Finanzieren", "datei": "kaufen-und-finanzieren.json" }
 ]
