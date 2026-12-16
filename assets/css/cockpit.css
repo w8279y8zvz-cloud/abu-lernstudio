@@ -188,3 +188,7 @@ a.tool:hover .tool__cta .icon { transform: translateX(2px); }
 @media (min-width: 960px) { .privacy { padding: var(--space-8); } }
 .privacy h2 { font-size: var(--text-base); margin-bottom: var(--space-2); }
 .privacy p { color: var(--color-text); font-size: var(--text-sm); max-width: 75ch; }
+
+/* Noch nicht verfügbares Lehrjahr: sichtbar, aber nicht anklickbar */
+.year-tile--soon { box-shadow: none; background: transparent; border-style: dashed; }
+.year-tile--soon .year-tile__cta { color: var(--color-muted); }

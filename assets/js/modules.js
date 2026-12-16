@@ -19,8 +19,8 @@
   "use strict";
 
   ABU.MODULES = [
-    /* Das Lernstudio hat keine eigene Karte mehr: Zugang über «Lernstudio öffnen» im Kopfbereich
-       (index.html) → lernstudio/ mit allen Lehrjahren. */
+    /* Das Lernstudio hat keine eigene Karte mehr: Zugang über die Lehrjahr-Kacheln auf der Startseite
+       (index.html, Abschnitt #lernstudio). */
     {
       id: "fakt-oder-fake",
       title: "Fakt oder Fake",

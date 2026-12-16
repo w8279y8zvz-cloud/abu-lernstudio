@@ -14,44 +14,59 @@
 }
 
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
 
-  /* ---- Farben: Marke ---- */
-  --color-accent: #4255ff;        /* Primärfarbe (bestehend) */
-  --color-accent-hover: #3344e6;
-  --color-accent-strong: #2a37c2; /* Text auf hellem Akzentgrund */
-  --color-accent-soft: #eef0ff;   /* Flächen, Badges */
-  --color-accent-ring: rgba(66, 85, 255, .28);
+  /* ---- Farben: Marke (BBZG: viel Weiss, Rot nur als Akzent) ---- */
+  --color-accent: #e2001a;        /* Markenrot aus dem BBZG-Logo */
+  --color-accent-hover: #b80015;  /* Hover/aktiv */
+  --color-accent-strong: #b80015; /* Text/Links in Akzentfarbe (AA auch auf Grau/Rot hell) */
+  --color-accent-soft: #fdecee;   /* dezente Fläche – darauf dunklen Text verwenden */
+  --color-accent-ring: rgba(226, 0, 26, .28);
 
   /* ---- Farben: Lehrjahre (Orientierung) ----
-     --year-N: Fläche/Grafik, --year-N-strong: Text (AA), --year-N-soft: Hintergrund */
-  --year-1: #4255ff;  --year-1-strong: #2a37c2;  --year-1-soft: #eef0ff;
-  --year-2: #8b5cf6;  --year-2-strong: #6331d6;  --year-2-soft: #f3eeff;
-  --year-3: #0f9f75;  --year-3-strong: #08704f;  --year-3-soft: #e2f6ef;
+     --year-N: Fläche/Grafik, --year-N-strong: Text (AA), --year-N-soft: Hintergrund
+     Rot · Anthrazit · Bordeaux (zusätzlich immer mit Ziffer 1/2/3 gekennzeichnet) */
+  --year-1: #e2001a;  --year-1-strong: #b80015;  --year-1-soft: #fdecee;
+  --year-2: #525053;  --year-2-strong: #525053;  --year-2-soft: #f4f4f4;
+  --year-3: #8f0012;  --year-3-strong: #8f0012;  --year-3-soft: #f6e3e5;
 
   /* ---- Farben: Neutral ---- */
-  --color-bg: #f7f8fb;
+  --color-bg: #ffffff;
   --color-surface: #ffffff;
-  --color-surface-muted: #f1f3f8;
-  --color-ink: #161a2c;           /* Titel */
-  --color-text: #33394d;          /* Fliesstext */
-  --color-muted: #5f6680;         /* Sekundärtext, AA auf Weiss */
-  --color-line: #e4e7f0;
-  --color-line-strong: #d3d8e5;
+  --color-surface-muted: #f4f4f4;
+  --color-ink: #1a171b;           /* Titel, fast schwarz */
+  --color-text: #1a171b;          /* Fliesstext */
+  --color-muted: #525053;         /* Sekundärtext, AA auf Weiss und Grau sehr hell */
+  --color-line: #e3e2e3;
+  --color-line-strong: #c5c4c5;
+  --color-icon-muted: #8c8a8c;    /* nur Rahmen, Icons, Trennlinien – nie für Text */
   --color-on-accent: #ffffff;
 
-  /* ---- Farben: Rückmeldung ---- */
-  --color-success: #12805c;
-  --color-success-soft: #e3f5ec;
-  --color-danger: #d1304a;
-  --color-danger-soft: #fdecef;
-  --color-warning: #7a5200;
+  /* ---- Farben: Rückmeldung (das Markenrot bedeutet nie «falsch») ---- */
+  --color-success: #0f7a3a;
+  --color-success-soft: #e3f5ea;
+  --color-danger: #b34700;        /* «falsch» / «nochmals versuchen»: dunkles Orange */
+  --color-danger-soft: #fdeee2;
+  --color-warning: #6b5200;
   --color-warning-soft: #fff3d1;
 
-  /* ---- Verläufe (Kopfbereiche) ---- */
-  --glow-1: rgba(66, 85, 255, .20);
-  --glow-2: rgba(139, 92, 246, .16);
-  --glow-3: rgba(15, 159, 117, .14);
+  /* ---- Verläufe (Kopfbereiche), nur sehr dezent ---- */
+  --glow-1: rgba(226, 0, 26, .07);
+  --glow-2: rgba(82, 80, 83, .07);
+  --glow-3: rgba(226, 0, 26, .04);
+
+  /* ---- Deutsche Kurznamen (Verweise auf die Werte oben) ---- */
+  --farbe-akzent: var(--color-accent);
+  --farbe-akzent-dunkel: var(--color-accent-hover);
+  --farbe-akzent-hell: var(--color-accent-soft);
+  --farbe-text: var(--color-text);
+  --farbe-text-gedaempft: var(--color-muted);
+  --farbe-rahmen: var(--color-line-strong);
+  --farbe-linie: var(--color-line);
+  --farbe-flaeche: var(--color-surface-muted);
+  --farbe-hintergrund: var(--color-bg);
+  --farbe-richtig: var(--color-success);
+  --farbe-nochmals: var(--color-danger);
 
   /* ---- Typografie ---- */
   --font-sans: "DM Sans", "Avenir Next", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
@@ -99,9 +114,9 @@
   --radius-full: 999px;
 
   /* ---- Schatten (dezent) ---- */
-  --shadow-sm: 0 1px 2px rgba(22, 26, 44, .04);
-  --shadow-md: 0 1px 2px rgba(22, 26, 44, .04), 0 6px 20px -8px rgba(22, 26, 44, .10);
-  --shadow-lg: 0 2px 4px rgba(22, 26, 44, .04), 0 18px 44px -16px rgba(40, 52, 160, .26);
+  --shadow-sm: 0 1px 2px rgba(26, 23, 27, .04);
+  --shadow-md: 0 1px 2px rgba(26, 23, 27, .04), 0 6px 20px -8px rgba(26, 23, 27, .10);
+  --shadow-lg: 0 2px 4px rgba(26, 23, 27, .04), 0 18px 44px -16px rgba(26, 23, 27, .20);
 
   /* ---- Bewegung ---- */
   --ease-out: cubic-bezier(.2, .8, .2, 1);
@@ -112,45 +127,6 @@
   --duration-progress: 1100ms;
 }
 
-/* ---- Dunkelmodus: folgt der Einstellung des Geräts ---- */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-accent: #6b7bff;
-    --color-accent-hover: #8290ff;
-    --color-accent-strong: #aab3ff;
-    --color-accent-soft: rgba(107, 123, 255, .16);
-    --color-accent-ring: rgba(130, 144, 255, .45);
-
-    --year-1: #6b7bff;  --year-1-strong: #aab3ff;  --year-1-soft: rgba(107, 123, 255, .16);
-    --year-2: #a78bfa;  --year-2-strong: #c9b6ff;  --year-2-soft: rgba(167, 139, 250, .16);
-    --year-3: #2fc595;  --year-3-strong: #7ee0bd;  --year-3-soft: rgba(47, 197, 149, .15);
-
-    --color-bg: #0d1020;
-    --color-surface: #161a2e;
-    --color-surface-muted: #1f2440;
-    --color-ink: #f2f4ff;
-    --color-text: #cfd4ea;
-    --color-muted: #9aa1c0;
-    --color-line: #262c4a;
-    --color-line-strong: #343b60;
-    --color-on-accent: #0b0e1c;
-
-    --color-success: #4ad39b;
-    --color-success-soft: rgba(74, 211, 155, .14);
-    --color-danger: #ff7b8e;
-    --color-danger-soft: rgba(255, 123, 142, .14);
-    --color-warning: #ffcf66;
-    --color-warning-soft: rgba(255, 207, 102, .14);
-
-    --glow-1: rgba(107, 123, 255, .30);
-    --glow-2: rgba(167, 139, 250, .22);
-    --glow-3: rgba(47, 197, 149, .16);
-
-    --shadow-sm: 0 1px 2px rgba(0, 0, 0, .3);
-    --shadow-md: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px -10px rgba(0, 0, 0, .6);
-    --shadow-lg: 0 2px 4px rgba(0, 0, 0, .3), 0 20px 48px -18px rgba(0, 0, 0, .7);
-  }
-}
 
 @media (prefers-reduced-motion: reduce) {
   :root {

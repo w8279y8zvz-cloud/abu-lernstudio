@@ -30,7 +30,7 @@
       "<h3>" + esc(w.t.titel) + "</h3>" +
       '<div class="tile-progress"><span>' + esc(w.lj.titel) + " · " + p.done + " von " + p.total + " Lernzielen abgeschlossen</span>" +
       '<div class="bar" data-p="' + p.pct + '"><span></span></div></div>' +
-      '<span class="btn btn--primary">Weiterüben' + ABU.icon("arrow-right", "icon--arrow") + "</span></a>";
+      '<span class="btn btn--primary">Weiter im ' + w.lj.nr + '. Lehrjahr' + ABU.icon("arrow-right", "icon--arrow") + "</span></a>";
   }
 
   function yearTile(lj, i) {
@@ -48,11 +48,15 @@
     var foot = any && done
       ?'<div class="tile-progress"><span>Ihr Fortschritt · ' + pct + ' %</span><div class="bar" data-p="' + pct + '"><span></span></div></div>'
       : "";
-    return '<a class="card lift year-tile reveal year-' + lj.nr + '" style="--i:' + i + '" href="lernstudio/' + esc(lj.id) + '/">' +
+    var open = live
+      ? '<a class="card lift year-tile reveal year-' + lj.nr + '" style="--i:' + i + '" href="lernstudio/' + esc(lj.id) + '/">'
+      : '<div class="card year-tile year-tile--soon reveal year-' + lj.nr + '" style="--i:' + i + '" aria-disabled="true">';
+    return open +
       '<div class="year-tile__top"><span class="year-badge" aria-hidden="true">' + lj.nr + "</span>" +
       "<div><h3>" + esc(lj.titel) + '</h3><span class="year-tile__rlp">' + esc((ABU.RLP && ABU.RLP[lj.rlp]) || "") + "</span></div></div>" +
       '<ul class="theme-list">' + rows + "</ul>" + foot +
-      '<span class="year-tile__cta">' + (live ? "Themen ansehen" : "Themen folgen") + ABU.icon("arrow-right") + "</span></a>";
+      (live ? '<span class="year-tile__cta">Themen ansehen' + ABU.icon("arrow-right") + "</span></a>"
+            : '<span class="year-tile__cta">In Vorbereitung</span></div>');
   }
   /* Lokaler Stand der Module (nur lesen, nur auf diesem Gerät) */
   function toolStand(m) {
