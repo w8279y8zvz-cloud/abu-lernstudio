@@ -28,13 +28,13 @@
     <a class="ls-back" href="../"><span data-icon="arrow-left"></span>Startseite</a>
     <span class="eyebrow"><span data-icon="arrow-left-right" data-icon-class="icon--sm"></span>Gerät wechseln</span>
     <h1>Lernstand mitnehmen</h1>
-    <p class="ls-lead">Sie üben am Handy und später am Computer weiter? Oder umgekehrt? Nehmen Sie Ihren Lernstand mit einem Code mit. Es gibt kein Konto und keinen Server: Der Code kommt nur dorthin, wohin Sie ihn selbst schicken.</p>
+    <p class="ls-lead">Sie üben am Handy und später am Computer weiter? Oder umgekehrt? Mit einem Code nehmen Sie Ihren Lernstand mit. Es gibt kein Konto und keinen Server: Der Code kommt nur dorthin, wohin Sie ihn selbst schicken.</p>
   </div>
 
   <ol class="ls-steps reveal" style="--i:1">
-    <li><b>1</b><span>Auf dem Gerät, auf dem Sie geübt haben: Code <strong>teilen, kopieren oder speichern</strong>.</span></li>
-    <li><b>2</b><span>Code zum anderen Gerät bringen, zum Beispiel per AirDrop, Notiz oder E-Mail an sich selbst.</span></li>
-    <li><b>3</b><span>Auf dem anderen Gerät diese Seite öffnen und den Code <strong>übernehmen</strong>.</span></li>
+    <li><b>1</b><span>Auf dem Gerät, auf dem Sie geübt haben: <strong>Code kopieren</strong>.</span></li>
+    <li><b>2</b><span>Den Code an sich selbst schicken, zum Beispiel per E-Mail oder in einer Notiz.</span></li>
+    <li><b>3</b><span>Auf dem anderen Gerät diese Seite öffnen, den Code <strong>einfügen</strong> und übernehmen.</span></li>
   </ol>
 
   <div class="ls-grid">
@@ -48,16 +48,14 @@
       </div>
       <div id="export-inhalt" aria-live="polite"></div>
       <div class="ls-actions" id="export-aktionen" hidden>
-        <button type="button" class="btn btn--primary" id="btn-teilen" hidden><span data-icon="share"></span>Teilen</button>
-        <button type="button" class="btn btn--ghost" id="btn-kopieren"><span data-icon="copy"></span>Code kopieren</button>
-        <button type="button" class="btn btn--ghost" id="btn-datei"><span data-icon="download"></span>Als Datei speichern</button>
+        <button type="button" class="btn btn--primary" id="btn-kopieren"><span data-icon="copy"></span>Code kopieren</button>
       </div>
       <p class="ls-meldung" id="export-meldung" role="status" hidden></p>
       <details class="ls-details" id="export-details" hidden>
         <summary>Code anzeigen</summary>
         <textarea id="export-code" rows="5" readonly aria-label="Ihr Lernstand-Code"></textarea>
       </details>
-      <p class="ls-tipp"><span data-icon="lightbulb" data-icon-class="icon--sm"></span>Tipp: Speichern Sie die Datei auch als Sicherung, etwa vor den Ferien. Safari auf dem iPhone kann gespeicherte Daten löschen, wenn Sie eine Seite längere Zeit nicht öffnen.</p>
+      <p class="ls-tipp"><span data-icon="lightbulb" data-icon-class="icon--sm"></span>Tipp: Legen Sie den Code zur Sicherheit auch in einer Notiz ab, etwa vor den Ferien. Safari auf dem iPhone kann gespeicherte Daten löschen, wenn Sie eine Seite längere Zeit nicht öffnen.</p>
     </section>
 
     <section class="card ls-card reveal" style="--i:3" aria-labelledby="import-titel">
@@ -65,14 +63,13 @@
         <span class="ls-card__icon" data-icon="download"></span>
         <div>
           <h2 id="import-titel">Auf diesem Gerät übernehmen</h2>
-          <p class="ls-muted">Fügen Sie den Code ein oder wählen Sie die gespeicherte Datei.</p>
+          <p class="ls-muted">Fügen Sie den Code ein, den Sie kopiert haben.</p>
         </div>
       </div>
       <label class="ls-label" for="import-code">Code</label>
       <textarea id="import-code" rows="4" placeholder="ABU-LERNSTAND-…" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
       <div class="ls-actions">
         <button type="button" class="btn btn--primary" id="btn-pruefen"><span data-icon="search"></span>Code prüfen</button>
-        <label class="btn btn--ghost ls-file"><span data-icon="archive"></span>Datei wählen<input type="file" id="import-datei" accept=".txt,text/plain"></label>
       </div>
       <div id="import-ergebnis" aria-live="polite"></div>
       <div id="rueckgaengig"></div>
