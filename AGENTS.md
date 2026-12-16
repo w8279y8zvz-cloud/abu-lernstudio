@@ -135,6 +135,9 @@ voneinander unabhängig; gemeinsam sind nur `assets/`.
 - [ ] Lernstudio: Pseudonym, Aufgabe lösen, Rückkehr, Fortschritt bleibt erhalten.
 - [ ] Texte: Sie-Form, Schweizer Schreibweise, keine personenbezogenen Daten.
 - [ ] Keine externen Ressourcen eingebunden.
+- [ ] Bei geänderten CSS- oder JS-Dateien: Versionsnummer `?v=JJJJMMTT` in **allen** HTML-Seiten auf das
+      heutige Datum setzen (alle Vorkommen ersetzen). Sonst zeigen Browser bis zu 10 Minuten lang die alte
+      Fassung (GitHub Pages: `Cache-Control: max-age=600`). Neue Verweise immer mit `?v=` einbinden.
 - [ ] **Veröffentlichung auf `main` (GitHub Pages) nur nach Freigabe durch die Lehrperson.**
 
 ## 9. Arbeitsweise für Agenten
