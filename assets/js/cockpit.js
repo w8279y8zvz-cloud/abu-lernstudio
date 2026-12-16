@@ -105,7 +105,7 @@
     }
 
     var tools = document.getElementById("tool-grid");
-    if (tools) tools.innerHTML = ABU.MODULES.filter(function (m) { return m.status === "live"; }).map(toolCard).join("");
+    if (tools) tools.innerHTML = ABU.MODULES.filter(function (m) { return m.status === "live" && !m.hidden; }).map(toolCard).join("");
 
     var grid = document.getElementById("module-grid");
     if (grid) grid.innerHTML = ABU.MODULES.filter(function (m) { return m.status !== "live"; }).map(moduleCard).join("");

@@ -14,6 +14,7 @@
      href      relativer Pfad (nur bei "live")
      resumeHref direkter Pfad, wenn ein lokaler Lernstand gefunden wird (optional)
      meta      kurze Zusatzinfo auf der Karte (optional)
+     hidden    true = keine Karte auf der Startseite, Modul bleibt erreichbar (optional)
    ===================================================================== */
 (function (ABU) {
   "use strict";
@@ -41,7 +42,8 @@
       skills: ["Fachbegriffe erklären", "Begriffe unterscheiden"],
       status: "live",
       href: "begriffe/",
-      meta: "Glossar und Karteikarten"
+      meta: "Glossar und Karteikarten",
+      hidden: true   /* keine Karte auf der Startseite: erreichbar über die Lernziele im Lernstudio */
     },
     {
       id: "rechtslabor",
