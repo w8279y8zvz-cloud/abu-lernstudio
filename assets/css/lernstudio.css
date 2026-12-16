@@ -88,7 +88,7 @@ a.tile:hover .tile__cta .icon { transform: translateX(2px); }
 .empty p { color: var(--color-muted); }
 
 /* ---- Themenansicht: Lernziele eines Themas ---- */
-.theme-view { display: grid; gap: var(--space-6); margin-bottom: var(--space-16); max-width: var(--container-narrow); }
+.theme-view { display: grid; gap: var(--space-6); margin-bottom: var(--space-16); }
 .theme-view__start { justify-self: start; }
 @media (max-width: 599px) { .theme-view__start { justify-self: stretch; } }
 .theme-view__progress .tile__progress { max-width: none; font-size: var(--text-sm); color: var(--color-muted); }
@@ -121,3 +121,18 @@ a.tile:hover .tile__cta .icon { transform: translateX(2px); }
 .goal__status.is-done { color: var(--year-strong, var(--color-accent-strong)); }
 .goal__status .icon { width: 14px; height: 14px; stroke-width: 2.5; }
 .goal > .icon { width: 18px; height: 18px; color: var(--color-muted); }
+
+/* ---- Themenansicht: Lernziel-Karten (Üben und/oder Begriffe) ---- */
+.goal-grid { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-4); grid-template-columns: 1fr; }
+@media (min-width: 720px) { .goal-grid { grid-template-columns: 1fr 1fr; gap: var(--space-5); } }
+.goal-card { display: flex; flex-direction: column; gap: var(--space-3); padding: var(--space-6); margin: 0; }
+.goal-card__head { display: flex; flex-direction: column; gap: var(--space-1); }
+.goal-card__id { font-size: var(--text-sm); font-weight: var(--weight-semibold); color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.goal-card h3 { font-size: var(--text-xl); line-height: var(--leading-snug); }
+.goal-card__status { display: flex; align-items: center; gap: 4px; font-size: var(--text-sm); color: var(--color-muted); }
+.goal-card__status.is-started { color: var(--year-strong, var(--color-accent-strong)); font-weight: var(--weight-semibold); }
+.goal-card__status.is-done { color: var(--color-success); font-weight: var(--weight-semibold); }
+.goal-card__status .icon { width: 14px; height: 14px; stroke-width: 2.5; }
+.goal-card__main { margin-top: auto; justify-content: center; width: 100%; }
+.goal-card__terms { min-height: 44px; display: inline-flex; align-items: center; font-weight: var(--weight-semibold); color: var(--color-accent-strong); }
+.goal-card__terms:hover { text-decoration: underline; }
