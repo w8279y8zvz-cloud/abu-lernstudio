@@ -1,6 +1,6 @@
-# Prüfliste Begriffe & Karteikarten – Kaufen und Finanzieren (2. Lehrjahr, G8–G12)
+# Prüfliste Begriffe & Karteikarten – Kaufen und Finanzieren (2. Lehrjahr, G1–G6, G8–G12)
 
-Datei: `begriffe/daten/kaufen-und-finanzieren.json` · 18 Begriffe · Stand 2026-12.
+Datei: `begriffe/daten/kaufen-und-finanzieren.json` · 37 Begriffe (G1–G6: 19, G8–G12: 18) · Stand 2026-12.
 Die Begriffsliste pro Lernziel stammt von der Lehrperson (G8 Budget · G9 Betreibung auf Konkurs,
 Betreibung auf Pfändung · G10 Betreibungsbegehren, Zahlungsbefehl, Rechtsvorschlag, Pfändung,
 Existenzminimum, Schuldschein · G11 Preisbildung, Angebot, Nachfrage, Inflation, Deflation,
@@ -44,3 +44,29 @@ Fedlex-Abfrage** gemacht.
 - Stimmen die Begriffe mit Ihrer Liste überein, und passen die Erklärungen zu Ihrem Unterricht?
 - «Budget» ist der einzige Begriff in G8 (so geliefert). Sollen für G8 weitere Begriffe folgen,
   zum Beispiel Schulden, Leasing, Kleinkredit?
+
+## Ergänzung G1–G6 (16.12.2026)
+
+Begriffsliste von der Lehrperson: G1 Art. 1 OR · G2 mündliche und schriftliche Offerte, Auslage, unbestellte
+Ware · G3 AGB, AVB · G4 Barkauf, Kreditkauf, Leasingvertrag, Internetkauf · G5 Zahlungsverzug,
+Lieferungsverzug, mangelhafte Lieferung, Wandelung, Minderung, Ersatzlieferung · G6 Konsumkredit, Kredit.
+«OR Art. 1» ist als Begriff «Vertragsabschluss (Art. 1 OR)» umgesetzt. Rechtsaussagen entsprechen den am
+16.12.2026 auf Fedlex geprüften Artikeln (Prüfliste `kaufen-und-finanzieren.md`, Abschnitt G1–G6).
+
+| Begriff | Aussage | Artikel | Ergebnis |
+|---|---|---|---|
+| kf-g1-vertragsabschluss | Übereinstimmende gegenseitige Willensäusserung, ausdrücklich oder stillschweigend | Art. 1 OR | Bestätigt |
+| kf-g2-offerte-muendlich | Ohne Frist unter Anwesenden (auch Telefon) nur bei sofortiger Annahme | Art. 4 OR | Bestätigt |
+| kf-g2-offerte-schriftlich | Mit Frist bis Ablauf gebunden; ohne Frist bis Antwort zu erwarten; Eingang massgebend | Art. 3, 5 OR | Bestätigt |
+| kf-g2-auslage | Auslage mit Preis in der Regel Antrag; Prospekte an sich nicht | Art. 7 Abs. 2, 3 OR | Bestätigt |
+| kf-g2-unbestellte-ware | Kein Antrag, weder zurücksenden noch aufbewahren; bei Irrtum benachrichtigen | Art. 6a OR | Bestätigt |
+| kf-g3-agb | Einbezug nur bei Hinweis vor Abschluss | – (Rechtsprechung, Lerntext) | Vereinfachung, kein Artikel |
+| kf-g4-internetkauf | Kein allgemeines gesetzliches Rückgaberecht | – (Lerntext) | Bestätigt (kein solcher Artikel im OR) |
+| kf-g5-zahlungsverzug | Verzug durch Mahnung bzw. am Verfalltag; Verzugszins 5 % pro Jahr | Art. 102, 104 OR | Bestätigt |
+| kf-g5-lieferungsverzug | Nachfrist; danach Verzicht mit Rücktritt oder Schadenersatz | Art. 107 OR | Bestätigt |
+| kf-g5-mangelhafte-lieferung | Prüfen, sofort melden; sonst genehmigt; versteckte Mängel sofort nach Entdeckung | Art. 201 OR | Bestätigt |
+| kf-g5-wandelung / -minderung | Kauf rückgängig bzw. Ersatz des Minderwerts | Art. 205 OR | Bestätigt |
+| kf-g5-ersatzlieferung | Bei vertretbaren Sachen | Art. 206 OR | Bestätigt |
+| kf-g6-konsumkredit | Darlehen, Leasing, Karten mit Kreditoption; Ausnahmen < 500 / > 80’000 Fr., ≤ 3 Monate; Widerruf 14 Tage; Kreditfähigkeitsprüfung | Art. 1, 7, 16, 28 KKG | Bestätigt |
+
+Bewusst weggelassen: konkrete Höchstzinssätze (ändern sich mit dem Referenzzins).

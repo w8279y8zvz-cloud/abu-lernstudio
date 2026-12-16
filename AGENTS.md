@@ -108,7 +108,7 @@ Jede neue oder geänderte Aufgabe wird mit der Checkliste in `.claude/rules/aufg
 │   │   └── geld-und-wirtschaft/index.html   Übungs-App (bestehendes Lernstudio)
 │   ├── lehrjahr-2/
 │   │   ├── index.html
-│   │   └── kaufen-und-finanzieren/index.html   Übungs-App G8–G12
+│   │   └── kaufen-und-finanzieren/index.html   Übungs-App G1–G6, G8–G12
 │   └── lehrjahr-3/
 │       ├── index.html
 │       └── steuern-und-solidaritaet/index.html   Übungs-App G1–G11
