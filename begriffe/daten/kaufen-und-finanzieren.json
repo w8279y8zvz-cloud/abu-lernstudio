@@ -4,6 +4,272 @@
   "stand": "2026-12",
   "lernziele": [
     {
+      "id": "G1",
+      "titel": "Lernende können die Bedingungen für eine gültige Vertragsentstehung erklären.",
+      "begriffe": [
+        {
+          "id": "kf-g1-vertragsabschluss",
+          "begriff": "Vertragsabschluss (Art. 1 OR)",
+          "erklaerung": "Ein Vertrag kommt zustande, wenn die Parteien ihren übereinstimmenden Willen gegenseitig äussern. Das geschieht meist durch Antrag (Offerte) und Annahme, ausdrücklich oder stillschweigend.",
+          "beispiel": "Ihr Kollege bietet Ihnen sein Velo für 300 Franken an, und Sie sagen: «Abgemacht.» Damit ist der Kaufvertrag zustande gekommen, auch ohne Unterschrift.",
+          "situation": "Sie legen im Laden eine Flasche Wasser aufs Band und bezahlen, ohne ein Wort zu sagen. Welche Gesetzesbestimmung erklärt, warum trotzdem ein Vertrag entstanden ist?",
+          "abgrenzung": "Der Vertrag entsteht mit der Einigung. Übergabe und Bezahlung sind erst die Erfüllung der Pflichten aus dem Vertrag.",
+          "verwandt": [
+            "kf-g2-offerte-muendlich",
+            "kf-g2-offerte-schriftlich"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G2",
+      "titel": "Lernende können die Verbindlichkeit von Offerten unterscheiden.",
+      "begriffe": [
+        {
+          "id": "kf-g2-offerte-muendlich",
+          "begriff": "Mündliche Offerte",
+          "erklaerung": "Ein Angebot, das im Gespräch oder am Telefon gemacht wird. Wird keine Frist genannt, muss es sofort angenommen werden, sonst ist die anbietende Person nicht mehr gebunden.",
+          "beispiel": "Im Velogeschäft sagt der Verkäufer: «Den Helm gebe ich Ihnen für 60 Franken.» Sie antworten: «Ich überlege es mir bis morgen.» Morgen gilt das Angebot nicht mehr automatisch.",
+          "situation": "Ein Garagist macht Ihnen am Telefon ein Angebot für einen Service, ohne eine Frist zu nennen. Sie möchten am nächsten Tag zusagen. Um welche Art Angebot handelt es sich, und warum ist er dann nicht mehr gebunden?",
+          "abgrenzung": "Bei einer schriftlichen Offerte ohne Frist hat man mehr Zeit: Sie gilt, bis eine Antwort normalerweise zu erwarten ist.",
+          "verwandt": [
+            "kf-g2-offerte-schriftlich",
+            "kf-g1-vertragsabschluss"
+          ]
+        },
+        {
+          "id": "kf-g2-offerte-schriftlich",
+          "begriff": "Schriftliche Offerte",
+          "erklaerung": "Ein Angebot per Brief oder E-Mail. Mit Annahmefrist ist die anbietende Person bis zum Ablauf gebunden. Ohne Frist gilt sie so lange, bis eine Antwort unter gewöhnlichen Umständen zu erwarten ist.",
+          "beispiel": "Ein Fahrlehrer schickt Ihnen per E-Mail ein Angebot für zehn Lektionen, «gültig bis 31. März». Bis dahin muss er Ihnen diesen Preis gewähren, wenn Sie annehmen.",
+          "situation": "Ein Handyshop schickt Ihnen per E-Mail ein Angebot, «gültig bis Ende Monat». Zwei Tage später will der Shop den Preis erhöhen. Welche Art Angebot haben Sie erhalten, und wie lange gilt es?",
+          "abgrenzung": "Massgebend ist, wann Ihre Annahme beim Anbieter eintrifft, nicht wann Sie sie abschicken. Ein Prospekt ist dagegen grundsätzlich gar keine Offerte.",
+          "verwandt": [
+            "kf-g2-offerte-muendlich",
+            "kf-g2-auslage"
+          ]
+        },
+        {
+          "id": "kf-g2-auslage",
+          "begriff": "Auslage",
+          "erklaerung": "Ware, die im Geschäft mit Preis angeschrieben ist. Sie gilt in der Regel als verbindliches Angebot zu diesem Preis.",
+          "beispiel": "Im Kleiderladen hängt eine Jacke mit dem Preisschild 89 Franken. Sie dürfen davon ausgehen, dass Sie die Jacke zu diesem Preis kaufen können.",
+          "situation": "Im Sportgeschäft stehen Laufschuhe im Regal, angeschrieben mit 119 Franken. Im Prospekt waren sie mit 89 Franken abgebildet. Was ist rechtlich das verbindliche Angebot?",
+          "abgrenzung": "Prospekte, Kataloge und Werbeanzeigen sind in der Regel keine verbindlichen Offerten. Die Darstellung im Onlineshop ist häufig erst eine Einladung, selbst zu bestellen.",
+          "verwandt": [
+            "kf-g2-offerte-schriftlich",
+            "kf-g2-unbestellte-ware"
+          ]
+        },
+        {
+          "id": "kf-g2-unbestellte-ware",
+          "begriff": "Unbestellte Ware",
+          "erklaerung": "Ware, die Sie erhalten, ohne sie bestellt zu haben. Die Zusendung ist kein Angebot: Sie müssen die Ware weder bezahlen noch zurückschicken oder aufbewahren.",
+          "beispiel": "Sie erhalten per Post ein Buch mit Rechnung, das Sie nie bestellt haben. Sie müssen nichts tun, auch nicht auf eine Mahnung reagieren.",
+          "situation": "Ein Verlag schickt Ihnen ohne Bestellung eine Zeitschrift und schreibt: «Wenn Sie sie nicht innert 10 Tagen zurücksenden, gilt das Abo als abgeschlossen.» Wie heisst diese Ware, und was müssen Sie tun?",
+          "abgrenzung": "Wurde die Ware offensichtlich irrtümlich zu Ihnen geschickt, zum Beispiel mit dem Namen einer anderen Person, müssen Sie den Absender benachrichtigen.",
+          "verwandt": [
+            "kf-g2-auslage",
+            "kf-g1-vertragsabschluss"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G3",
+      "titel": "Lernende kennen die Bedeutung von AGB / AVB und Beispiele dafür.",
+      "begriffe": [
+        {
+          "id": "kf-g3-agb",
+          "begriff": "AGB (Allgemeine Geschäftsbedingungen)",
+          "erklaerung": "Vorformulierte Vertragsbedingungen, die ein Unternehmen für viele gleichartige Verträge verwendet. Sie regeln zum Beispiel Zahlung, Lieferung, Rückgabe, Vertragsdauer und Kündigung.",
+          "beispiel": "Beim Abschluss eines Handyabos setzen Sie ein Häkchen bei den Vertragsbedingungen. Dort steht, dass sich das Abo automatisch um zwölf Monate verlängert, wenn Sie nicht rechtzeitig kündigen.",
+          "situation": "Vor der Bestellung in einem Onlineshop müssen Sie bestätigen, dass Sie die Bedingungen zu Lieferung, Rückgabe und Zahlung akzeptieren. Wie heissen diese Bedingungen?",
+          "abgrenzung": "AGB gelten nur, wenn Sie vor dem Vertragsabschluss darauf hingewiesen wurden und sie lesen konnten. Bei Versicherungen spricht man meist von AVB.",
+          "verwandt": [
+            "kf-g3-avb",
+            "kf-g4-internetkauf"
+          ]
+        },
+        {
+          "id": "kf-g3-avb",
+          "begriff": "AVB (Allgemeine Vertragsbedingungen)",
+          "erklaerung": "Vorformulierte Bedingungen, vor allem bei Versicherungen. Sie regeln, welche Schäden versichert sind, welche Leistungen die Versicherung übernimmt, welche Ausschlüsse gelten und wie hoch der Selbstbehalt ist.",
+          "beispiel": "Ihr Velo wird aus dem Keller gestohlen. In den Bedingungen Ihrer Hausratversicherung lesen Sie nach, ob der Diebstahl gedeckt ist und wie viel Sie selbst bezahlen.",
+          "situation": "Sie vergleichen zwei Haftpflichtversicherungen mit derselben Prämie. In welchen Unterlagen finden Sie, welche Schäden gedeckt sind und welcher Selbstbehalt gilt?",
+          "abgrenzung": "AVB und AGB haben denselben Zweck. Der Begriff AVB wird vor allem bei Versicherungen verwendet, AGB bei Waren und Dienstleistungen.",
+          "verwandt": [
+            "kf-g3-agb"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G4",
+      "titel": "Lernende können Kaufvertragsarten erklären.",
+      "begriffe": [
+        {
+          "id": "kf-g4-barkauf",
+          "begriff": "Barkauf",
+          "erklaerung": "Ware und Kaufpreis werden unmittelbar ausgetauscht. Es muss nicht zwingend Bargeld sein; auch die sofortige Zahlung mit der Debitkarte zählt.",
+          "beispiel": "Sie kaufen am Bahnhofkiosk ein Sandwich und bezahlen mit der Debitkarte. Ware und Geld wechseln sofort den Besitzer.",
+          "situation": "Sie kaufen im Supermarkt ein Shampoo und bezahlen an der Kasse sofort mit der Karte. Um welche Kaufvertragsart handelt es sich?",
+          "abgrenzung": "Beim Kreditkauf erhalten Sie die Ware zuerst und bezahlen später oder in Raten.",
+          "verwandt": [
+            "kf-g4-kreditkauf",
+            "kf-g4-internetkauf"
+          ]
+        },
+        {
+          "id": "kf-g4-kreditkauf",
+          "begriff": "Kreditkauf",
+          "erklaerung": "Sie erhalten die Ware, bevor Sie den ganzen Preis bezahlt haben, zum Beispiel auf Rechnung oder in Raten. Durch Zinsen und Gebühren kann es teurer werden als ein Barkauf.",
+          "beispiel": "Sie kaufen einen Laptop für 1’200 Franken und bezahlen ihn in zwölf Monatsraten. Am Schluss haben Sie wegen der Finanzierungskosten mehr bezahlt als bar.",
+          "situation": "Sie bestellen eine Spielkonsole und bezahlen sie in 24 Monatsraten. Die Konsole steht schon bei Ihnen zu Hause. Um welche Kaufvertragsart handelt es sich?",
+          "abgrenzung": "Beim Leasing gehört Ihnen die Sache nicht; Sie dürfen sie nur nutzen. Beim Kreditkauf wird die Sache gekauft.",
+          "verwandt": [
+            "kf-g4-leasing",
+            "kf-g4-barkauf",
+            "kf-g6-konsumkredit"
+          ]
+        },
+        {
+          "id": "kf-g4-leasing",
+          "begriff": "Leasingvertrag",
+          "erklaerung": "Eine Sache wird Ihnen für eine bestimmte Dauer gegen regelmässige Raten zur Nutzung überlassen. Sie bleibt grundsätzlich im Eigentum des Leasinggebers und wird am Ende meist zurückgegeben.",
+          "beispiel": "Sie fahren vier Jahre lang ein Auto und bezahlen jeden Monat eine Rate. Dazu kommen Versicherung und Service. Danach geben Sie das Auto zurück.",
+          "situation": "Ihre Kollegin bezahlt jeden Monat 290 Franken für ein neues Auto. Nach 48 Monaten muss sie es zurückgeben, und es hat ihr nie gehört. Welchen Vertrag hat sie abgeschlossen?",
+          "abgrenzung": "Beim Kreditkauf zahlen Sie ebenfalls in Raten, die Sache wird aber gekauft. Beim Leasing gehört sie Ihnen nicht automatisch.",
+          "verwandt": [
+            "kf-g4-kreditkauf",
+            "kf-g6-konsumkredit"
+          ]
+        },
+        {
+          "id": "kf-g4-internetkauf",
+          "begriff": "Internetkauf",
+          "erklaerung": "Ein Kaufvertrag, der über einen Onlineshop abgeschlossen wird. Es gilt das schweizerische Kaufvertragsrecht. Ein allgemeines gesetzliches Rückgaberecht von 14 Tagen gibt es nicht.",
+          "beispiel": "Sie bestellen online Kopfhörer. Gefallen sie Ihnen nicht, können Sie sie nur zurückgeben, wenn der Shop das in seinen Bedingungen anbietet.",
+          "situation": "Sie bestellen in einem Schweizer Onlineshop Turnschuhe und bezahlen mit Kreditkarte. Um welche Kaufvertragsart handelt es sich nach dem Ort des Abschlusses?",
+          "abgrenzung": "Ob Sie sofort oder später bezahlen, ist eine andere Frage: Ein Internetkauf auf Rechnung ist zugleich ein Kreditkauf.",
+          "verwandt": [
+            "kf-g4-barkauf",
+            "kf-g3-agb"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G5",
+      "titel": "Lernende kennen Störungen beim Kaufvertrag und können Reaktionsmöglichkeiten beschreiben.",
+      "begriffe": [
+        {
+          "id": "kf-g5-zahlungsverzug",
+          "begriff": "Zahlungsverzug",
+          "erklaerung": "Der Käufer bezahlt den Kaufpreis nicht rechtzeitig. Meist braucht es dafür eine Mahnung; bei einem vereinbarten Zahlungstag tritt der Verzug ohne Mahnung ein. Der gesetzliche Verzugszins beträgt 5 Prozent pro Jahr.",
+          "beispiel": "Sie bestellen einen Laptop auf Rechnung und bezahlen auch nach der Mahnung nicht. Der Händler darf nun Verzugszins verlangen und die Zahlung einfordern.",
+          "situation": "Ein Velohändler hat Ihnen ein Velo auf Rechnung verkauft. Die Zahlungsfrist ist abgelaufen, und Sie haben trotz Mahnung nicht bezahlt. Welche Störung liegt vor?",
+          "abgrenzung": "Beim Lieferungsverzug ist der Verkäufer zu spät, beim Zahlungsverzug der Käufer.",
+          "verwandt": [
+            "kf-g5-lieferungsverzug",
+            "kf-g10-betreibungsbegehren"
+          ]
+        },
+        {
+          "id": "kf-g5-lieferungsverzug",
+          "begriff": "Lieferungsverzug",
+          "erklaerung": "Der Verkäufer liefert die Ware nicht zum vereinbarten Zeitpunkt. Der Käufer kann ihn mahnen und eine angemessene Nachfrist setzen. Verstreicht sie, kann er auf die Lieferung verzichten und vom Vertrag zurücktreten oder Schadenersatz verlangen.",
+          "beispiel": "Ihr neues Sofa hätte vor drei Wochen kommen sollen. Sie mahnen das Möbelhaus und geben ihm noch zwei Wochen Zeit.",
+          "situation": "Sie haben einen Schreibtisch bestellt, Lieferung am 1. März. Es ist der 20. März, und nichts ist gekommen. Welche Störung liegt vor?",
+          "abgrenzung": "Bei einer mangelhaften Lieferung kommt die Ware zwar, hat aber einen Fehler.",
+          "verwandt": [
+            "kf-g5-zahlungsverzug",
+            "kf-g5-mangelhafte-lieferung"
+          ]
+        },
+        {
+          "id": "kf-g5-mangelhafte-lieferung",
+          "begriff": "Mangelhafte Lieferung",
+          "erklaerung": "Die gelieferte Ware hat einen Fehler oder nicht die vereinbarten Eigenschaften. Der Käufer muss die Ware prüfen und Mängel sofort melden, versteckte Mängel sofort nach ihrer Entdeckung.",
+          "beispiel": "Ihr neues Handy kommt pünktlich, aber die Kamera funktioniert nicht. Sie melden das dem Händler sofort.",
+          "situation": "Beim Auspacken des neuen Laptops sehen Sie einen Riss im Bildschirm. Welche Störung des Kaufvertrags liegt vor, und was müssen Sie sofort tun?",
+          "abgrenzung": "Wer einen sichtbaren Fehler nicht sofort meldet, verliert seine Rechte für diesen Mangel; die Ware gilt dann als genehmigt.",
+          "verwandt": [
+            "kf-g5-wandelung",
+            "kf-g5-minderung",
+            "kf-g5-ersatzlieferung"
+          ]
+        },
+        {
+          "id": "kf-g5-wandelung",
+          "begriff": "Wandelung",
+          "erklaerung": "Ein Recht bei mangelhafter Lieferung: Der Kauf wird rückgängig gemacht. Die Ware geht zurück, und der Kaufpreis wird grundsätzlich zurückbezahlt.",
+          "beispiel": "Ihr neues Sofa hat einen grossen Riss im Stoff. Sie geben es zurück und erhalten Ihr Geld wieder.",
+          "situation": "Die gekaufte Kaffeemaschine leckt. Sie wollen sie nicht mehr, sondern Ihr Geld zurück. Welches Recht machen Sie geltend?",
+          "abgrenzung": "Bei der Minderung behalten Sie die Ware und erhalten einen Teil des Preises zurück.",
+          "verwandt": [
+            "kf-g5-minderung",
+            "kf-g5-ersatzlieferung"
+          ]
+        },
+        {
+          "id": "kf-g5-minderung",
+          "begriff": "Minderung",
+          "erklaerung": "Ein Recht bei mangelhafter Lieferung: Sie behalten die Ware und erhalten eine angemessene Reduktion des Kaufpreises.",
+          "beispiel": "Ihr neuer Tisch hat einen kleinen Kratzer. Sie behalten ihn und erhalten 50 Franken zurück.",
+          "situation": "Die neue Jacke hat eine kleine Verfärbung am Ärmel. Sie wollen sie trotzdem behalten, aber weniger dafür bezahlen. Welches Recht machen Sie geltend?",
+          "abgrenzung": "Bei der Wandelung geben Sie die Ware zurück; bei der Ersatzlieferung erhalten Sie eine neue.",
+          "verwandt": [
+            "kf-g5-wandelung",
+            "kf-g5-ersatzlieferung"
+          ]
+        },
+        {
+          "id": "kf-g5-ersatzlieferung",
+          "begriff": "Ersatzlieferung",
+          "erklaerung": "Ein Recht bei mangelhafter Lieferung von vertretbaren Sachen, zum Beispiel Serienware: Die mangelhafte Ware wird durch eine gleichartige, mängelfreie ersetzt.",
+          "beispiel": "Ihre neuen Kopfhörer eines bekannten Modells rauschen. Sie erhalten vom Händler ein neues Paar desselben Modells.",
+          "situation": "Ihr neues Smartphone aus der Serienproduktion hat einen defekten Lautsprecher. Sie wollen weder Geld zurück noch einen Rabatt, sondern ein einwandfreies Gerät desselben Modells. Welches Recht machen Sie geltend?",
+          "abgrenzung": "Bei einem Einzelstück, zum Beispiel einem Gemälde, ist das nicht möglich. Eine Reparatur ist kein allgemeines gesetzliches Recht; sie kann aber im Vertrag oder in einer Garantie vorgesehen sein.",
+          "verwandt": [
+            "kf-g5-wandelung",
+            "kf-g5-minderung"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G6",
+      "titel": "Lernende verstehen Anwendungsbereiche und wichtige Bestimmungen des Konsumkreditgesetzes.",
+      "begriffe": [
+        {
+          "id": "kf-g6-kredit",
+          "begriff": "Kredit",
+          "erklaerung": "Sie erhalten Geld oder einen Zahlungsaufschub und müssen den Betrag später zurückzahlen. Dafür fallen oft Zinsen und weitere Kosten an.",
+          "beispiel": "Die Bank leiht Ihnen 5’000 Franken. Sie zahlen in Raten zurück und am Ende mehr als 5’000 Franken, weil Zinsen dazukommen.",
+          "situation": "Ihr Kollege erhält von einer Bank 3’000 Franken und zahlt sie in zwei Jahren mit Zinsen zurück. Wie nennt man ein solches Geschäft allgemein?",
+          "abgrenzung": "«Kredit» ist der Oberbegriff. Ein Konsumkredit ist ein Kredit an eine Privatperson für private Zwecke, für den das Konsumkreditgesetz gilt.",
+          "verwandt": [
+            "kf-g6-konsumkredit",
+            "kf-g4-kreditkauf"
+          ]
+        },
+        {
+          "id": "kf-g6-konsumkredit",
+          "begriff": "Konsumkredit",
+          "erklaerung": "Ein Kredit an eine Privatperson für private Ausgaben, zum Beispiel ein Darlehen, ein Leasing oder eine Kreditkarte mit Ratenzahlung. Das Konsumkreditgesetz (KKG) schützt die Kreditnehmenden, etwa mit Kreditfähigkeitsprüfung, Höchstzins und Widerrufsrecht von 14 Tagen.",
+          "beispiel": "Sie nehmen für Möbel einen Kredit von 8’000 Franken auf. Die Bank muss vorher prüfen, ob Sie ihn zurückzahlen können, ohne Ihr Existenzminimum anzutasten.",
+          "situation": "Eine 19-jährige Lernende will für ein Auto 15’000 Franken bei einer Bank aufnehmen und sie in Raten zurückzahlen. Wie heisst diese Art Kredit, und welches Gesetz schützt sie dabei?",
+          "abgrenzung": "Nicht jeder Kredit fällt unter das KKG: Ausgenommen sind zum Beispiel Kredite unter 500 oder über 80’000 Franken und Kredite, die innert drei Monaten zurückzuzahlen sind.",
+          "verwandt": [
+            "kf-g6-kredit",
+            "kf-g4-leasing",
+            "kf-g10-existenzminimum"
+          ]
+        }
+      ]
+    },
+    {
       "id": "G8",
       "titel": "Lernende können Ursachen und Folgen von Verschuldung (von Jugendlichen) beschreiben.",
       "begriffe": [
